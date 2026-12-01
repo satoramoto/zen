@@ -54,6 +54,11 @@ import { RackCell } from '../../music/components/RackCell/RackCell';
 import { PageList } from '../../components/PageList/PageList';
 import { FolderList } from '../../components/FolderList/FolderList';
 import { TimeChart } from '../../chart/components/TimeChart/TimeChart';
+import { CategoryChart } from '../../chart/components/CategoryChart/CategoryChart';
+import { ProgressBar } from '../../chart/components/ProgressBar/ProgressBar';
+import { ScatterChart } from '../../chart/components/ScatterChart/ScatterChart';
+import { RadarChart } from '../../chart/components/RadarChart/RadarChart';
+import { PieChart } from '../../chart/components/PieChart/PieChart';
 import { Track } from '../../components/Track/Track';
 import { Sparkline } from '../../components/Sparkline/Sparkline';
 import { BarList } from '../../components/BarList/BarList';
@@ -174,6 +179,11 @@ export function reactComponent(name: string): ComponentType<any> {
     PageList,
     FolderList,
     TimeChart,
+    CategoryChart,
+    ProgressBar,
+    ScatterChart,
+    RadarChart,
+    PieChart,
     Track,
     Sparkline,
     BarList,

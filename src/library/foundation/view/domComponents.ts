@@ -42,6 +42,11 @@ import { StackDom } from '../../primitives/Stack/Stack.dom';
 import { SurfaceDom } from '../../primitives/Surface/Surface.dom';
 import { TextDom } from '../../primitives/Text/Text.dom';
 import { TimeChartDom } from '../../chart/components/TimeChart/TimeChart.dom';
+import { CategoryChartDom } from '../../chart/components/CategoryChart/CategoryChart.dom';
+import { ProgressBarDom } from '../../chart/components/ProgressBar/ProgressBar.dom';
+import { ScatterChartDom } from '../../chart/components/ScatterChart/ScatterChart.dom';
+import { RadarChartDom } from '../../chart/components/RadarChart/RadarChart.dom';
+import { PieChartDom } from '../../chart/components/PieChart/PieChart.dom';
 import { TrackDom } from '../../components/Track/Track.dom';
 import { SparklineDom } from '../../components/Sparkline/Sparkline.dom';
 import { BarListDom } from '../../components/BarList/BarList.dom';
@@ -91,6 +96,11 @@ export function domParts(): Readonly<Record<string, DomPartDefinition>> {
     Surface: SurfaceDom,
     Text: TextDom,
     TimeChart: TimeChartDom,
+    CategoryChart: CategoryChartDom,
+    ProgressBar: ProgressBarDom,
+    ScatterChart: ScatterChartDom,
+    RadarChart: RadarChartDom,
+    PieChart: PieChartDom,
     Track: TrackDom,
     Sparkline: SparklineDom,
     BarList: BarListDom,

@@ -1,0 +1,750 @@
+## Columns
+<figure aria-label="Yield by pool" class="lib-plot lib-cchart" data-legend="none" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Yield by pool: Yield over 5 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="474" y1="222" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="151.33" y2="151.33">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="80.67" y2="80.67">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="10" y2="10">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="148.4" rx="2" width="49.5" x="51.45" y="73.6">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="109.53" rx="2" width="49.5" x="139.85" y="112.47">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="183.73" rx="2" width="49.5" x="228.25" y="38.27">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="63.6" rx="2" width="49.5" x="316.65" y="158.4">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="91.87" rx="2" width="49.5" x="405.05" y="130.13">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 92.5%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 63.05%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 33.61%; transform: translate(-100%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 4.17%; transform: translate(-100%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 15.88%; top: 96.67%; transform: translate(-50%, -50%)">
+      "KRX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 34.29%; top: 96.67%; transform: translate(-50%, -50%)">
+      "PRL"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 52.71%; top: 96.67%; transform: translate(-50%, -50%)">
+      "RDX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 71.13%; top: 96.67%; transform: translate(-50%, -50%)">
+      "FSH"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 89.54%; top: 96.67%; transform: translate(-50%, -50%)">
+      "ETC"
+
+## Grouped
+<figure aria-label="Earned and spent by month" class="lib-plot lib-cchart" data-legend="top" data-orientation="vertical" data-part="root">
+  <ul class="lib-legend" data-part="legend" data-place="top">
+    <li key=Earned class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Earned"
+    <li key=Spent class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Spent"
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Earned and spent by month: Earned, Spent over 8 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="474" y1="222" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="171.5" y2="171.5">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="121" y2="121">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="70.5" y2="70.5">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="20" y2="20">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="80.8" rx="2" width="18.89" x="39.73" y="141.2">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-0" height="53.03" rx="2" width="18.89" x="60.63" y="168.97">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="103.52" rx="2" width="18.89" x="94.98" y="118.48">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-1" height="65.65" rx="2" width="18.89" x="115.88" y="156.35">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="95.95" rx="2" width="18.89" x="150.24" y="126.05">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-2" height="75.75" rx="2" width="18.89" x="171.13" y="146.25">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="131.3" rx="2" width="18.89" x="205.49" y="90.7">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-3" height="70.7" rx="2" width="18.89" x="226.38" y="151.3">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="118.68" rx="2" width="18.89" x="260.74" y="103.32">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-4" height="83.32" rx="2" width="18.89" x="281.63" y="138.68">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-5" height="154.02" rx="2" width="18.89" x="315.99" y="67.98">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-5" height="90.9" rx="2" width="18.89" x="336.88" y="131.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-6" height="146.45" rx="2" width="18.89" x="371.24" y="75.55">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-6" height="85.85" rx="2" width="18.89" x="392.13" y="136.15">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-7" height="174.23" rx="2" width="18.89" x="426.49" y="47.77">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-7" height="101" rx="2" width="18.89" x="447.38" y="121">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 92.5%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 71.46%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 50.42%; transform: translate(-100%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 29.38%; transform: translate(-100%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 8.33%; transform: translate(-100%, -50%)">
+      "800"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 12.42%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jan"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 23.93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Feb"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 35.44%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Mar"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 46.95%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Apr"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 58.46%; top: 96.67%; transform: translate(-50%, -50%)">
+      "May"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 69.97%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jun"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 81.49%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jul"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Aug"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 10.25%; top: 55.5%; transform: translate(-50%, -50%)">
+      "320"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 14.6%; top: 67.07%; transform: translate(-50%, -50%)">
+      "210"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 21.76%; top: 46.03%; transform: translate(-50%, -50%)">
+      "410"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 26.11%; top: 61.81%; transform: translate(-50%, -50%)">
+      "260"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 33.27%; top: 49.19%; transform: translate(-50%, -50%)">
+      "380"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 37.62%; top: 57.6%; transform: translate(-50%, -50%)">
+      "300"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 44.78%; top: 34.46%; transform: translate(-50%, -50%)">
+      "520"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 49.13%; top: 59.71%; transform: translate(-50%, -50%)">
+      "280"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 56.29%; top: 39.72%; transform: translate(-50%, -50%)">
+      "470"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 60.64%; top: 54.45%; transform: translate(-50%, -50%)">
+      "330"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 67.8%; top: 24.99%; transform: translate(-50%, -50%)">
+      "610"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 72.15%; top: 51.29%; transform: translate(-50%, -50%)">
+      "360"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 79.31%; top: 28.15%; transform: translate(-50%, -50%)">
+      "580"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 83.66%; top: 53.4%; transform: translate(-50%, -50%)">
+      "340"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 90.82%; top: 16.57%; transform: translate(-50%, -50%)">
+      "690"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 95.17%; top: 47.08%; transform: translate(-50%, -50%)">
+      "400"
+
+## Stacked
+<figure aria-label="Spend by kind" class="lib-plot lib-cchart" data-legend="right" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Spend by kind: Rent, Power, Fees over 8 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="474" y1="222" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="169" y2="169">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="116" y2="116">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="63" y2="63">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="10" y2="10">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="55.65" rx="2" width="30.94" x="44.16" y="166.35">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-0" height="37.1" rx="2" width="30.94" x="44.16" y="129.25">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-0" height="10.6" rx="2" width="30.94" x="44.16" y="118.65">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="68.9" rx="2" width="30.94" x="99.41" y="153.1">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-1" height="47.7" rx="2" width="30.94" x="99.41" y="105.4">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-1" height="13.78" rx="2" width="30.94" x="99.41" y="91.62">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="79.5" rx="2" width="30.94" x="154.66" y="142.5">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-2" height="39.75" rx="2" width="30.94" x="154.66" y="102.75">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-2" height="12.72" rx="2" width="30.94" x="154.66" y="90.03">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="74.2" rx="2" width="30.94" x="209.91" y="147.8">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-3" height="55.65" rx="2" width="30.94" x="209.91" y="92.15">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-3" height="16.16" rx="2" width="30.94" x="209.91" y="75.99">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="87.45" rx="2" width="30.94" x="265.15" y="134.55">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-4" height="50.35" rx="2" width="30.94" x="265.15" y="84.2">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-4" height="15.37" rx="2" width="30.94" x="265.15" y="68.83">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-5" height="95.4" rx="2" width="30.94" x="320.4" y="126.6">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-5" height="63.6" rx="2" width="30.94" x="320.4" y="63">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-5" height="18.55" rx="2" width="30.94" x="320.4" y="44.45">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-6" height="90.1" rx="2" width="30.94" x="375.65" y="131.9">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-6" height="58.3" rx="2" width="30.94" x="375.65" y="73.6">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-6" height="17.49" rx="2" width="30.94" x="375.65" y="56.11">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-7" height="106" rx="2" width="30.94" x="430.9" y="116">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-7" height="68.9" rx="2" width="30.94" x="430.9" y="47.1">
+        <rect class="lib-plot__bar" data-hue="3" data-key="2-7" height="19.61" rx="2" width="30.94" x="430.9" y="27.49">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 92.5%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 70.42%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 48.33%; transform: translate(-100%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 26.25%; transform: translate(-100%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 4.17%; transform: translate(-100%, -50%)">
+      "800"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 12.42%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jan"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 23.93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Feb"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 35.44%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Mar"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 46.95%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Apr"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 58.46%; top: 96.67%; transform: translate(-50%, -50%)">
+      "May"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 69.97%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jun"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 81.49%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jul"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Aug"
+  <ul class="lib-legend" data-part="legend" data-place="right">
+    <li key=Rent class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Rent"
+    <li key=Power class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Power"
+    <li key=Fees class="lib-legend__key" data-hue="3">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Fees"
+
+## Horizontal
+<figure aria-label="Yield by pool" class="lib-plot lib-cchart" data-legend="none" data-orientation="horizontal" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Yield by pool: Yield over 5 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="32" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="170" x2="170" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="308" x2="308" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="446" x2="446" y1="6" y2="222">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="24.19" rx="2" width="289.8" x="32" y="15.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="24.19" rx="2" width="213.9" x="32" y="58.7">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="24.19" rx="2" width="358.8" x="32" y="101.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="24.19" rx="2" width="124.2" x="32" y="145.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="24.19" rx="2" width="179.4" x="32" y="188.3">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 6.67%; top: 96.67%; transform: translate(-50%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 35.42%; top: 96.67%; transform: translate(-50%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 64.17%; top: 96.67%; transform: translate(-50%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 92.92%; top: 96.67%; transform: translate(-50%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 11.5%; transform: translate(-100%, -50%)">
+      "KRX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 29.5%; transform: translate(-100%, -50%)">
+      "PRL"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 47.5%; transform: translate(-100%, -50%)">
+      "RDX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 65.5%; transform: translate(-100%, -50%)">
+      "FSH"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 83.5%; transform: translate(-100%, -50%)">
+      "ETC"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 67.88%; top: 11.5%; transform: translate(0%, -50%)">
+      "420"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 52.06%; top: 29.5%; transform: translate(0%, -50%)">
+      "310"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 82.25%; top: 47.5%; transform: translate(0%, -50%)">
+      "520"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 33.38%; top: 65.5%; transform: translate(0%, -50%)">
+      "180"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 44.88%; top: 83.5%; transform: translate(0%, -50%)">
+      "260"
+
+## HorizontalStacked
+<figure aria-label="Share by pool" class="lib-plot lib-cchart" data-legend="bottom" data-orientation="horizontal" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Share by pool: Mine, Pool over 5 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="32" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="176" x2="176" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="320" x2="320" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="464" x2="464" y1="6" y2="222">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="24.19" rx="2" width="158.4" x="32" y="15.5">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-0" height="24.19" rx="2" width="144" x="190.4" y="15.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="24.19" rx="2" width="108" x="32" y="58.7">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-1" height="24.19" rx="2" width="115.2" x="140" y="58.7">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="24.19" rx="2" width="216" x="32" y="101.9">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-2" height="24.19" rx="2" width="158.4" x="248" y="101.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="24.19" rx="2" width="64.8" x="32" y="145.1">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-3" height="24.19" rx="2" width="64.8" x="96.8" y="145.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="24.19" rx="2" width="86.4" x="32" y="188.3">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-4" height="24.19" rx="2" width="100.8" x="118.4" y="188.3">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 6.67%; top: 96.67%; transform: translate(-50%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 36.67%; top: 96.67%; transform: translate(-50%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 66.67%; top: 96.67%; transform: translate(-50%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 96.67%; top: 96.67%; transform: translate(-50%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 11.5%; transform: translate(-100%, -50%)">
+      "KRX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 29.5%; transform: translate(-100%, -50%)">
+      "PRL"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 47.5%; transform: translate(-100%, -50%)">
+      "RDX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 65.5%; transform: translate(-100%, -50%)">
+      "FSH"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 83.5%; transform: translate(-100%, -50%)">
+      "ETC"
+  <ul class="lib-legend" data-part="legend" data-place="bottom">
+    <li key=Mine class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Mine"
+    <li key=Pool class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Pool"
+
+## Diverging
+<figure aria-label="Bids and asks by pool" class="lib-plot lib-cchart" data-legend="bottom" data-orientation="horizontal" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Bids and asks by pool: Bids, Asks over 5 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="220.75" x2="220.75" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="151.33" x2="151.33" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="81.92" x2="81.92" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="12.5" x2="12.5" y1="6" y2="222">
+        <line class="lib-plot__grid" data-zero="true" x1="252.75" x2="252.75" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="322.17" x2="322.17" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="391.58" x2="391.58" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="461" x2="461" y1="6" y2="222">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="24.19" rx="2" width="145.77" x="74.98" y="15.5">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-0" height="24.19" rx="2" width="131.89" x="252.75" y="15.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="24.19" rx="2" width="107.6" x="113.15" y="58.7">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-1" height="24.19" rx="2" width="124.95" x="252.75" y="58.7">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="24.19" rx="2" width="180.48" x="40.27" y="101.9">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-2" height="24.19" rx="2" width="152.72" x="252.75" y="101.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="24.19" rx="2" width="62.47" x="158.28" y="145.1">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-3" height="24.19" rx="2" width="76.36" x="252.75" y="145.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="24.19" rx="2" width="90.24" x="130.51" y="188.3">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-4" height="24.19" rx="2" width="104.13" x="252.75" y="188.3">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 45.99%; top: 96.67%; transform: translate(-50%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 31.53%; top: 96.67%; transform: translate(-50%, -50%)">
+      "20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 17.07%; top: 96.67%; transform: translate(-50%, -50%)">
+      "40"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 2.6%; top: 96.67%; transform: translate(-50%, -50%)">
+      "60"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 52.66%; top: 96.67%; transform: translate(-50%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 67.12%; top: 96.67%; transform: translate(-50%, -50%)">
+      "20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 81.58%; top: 96.67%; transform: translate(-50%, -50%)">
+      "40"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 96.04%; top: 96.67%; transform: translate(-50%, -50%)">
+      "60"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 49.32%; top: 11.5%; transform: translate(-50%, -50%)">
+      "KRX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 49.32%; top: 29.5%; transform: translate(-50%, -50%)">
+      "PRL"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 49.32%; top: 47.5%; transform: translate(-50%, -50%)">
+      "RDX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 49.32%; top: 65.5%; transform: translate(-50%, -50%)">
+      "FSH"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 49.32%; top: 83.5%; transform: translate(-50%, -50%)">
+      "ETC"
+  <ul class="lib-legend" data-part="legend" data-place="bottom">
+    <li key=Bids class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Bids"
+    <li key=Asks class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Asks"
+
+## DivergingLeft
+<figure aria-label="Bids and asks by pool" class="lib-plot lib-cchart" data-legend="bottom" data-orientation="horizontal" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Bids and asks by pool: Bids, Asks over 5 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="249.75" x2="249.75" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="177.17" x2="177.17" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="104.58" x2="104.58" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="32" y1="6" y2="222">
+        <line class="lib-plot__grid" data-zero="true" x1="249.75" x2="249.75" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="322.33" x2="322.33" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="394.92" x2="394.92" y1="6" y2="222">
+        <line class="lib-plot__grid" x1="467.5" x2="467.5" y1="6" y2="222">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="24.19" rx="2" width="152.42" x="97.33" y="15.5">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-0" height="24.19" rx="2" width="137.91" x="249.75" y="15.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="24.19" rx="2" width="112.5" x="137.25" y="58.7">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-1" height="24.19" rx="2" width="130.65" x="249.75" y="58.7">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="24.19" rx="2" width="188.72" x="61.03" y="101.9">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-2" height="24.19" rx="2" width="159.68" x="249.75" y="101.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="24.19" rx="2" width="65.33" x="184.43" y="145.1">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-3" height="24.19" rx="2" width="79.84" x="249.75" y="145.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="24.19" rx="2" width="94.36" x="155.39" y="188.3">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-4" height="24.19" rx="2" width="108.88" x="249.75" y="188.3">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 36.91%; top: 96.67%; transform: translate(-50%, -50%)">
+      "20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 21.79%; top: 96.67%; transform: translate(-50%, -50%)">
+      "40"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 6.67%; top: 96.67%; transform: translate(-50%, -50%)">
+      "60"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 52.03%; top: 96.67%; transform: translate(-50%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 67.15%; top: 96.67%; transform: translate(-50%, -50%)">
+      "20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 82.27%; top: 96.67%; transform: translate(-50%, -50%)">
+      "40"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 97.4%; top: 96.67%; transform: translate(-50%, -50%)">
+      "60"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 11.5%; transform: translate(-100%, -50%)">
+      "KRX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 29.5%; transform: translate(-100%, -50%)">
+      "PRL"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 47.5%; transform: translate(-100%, -50%)">
+      "RDX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 65.5%; transform: translate(-100%, -50%)">
+      "FSH"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 83.5%; transform: translate(-100%, -50%)">
+      "ETC"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 19.44%; top: 11.5%; transform: translate(-100%, -50%)">
+      "42"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 81.6%; top: 11.5%; transform: translate(0%, -50%)">
+      "38"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 27.76%; top: 29.5%; transform: translate(-100%, -50%)">
+      "31"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 80.08%; top: 29.5%; transform: translate(0%, -50%)">
+      "36"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 11.88%; top: 47.5%; transform: translate(-100%, -50%)">
+      "52"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 86.13%; top: 47.5%; transform: translate(0%, -50%)">
+      "44"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 37.59%; top: 65.5%; transform: translate(-100%, -50%)">
+      "18"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 69.5%; top: 65.5%; transform: translate(0%, -50%)">
+      "22"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 31.54%; top: 83.5%; transform: translate(-100%, -50%)">
+      "26"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 75.55%; top: 83.5%; transform: translate(0%, -50%)">
+      "30"
+  <ul class="lib-legend" data-part="legend" data-place="bottom">
+    <li key=Bids class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Bids"
+    <li key=Asks class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Asks"
+
+## Lines
+<figure aria-label="Hashrate by month" class="lib-plot lib-cchart" data-legend="bottom" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Hashrate by month: KRX, PRL, RDX over 8 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="474" y1="222" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="169" y2="169">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="116" y2="116">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="63" y2="63">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="10" y2="10">
+      <g class="lib-plot__marks">
+        <path class="lib-plot__line" d="M59.63 137.2 C68.83 133.22 96.46 116 114.88 113.35 C133.29 110.7 151.71 126.16 170.13 121.3 C188.54 116.44 206.96 88.17 225.38 84.2 C243.79 80.22 262.21 101.42 280.63 97.45 C299.04 93.47 317.46 65.21 335.88 60.35 C354.29 55.49 372.71 71.83 391.13 68.3 C409.54 64.77 437.17 44.01 446.38 39.15" data-hue="1">
+        <circle class="lib-plot__dot" cx="59.63" cy="137.2" data-hue="1" data-key="0-0" r="3">
+        <circle class="lib-plot__dot" cx="114.88" cy="113.35" data-hue="1" data-key="0-1" r="3">
+        <circle class="lib-plot__dot" cx="170.13" cy="121.3" data-hue="1" data-key="0-2" r="3">
+        <circle class="lib-plot__dot" cx="225.38" cy="84.2" data-hue="1" data-key="0-3" r="3">
+        <circle class="lib-plot__dot" cx="280.63" cy="97.45" data-hue="1" data-key="0-4" r="3">
+        <circle class="lib-plot__dot" cx="335.88" cy="60.35" data-hue="1" data-key="0-5" r="3">
+        <circle class="lib-plot__dot" cx="391.13" cy="68.3" data-hue="1" data-key="0-6" r="3">
+        <circle class="lib-plot__dot" cx="446.38" cy="39.15" data-hue="1" data-key="0-7" r="3">
+        <path class="lib-plot__line" d="M59.63 166.35 C68.83 164.14 96.46 157.07 114.88 153.1 C133.29 149.13 151.71 143.38 170.13 142.5 C188.54 141.62 206.96 149.13 225.38 147.8 C243.79 146.48 262.21 138.08 280.63 134.55 C299.04 131.02 317.46 127.04 335.88 126.6 C354.29 126.16 372.71 133.67 391.13 131.9 C409.54 130.13 437.17 118.65 446.38 116" data-hue="2">
+        <circle class="lib-plot__dot" cx="59.63" cy="166.35" data-hue="2" data-key="1-0" r="3">
+        <circle class="lib-plot__dot" cx="114.88" cy="153.1" data-hue="2" data-key="1-1" r="3">
+        <circle class="lib-plot__dot" cx="170.13" cy="142.5" data-hue="2" data-key="1-2" r="3">
+        <circle class="lib-plot__dot" cx="225.38" cy="147.8" data-hue="2" data-key="1-3" r="3">
+        <circle class="lib-plot__dot" cx="280.63" cy="134.55" data-hue="2" data-key="1-4" r="3">
+        <circle class="lib-plot__dot" cx="335.88" cy="126.6" data-hue="2" data-key="1-5" r="3">
+        <circle class="lib-plot__dot" cx="391.13" cy="131.9" data-hue="2" data-key="1-6" r="3">
+        <circle class="lib-plot__dot" cx="446.38" cy="116" data-hue="2" data-key="1-7" r="3">
+        <path class="lib-plot__line" d="M59.63 184.9 C68.83 183.13 96.46 174.74 114.88 174.3 C133.29 173.86 151.71 183.57 170.13 182.25 C188.54 180.93 206.96 168.12 225.38 166.35 C243.79 164.58 262.21 172.97 280.63 171.65 C299.04 170.33 317.46 159.73 335.88 158.4 C354.29 157.07 372.71 164.58 391.13 163.7 C409.54 162.82 437.17 154.87 446.38 153.1" data-hue="3">
+        <circle class="lib-plot__dot" cx="59.63" cy="184.9" data-hue="3" data-key="2-0" r="3">
+        <circle class="lib-plot__dot" cx="114.88" cy="174.3" data-hue="3" data-key="2-1" r="3">
+        <circle class="lib-plot__dot" cx="170.13" cy="182.25" data-hue="3" data-key="2-2" r="3">
+        <circle class="lib-plot__dot" cx="225.38" cy="166.35" data-hue="3" data-key="2-3" r="3">
+        <circle class="lib-plot__dot" cx="280.63" cy="171.65" data-hue="3" data-key="2-4" r="3">
+        <circle class="lib-plot__dot" cx="335.88" cy="158.4" data-hue="3" data-key="2-5" r="3">
+        <circle class="lib-plot__dot" cx="391.13" cy="163.7" data-hue="3" data-key="2-6" r="3">
+        <circle class="lib-plot__dot" cx="446.38" cy="153.1" data-hue="3" data-key="2-7" r="3">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 92.5%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 70.42%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 48.33%; transform: translate(-100%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 26.25%; transform: translate(-100%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 4.17%; transform: translate(-100%, -50%)">
+      "800"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 12.42%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jan"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 23.93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Feb"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 35.44%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Mar"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 46.95%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Apr"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 58.46%; top: 96.67%; transform: translate(-50%, -50%)">
+      "May"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 69.97%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jun"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 81.49%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jul"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Aug"
+  <ul class="lib-legend" data-part="legend" data-place="bottom">
+    <li key=KRX class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="line">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "KRX"
+    <li key=PRL class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="line">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "PRL"
+    <li key=RDX class="lib-legend__key" data-hue="3">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="line">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "RDX"
+
+## Area
+<figure aria-label="Earned by month" class="lib-plot lib-cchart" data-legend="none" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Earned by month: Earned over 8 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="474" y1="222" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="171.5" y2="171.5">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="121" y2="121">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="70.5" y2="70.5">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="20" y2="20">
+      <g class="lib-plot__marks">
+        <path class="lib-plot__area" d="M59.63 141.2 C68.83 137.41 96.46 121 114.88 118.48 C133.29 115.95 151.71 130.68 170.13 126.05 C188.54 121.42 206.96 94.49 225.38 90.7 C243.79 86.91 262.21 107.11 280.63 103.32 C299.04 99.54 317.46 72.6 335.88 67.98 C354.29 63.35 372.71 78.92 391.13 75.55 C409.54 72.18 437.17 52.4 446.38 47.77 L446.38 222 L59.63 222 Z" data-hue="1">
+        <path class="lib-plot__line" d="M59.63 141.2 C68.83 137.41 96.46 121 114.88 118.48 C133.29 115.95 151.71 130.68 170.13 126.05 C188.54 121.42 206.96 94.49 225.38 90.7 C243.79 86.91 262.21 107.11 280.63 103.32 C299.04 99.54 317.46 72.6 335.88 67.98 C354.29 63.35 372.71 78.92 391.13 75.55 C409.54 72.18 437.17 52.4 446.38 47.77" data-hue="1">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 92.5%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 71.46%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 50.42%; transform: translate(-100%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 29.38%; transform: translate(-100%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 8.33%; transform: translate(-100%, -50%)">
+      "800"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 12.42%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jan"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 23.93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Feb"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 35.44%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Mar"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 46.95%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Apr"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 58.46%; top: 96.67%; transform: translate(-50%, -50%)">
+      "May"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 69.97%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jun"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 81.49%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jul"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Aug"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 12.42%; top: 54.25%; transform: translate(-50%, -50%)">
+      "320"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 23.93%; top: 44.78%; transform: translate(-50%, -50%)">
+      "410"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 35.44%; top: 47.94%; transform: translate(-50%, -50%)">
+      "380"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 46.95%; top: 33.21%; transform: translate(-50%, -50%)">
+      "520"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 58.46%; top: 38.47%; transform: translate(-50%, -50%)">
+      "470"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 69.97%; top: 23.74%; transform: translate(-50%, -50%)">
+      "610"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 81.49%; top: 26.9%; transform: translate(-50%, -50%)">
+      "580"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 93%; top: 15.32%; transform: translate(-50%, -50%)">
+      "690"
+
+## BarAndLine
+<figure aria-label="Earned, spent and margin" class="lib-plot lib-cchart" data-legend="bottom" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Earned, spent and margin: Earned, Spent, Margin over 8 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="448" y1="222" y2="222">
+        <line class="lib-plot__grid" x1="32" x2="448" y1="169" y2="169">
+        <line class="lib-plot__grid" x1="32" x2="448" y1="116" y2="116">
+        <line class="lib-plot__grid" x1="32" x2="448" y1="63" y2="63">
+        <line class="lib-plot__grid" x1="32" x2="448" y1="10" y2="10">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="84.8" rx="2" width="17.72" x="39.28" y="137.2">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-0" height="55.65" rx="2" width="17.72" x="59" y="166.35">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="108.65" rx="2" width="17.72" x="91.28" y="113.35">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-1" height="68.9" rx="2" width="17.72" x="111" y="153.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="100.7" rx="2" width="17.72" x="143.28" y="121.3">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-2" height="79.5" rx="2" width="17.72" x="163" y="142.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="137.8" rx="2" width="17.72" x="195.28" y="84.2">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-3" height="74.2" rx="2" width="17.72" x="215" y="147.8">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="124.55" rx="2" width="17.72" x="247.28" y="97.45">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-4" height="87.45" rx="2" width="17.72" x="267" y="134.55">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-5" height="161.65" rx="2" width="17.72" x="299.28" y="60.35">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-5" height="95.4" rx="2" width="17.72" x="319" y="126.6">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-6" height="153.7" rx="2" width="17.72" x="351.28" y="68.3">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-6" height="90.1" rx="2" width="17.72" x="371" y="131.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-7" height="182.85" rx="2" width="17.72" x="403.28" y="39.15">
+        <rect class="lib-plot__bar" data-hue="2" data-key="1-7" height="106" rx="2" width="17.72" x="423" y="116">
+        <path class="lib-plot__line" d="M58 101.87 L110 91.27 L162 147.8 L214 59.47 L266 116 L318 77.13 L370 77.13 L422 73.6" data-hue="3">
+        <circle class="lib-plot__dot" cx="58" cy="101.87" data-hue="3" data-key="2-0" r="3">
+        <circle class="lib-plot__dot" cx="110" cy="91.27" data-hue="3" data-key="2-1" r="3">
+        <circle class="lib-plot__dot" cx="162" cy="147.8" data-hue="3" data-key="2-2" r="3">
+        <circle class="lib-plot__dot" cx="214" cy="59.47" data-hue="3" data-key="2-3" r="3">
+        <circle class="lib-plot__dot" cx="266" cy="116" data-hue="3" data-key="2-4" r="3">
+        <circle class="lib-plot__dot" cx="318" cy="77.13" data-hue="3" data-key="2-5" r="3">
+        <circle class="lib-plot__dot" cx="370" cy="77.13" data-hue="3" data-key="2-6" r="3">
+        <circle class="lib-plot__dot" cx="422" cy="73.6" data-hue="3" data-key="2-7" r="3">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 92.5%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 70.42%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 48.33%; transform: translate(-100%, -50%)">
+      "400"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 26.25%; transform: translate(-100%, -50%)">
+      "600"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 4.17%; transform: translate(-100%, -50%)">
+      "800"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 94.58%; top: 92.5%; transform: translate(0%, -50%)">
+      "0%"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 94.58%; top: 63.05%; transform: translate(0%, -50%)">
+      "20%"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 94.58%; top: 33.61%; transform: translate(0%, -50%)">
+      "40%"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 94.58%; top: 4.17%; transform: translate(0%, -50%)">
+      "60%"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 12.08%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jan"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 22.92%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Feb"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 33.75%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Mar"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 44.58%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Apr"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 55.42%; top: 96.67%; transform: translate(-50%, -50%)">
+      "May"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 66.25%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jun"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 77.08%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jul"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 87.92%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Aug"
+  <ul class="lib-legend" data-part="legend" data-place="bottom">
+    <li key=Earned class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Earned"
+    <li key=Spent class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Spent"
+    <li key=Margin class="lib-legend__key" data-hue="3">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="line">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Margin"
+
+## Negative
+<figure aria-label="Net by month" class="lib-plot lib-cchart" data-legend="none" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Net by month: Net over 8 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" x1="6" x2="442" y1="222" y2="222">
+        <line class="lib-plot__grid" data-zero="true" x1="6" x2="442" y1="171.5" y2="171.5">
+        <line class="lib-plot__grid" x1="6" x2="442" y1="121" y2="121">
+        <line class="lib-plot__grid" x1="6" x2="442" y1="70.5" y2="70.5">
+        <line class="lib-plot__grid" x1="6" x2="442" y1="20" y2="20">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="60.6" rx="2" width="30.52" x="17.99" y="110.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="20.2" rx="2" width="30.52" x="72.49" y="171.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="40.4" rx="2" width="30.52" x="126.99" y="131.1">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="80.8" rx="2" width="30.52" x="181.49" y="90.7">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="45.45" rx="2" width="30.52" x="235.99" y="171.5">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-5" height="106.05" rx="2" width="30.52" x="290.49" y="65.45">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-6" height="30.3" rx="2" width="30.52" x="344.99" y="141.2">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-7" height="10.1" rx="2" width="30.52" x="399.49" y="171.5">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93.33%; top: 92.5%; transform: translate(0%, -50%)">
+      "-100"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93.33%; top: 71.46%; transform: translate(0%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93.33%; top: 50.42%; transform: translate(0%, -50%)">
+      "100"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93.33%; top: 29.38%; transform: translate(0%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 93.33%; top: 8.33%; transform: translate(0%, -50%)">
+      "300"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 6.93%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jan"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 18.28%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Feb"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 29.64%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Mar"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 40.99%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Apr"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 52.34%; top: 96.67%; transform: translate(-50%, -50%)">
+      "May"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 63.7%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jun"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 75.05%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Jul"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 86.41%; top: 96.67%; transform: translate(-50%, -50%)">
+      "Aug"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 6.93%; top: 42.88%; transform: translate(-50%, -50%)">
+      "120"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value lib-plot__value--inside" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" style="left: 18.28%; top: 76.54%; transform: translate(-50%, -50%)">
+      "-40"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 29.64%; top: 51.29%; transform: translate(-50%, -50%)">
+      "80"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 40.99%; top: 34.46%; transform: translate(-50%, -50%)">
+      "160"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value lib-plot__value--inside" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" style="left: 52.34%; top: 87.06%; transform: translate(-50%, -50%)">
+      "-90"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 63.7%; top: 23.94%; transform: translate(-50%, -50%)">
+      "210"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 75.05%; top: 55.5%; transform: translate(-50%, -50%)">
+      "60"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 86.41%; top: 78.58%; transform: translate(-50%, -50%)">
+      "-20"
+
+## Slanted
+<figure aria-label="Yield by algorithm" class="lib-plot lib-cchart" data-legend="none" data-orientation="vertical" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 240">
+    <svg aria-label="Yield by algorithm: Yield over 6 categories" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 240">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="32" x2="474" y1="174.88" y2="174.88">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="119.92" y2="119.92">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="64.96" y2="64.96">
+        <line class="lib-plot__grid" x1="32" x2="474" y1="10" y2="10">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-0" height="145.09" rx="2" width="41.25" x="48.21" y="29.79">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-1" height="72.55" rx="2" width="41.25" x="121.87" y="102.33">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-2" height="55.51" rx="2" width="41.25" x="195.54" y="119.37">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-3" height="21.98" rx="2" width="41.25" x="269.21" y="152.9">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-4" height="48.36" rx="2" width="41.25" x="342.87" y="126.52">
+        <rect class="lib-plot__bar" data-hue="1" data-key="0-5" height="31.33" rx="2" width="41.25" x="416.54" y="143.55">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 72.87%; transform: translate(-100%, -50%)">
+      "0"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 49.97%; transform: translate(-100%, -50%)">
+      "100"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 27.07%; transform: translate(-100%, -50%)">
+      "200"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.42%; top: 4.17%; transform: translate(-100%, -50%)">
+      "300"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 14.34%; top: 77.03%; transform: translate(-100%, -50%) rotate(-45deg); transform-origin: 100% 50%">
+      "KeryxHashH6"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 29.69%; top: 77.03%; transform: translate(-100%, -50%) rotate(-45deg); transform-origin: 100% 50%">
+      "Pearl"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 45.04%; top: 77.03%; transform: translate(-100%, -50%) rotate(-45deg); transform-origin: 100% 50%">
+      "RandomX"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 60.38%; top: 77.03%; transform: translate(-100%, -50%) rotate(-45deg); transform-origin: 100% 50%">
+      "FishHash"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 75.73%; top: 77.03%; transform: translate(-100%, -50%) rotate(-45deg); transform-origin: 100% 50%">
+      "Autolykos"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 91.08%; top: 77.03%; transform: translate(-100%, -50%) rotate(-45deg); transform-origin: 100% 50%">
+      "KawPow"

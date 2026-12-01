@@ -106,12 +106,22 @@ import BarListSvelte from './components/BarList/BarList.svelte';
 import FigureStripSvelte from './components/FigureStrip/FigureStrip.svelte';
 import PanelSvelte from './layouts/Panel/Panel.svelte';
 import TimeChartSvelte from './chart/components/TimeChart/TimeChart.svelte';
+import CategoryChartSvelte from './chart/components/CategoryChart/CategoryChart.svelte';
+import ProgressBarSvelte from './chart/components/ProgressBar/ProgressBar.svelte';
+import ScatterChartSvelte from './chart/components/ScatterChart/ScatterChart.svelte';
+import RadarChartSvelte from './chart/components/RadarChart/RadarChart.svelte';
+import PieChartSvelte from './chart/components/PieChart/PieChart.svelte';
 import type { TrackModelProps } from './components/Track/Track.model';
 import type { SparklineModelProps } from './components/Sparkline/Sparkline.model';
 import type { BarListModelProps } from './components/BarList/BarList.model';
 import type { FigureStripModelProps } from './components/FigureStrip/FigureStrip.model';
 import type { PanelModelProps } from './layouts/Panel/Panel.model';
 import type { TimeChartModelProps } from './chart/components/TimeChart/TimeChart.model';
+import type { CategoryChartModelProps } from './chart/components/CategoryChart/CategoryChart.model';
+import type { ProgressBarModelProps } from './chart/components/ProgressBar/ProgressBar.model';
+import type { ScatterChartModelProps } from './chart/components/ScatterChart/ScatterChart.model';
+import type { RadarChartModelProps } from './chart/components/RadarChart/RadarChart.model';
+import type { PieChartModelProps } from './chart/components/PieChart/PieChart.model';
 import SeparatorSvelte from './components/Separator/Separator.svelte';
 import CodeImageSvelte from './components/CodeImage/CodeImage.svelte';
 import SettingsRowSvelte from './components/SettingsRow/SettingsRow.svelte';
@@ -473,6 +483,11 @@ export const FigureStrip = FigureStripSvelte as unknown as Component<FigureStrip
 export const Panel = PanelSvelte as unknown as Component<Omit<PanelModelProps, 'aside'> & { aside?: string | Snippet; actions?: Snippet; children?: Snippet }>;
 /** A time-series chart in the pack's colours (Lightweight Charts, loaded on first mount). */
 export const TimeChart = TimeChartSvelte as unknown as Component<TimeChartModelProps & { emptySlot?: Snippet }>;
+export const CategoryChart = CategoryChartSvelte as unknown as Component<CategoryChartModelProps>;
+export const ProgressBar = ProgressBarSvelte as unknown as Component<ProgressBarModelProps>;
+export const ScatterChart = ScatterChartSvelte as unknown as Component<ScatterChartModelProps>;
+export const RadarChart = RadarChartSvelte as unknown as Component<RadarChartModelProps>;
+export const PieChart = PieChartSvelte as unknown as Component<PieChartModelProps>;
 
 export type SeparatorProps = SeparatorModelProps;
 export const Separator = SeparatorSvelte as unknown as Component<SeparatorProps>;

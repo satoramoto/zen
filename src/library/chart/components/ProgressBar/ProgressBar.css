@@ -1,0 +1,12 @@
+/* ProgressBar: a caption, a thick rail filled in the hue to the share, a target upright across the
+   rail, the share beside it or on the fill, and the current and target figures under it. */
+.lib-progress { display: grid; gap: var(--space-1); min-inline-size: 12rem; color: var(--text-1); font-family: var(--font-sans); }
+.lib-progress__row { display: flex; align-items: center; gap: var(--space-2); }
+.lib-progress__rail { position: relative; flex: 1 1 auto; display: block; block-size: var(--space-3); background: var(--surface-2); }
+.lib-progress__fill { position: absolute; inset-block: 0; inset-inline-start: 0; display: flex; align-items: center; justify-content: flex-end; background: var(--plot-hue); }
+.lib-progress[data-rounded] .lib-progress__rail,
+.lib-progress[data-rounded] .lib-progress__fill { border-radius: var(--radius-pill); }
+.lib-progress__inside { padding-inline: var(--space-1); color: var(--on-hue); }
+.lib-progress__target { position: absolute; inset-block: calc(var(--space-1) * -1); inline-size: calc(var(--border-width) * 2); background: var(--text-1); transform: translateX(-50%); border-radius: var(--radius-pill); }
+.lib-progress__share { min-inline-size: 4ch; text-align: end; }
+.lib-progress__figures { display: flex; justify-content: space-between; gap: var(--space-3); }
