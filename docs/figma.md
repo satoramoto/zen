@@ -45,6 +45,21 @@ Conventions the round trip relies on:
 A Figma variant is a snapshot at the width it was captured: responsive behaviour (FigureStrip's
 columns) is only in code.
 
+## Charts
+
+The drawn charts (`src/library/chart/components/`: CategoryChart, PieChart, RadarChart, ScatterChart,
+ProgressBar) are on the library file's `Charts` page, one component set per part and one variant per
+fixture, with a coverage table against Figma's community Data Visualization starter kit. They are
+generated the same way, packed small enough for one `use_figma` call per part:
+
+1. `capture-story.mjs` and `reduce-capture.py` per fixture, as above.
+2. `python3 scripts/figma/pack-chart.py <specs-dir> categorychart Columns,Grouped,…` packs each
+   fixture's SVG plot, labels and legend.
+3. A `use_figma` script that starts with `scripts/figma/figma-chart-sheet.js` calls `sheet(…)` with
+   the packed JSON.
+
+The kit's data table has no Zen part yet; its KPI card is FigureStrip.
+
 ## Figma → story
 
 Read the frame with `use_figma` into a tree (Zen instances with their properties, auto-layout frames

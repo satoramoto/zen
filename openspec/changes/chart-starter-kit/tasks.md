@@ -12,4 +12,4 @@
 
 ## 3. Figma
 
-- [ ] 3.1 Generate each part's fixtures into the Zen Library file as token-bound variant sets.
+- [x] 3.1 Generate each part's fixtures into the Zen Library file as token-bound variant sets.
