@@ -36,3 +36,15 @@
 .lib-legend__swatch { inline-size: var(--space-2); block-size: var(--space-2); background: var(--plot-hue); border-radius: var(--radius-input); }
 .lib-legend__swatch[data-mark='line'] { inline-size: var(--space-3); block-size: calc(var(--border-width) * 2); border-radius: var(--radius-pill); }
 .lib-legend__swatch[data-mark='dot'] { border-radius: var(--radius-pill); }
+
+/* CandleChart: gains in the success ink, losses in danger; the wick a hairline, the body solid; the
+   volume quiet along the foot; the last close a dashed rule and a tag in its direction. */
+.lib-plot__candle { --plot-way: var(--text-3); }
+.lib-plot__candle[data-direction='up'] { --plot-way: var(--success); }
+.lib-plot__candle[data-direction='down'] { --plot-way: var(--danger); }
+.lib-plot__wick { stroke: var(--plot-way); stroke-width: 1; }
+.lib-plot__body { fill: var(--plot-way); }
+.lib-plot__volume { fill: var(--text-4); fill-opacity: 0.5; }
+.lib-plot__last { stroke: var(--text-3); stroke-width: 1; stroke-dasharray: 3 3; }
+.lib-plot__tag { fill: var(--success); }
+.lib-plot__tag[data-direction='down'] { fill: var(--danger); }

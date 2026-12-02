@@ -45,12 +45,28 @@ Conventions the round trip relies on:
 A Figma variant is a snapshot at the width it was captured: responsive behaviour (FigureStrip's
 columns) is only in code.
 
-## Charts
+## Data
 
-The drawn charts (`src/library/chart/components/`: CategoryChart, PieChart, RadarChart, ScatterChart,
-ProgressBar) are on the library file's `Charts` page, one component set per part and one variant per
-fixture, with a coverage table against Figma's community Data Visualization starter kit. They are
-generated the same way, packed small enough for one `use_figma` call per part:
+The data parts are on the library file's `Data` page (it was `Charts`), one component set per part
+and one variant per fixture, in three sections with a coverage table against Figma's community Data
+Visualization starter kit:
+
+- **Figures and money**: FigureStrip, Amount, Ticker, PriceBand.
+- **Tables**: DataTable (sortable heads, totals, density, money, change, spark, status and share cells).
+- **Charts**: the drawn charts (`src/library/chart/components/`: CategoryChart, PieChart, RadarChart,
+  ScatterChart, ProgressBar, CandleChart) plus Sparkline and TimeChart.
+
+Money formatting is one helper, `chart/model/money.ts` (`formatMoney`, `perUnit`,
+`formatSignedPercent`), so every part prints `$0.62 / hr`, `−$3.20` and `+6.9%` the same way.
+
+HTML parts are generated as in "Components from Storybook renders", with one more step:
+`python3 scripts/figma/pack-spec.py <spec.json>` packs a reduced spec (text nodes to arrays, numbers
+rounded, SVG junk and invisible children dropped) so a set fits in one or two `use_figma` calls;
+`figma-builder.js` unpacks it. A story whose play function changes state (DataTable's sort) is
+captured after the play runs, so keep the scenario in its own story (`Sorting`) and the fixture
+story (`Machines`) plain.
+
+The drawn charts are packed small enough for one `use_figma` call per part:
 
 1. `capture-story.mjs` and `reduce-capture.py` per fixture, as above.
 2. `python3 scripts/figma/pack-chart.py <specs-dir> categorychart Columns,Grouped,…` packs each
@@ -58,7 +74,8 @@ generated the same way, packed small enough for one `use_figma` call per part:
 3. A `use_figma` script that starts with `scripts/figma/figma-chart-sheet.js` calls `sheet(…)` with
    the packed JSON.
 
-The kit's data table has no Zen part yet; its KPI card is FigureStrip.
+Known gaps: CSS-generated marks (PriceBand's limit flag, DataTable's hidden sort arrows) are not
+captured, and BarList is not on the page yet.
 
 ## Figma → story
 

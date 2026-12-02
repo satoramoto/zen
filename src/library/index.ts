@@ -58,7 +58,7 @@ export * as Music from './music';
 export * as Push from './push';
 
 // The chart: TimeChart, a time-series chart in the pack's colours (Lightweight Charts, loaded on first mount),
-// and the drawn SVG charts over categories, slices, axes and points.
+// the drawn SVG charts over categories, slices, axes, points and candles, DataTable, and the money parts.
 export * from './chart';
 
 // The graph: the node-graph view (Graph, GraphNode, Port, Device, NodeSheet) and the Circuit model it draws.

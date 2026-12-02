@@ -111,6 +111,11 @@ import ProgressBarSvelte from './chart/components/ProgressBar/ProgressBar.svelte
 import ScatterChartSvelte from './chart/components/ScatterChart/ScatterChart.svelte';
 import RadarChartSvelte from './chart/components/RadarChart/RadarChart.svelte';
 import PieChartSvelte from './chart/components/PieChart/PieChart.svelte';
+import CandleChartSvelte from './chart/components/CandleChart/CandleChart.svelte';
+import PriceBandSvelte from './chart/components/PriceBand/PriceBand.svelte';
+import TickerSvelte from './chart/components/Ticker/Ticker.svelte';
+import AmountSvelte from './chart/components/Amount/Amount.svelte';
+import DataTableSvelte from './chart/components/DataTable/DataTable.svelte';
 import type { TrackModelProps } from './components/Track/Track.model';
 import type { SparklineModelProps } from './components/Sparkline/Sparkline.model';
 import type { BarListModelProps } from './components/BarList/BarList.model';
@@ -122,6 +127,11 @@ import type { ProgressBarModelProps } from './chart/components/ProgressBar/Progr
 import type { ScatterChartModelProps } from './chart/components/ScatterChart/ScatterChart.model';
 import type { RadarChartModelProps } from './chart/components/RadarChart/RadarChart.model';
 import type { PieChartModelProps } from './chart/components/PieChart/PieChart.model';
+import type { CandleChartModelProps } from './chart/components/CandleChart/CandleChart.model';
+import type { PriceBandModelProps } from './chart/components/PriceBand/PriceBand.model';
+import type { TickerModelProps } from './chart/components/Ticker/Ticker.model';
+import type { AmountModelProps } from './chart/components/Amount/Amount.model';
+import type { DataTableModelProps } from './chart/components/DataTable/DataTable.model';
 import SeparatorSvelte from './components/Separator/Separator.svelte';
 import CodeImageSvelte from './components/CodeImage/CodeImage.svelte';
 import SettingsRowSvelte from './components/SettingsRow/SettingsRow.svelte';
@@ -488,6 +498,11 @@ export const ProgressBar = ProgressBarSvelte as unknown as Component<ProgressBar
 export const ScatterChart = ScatterChartSvelte as unknown as Component<ScatterChartModelProps>;
 export const RadarChart = RadarChartSvelte as unknown as Component<RadarChartModelProps>;
 export const PieChart = PieChartSvelte as unknown as Component<PieChartModelProps>;
+export const CandleChart = CandleChartSvelte as unknown as Component<CandleChartModelProps>;
+export const PriceBand = PriceBandSvelte as unknown as Component<PriceBandModelProps>;
+export const Ticker = TickerSvelte as unknown as Component<TickerModelProps>;
+export const Amount = AmountSvelte as unknown as Component<AmountModelProps>;
+export const DataTable = DataTableSvelte as unknown as Component<DataTableModelProps>;
 
 export type SeparatorProps = SeparatorModelProps;
 export const Separator = SeparatorSvelte as unknown as Component<SeparatorProps>;

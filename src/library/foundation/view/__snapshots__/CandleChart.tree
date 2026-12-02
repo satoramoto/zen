@@ -1,0 +1,155 @@
+## Rising
+<figure aria-label="RTX 4090, price per hour" class="lib-plot lib-candles" data-legend="none" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 260">
+    <svg aria-label="RTX 4090, price per hour: 14 periods, $0.51 to $0.61, last $0.59, +14.2%" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 260">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="6" x2="428" y1="188.6" y2="188.6">
+        <line class="lib-plot__grid" x1="6" x2="428" y1="130.07" y2="130.07">
+        <line class="lib-plot__grid" x1="6" x2="428" y1="71.53" y2="71.53">
+        <line class="lib-plot__grid" x1="6" x2="428" y1="13" y2="13">
+      <g class="lib-plot__marks">
+        <rect class="lib-plot__volume" data-direction="up" height="27.24" width="18" x="12.07" y="212.76">
+        <rect class="lib-plot__volume" data-direction="down" height="24.65" width="18" x="42.21" y="215.35">
+        <rect class="lib-plot__volume" data-direction="up" height="33.08" width="18" x="72.36" y="206.92">
+        <rect class="lib-plot__volume" data-direction="up" height="29.83" width="18" x="102.5" y="210.17">
+        <rect class="lib-plot__volume" data-direction="down" height="19.46" width="18" x="132.64" y="220.54">
+        <rect class="lib-plot__volume" data-direction="up" height="40.21" width="18" x="162.79" y="199.79">
+        <rect class="lib-plot__volume" data-direction="up" height="35.02" width="18" x="192.93" y="204.98">
+        <rect class="lib-plot__volume" data-direction="down" height="26.59" width="18" x="223.07" y="213.41">
+        <rect class="lib-plot__volume" data-direction="up" height="31.13" width="18" x="253.21" y="208.87">
+        <rect class="lib-plot__volume" data-direction="down" height="45.4" width="18" x="283.36" y="194.6">
+        <rect class="lib-plot__volume" data-direction="up" height="25.29" width="18" x="313.5" y="214.71">
+        <rect class="lib-plot__volume" data-direction="up" height="33.73" width="18" x="343.64" y="206.27">
+        <rect class="lib-plot__volume" data-direction="down" height="29.19" width="18" x="373.79" y="210.81">
+        <rect class="lib-plot__volume" data-direction="up" height="39.56" width="18" x="403.93" y="200.44">
+        <g class="lib-plot__candle" data-direction="up" data-key="0">
+          <line class="lib-plot__wick" x1="21.07" x2="21.07" y1="131.24" y2="180.41">
+          <rect class="lib-plot__body" height="18.73" width="18" x="12.07" y="146.46">
+        <g class="lib-plot__candle" data-direction="down" data-key="1">
+          <line class="lib-plot__wick" x1="51.21" x2="51.21" y1="131.24" y2="174.55">
+          <rect class="lib-plot__body" height="12.88" width="18" x="42.21" y="146.46">
+        <g class="lib-plot__candle" data-direction="up" data-key="2">
+          <line class="lib-plot__wick" x1="81.36" x2="81.36" y1="118.36" y2="174.55">
+          <rect class="lib-plot__body" height="24.58" width="18" x="72.36" y="134.75">
+        <g class="lib-plot__candle" data-direction="up" data-key="3">
+          <line class="lib-plot__wick" x1="111.5" x2="111.5" y1="112.51" y2="151.14">
+          <rect class="lib-plot__body" height="5.85" width="18" x="102.5" y="128.9">
+        <g class="lib-plot__candle" data-direction="down" data-key="4">
+          <line class="lib-plot__wick" x1="141.64" x2="141.64" y1="112.51" y2="164.02">
+          <rect class="lib-plot__body" height="19.9" width="18" x="132.64" y="128.9">
+        <g class="lib-plot__candle" data-direction="up" data-key="5">
+          <line class="lib-plot__wick" x1="171.79" x2="171.79" y1="100.8" y2="164.02">
+          <rect class="lib-plot__body" height="31.61" width="18" x="162.79" y="117.19">
+        <g class="lib-plot__candle" data-direction="up" data-key="6">
+          <line class="lib-plot__wick" x1="201.93" x2="201.93" y1="87.92" y2="133.58">
+          <rect class="lib-plot__body" height="12.88" width="18" x="192.93" y="104.31">
+        <g class="lib-plot__candle" data-direction="down" data-key="7">
+          <line class="lib-plot__wick" x1="232.07" x2="232.07" y1="87.92" y2="127.73">
+          <rect class="lib-plot__body" height="7.02" width="18" x="223.07" y="104.31">
+        <g class="lib-plot__candle" data-direction="up" data-key="8">
+          <line class="lib-plot__wick" x1="262.21" x2="262.21" y1="73.87" y2="127.73">
+          <rect class="lib-plot__body" height="19.9" width="18" x="253.21" y="91.43">
+        <g class="lib-plot__candle" data-direction="down" data-key="9">
+          <line class="lib-plot__wick" x1="292.36" x2="292.36" y1="73.87" y2="134.75">
+          <rect class="lib-plot__body" height="26.93" width="18" x="283.36" y="91.43">
+        <g class="lib-plot__candle" data-direction="up" data-key="10">
+          <line class="lib-plot__wick" x1="322.5" x2="322.5" y1="89.09" y2="134.75">
+          <rect class="lib-plot__body" height="12.88" width="18" x="313.5" y="105.48">
+        <g class="lib-plot__candle" data-direction="up" data-key="11">
+          <line class="lib-plot__wick" x1="352.64" x2="352.64" y1="68.02" y2="121.87">
+          <rect class="lib-plot__body" height="19.9" width="18" x="343.64" y="85.58">
+        <g class="lib-plot__candle" data-direction="down" data-key="12">
+          <line class="lib-plot__wick" x1="382.79" x2="382.79" y1="68.02" y2="110.17">
+          <rect class="lib-plot__body" height="7.02" width="18" x="373.79" y="85.58">
+        <g class="lib-plot__candle" data-direction="up" data-key="13">
+          <line class="lib-plot__wick" x1="412.93" x2="412.93" y1="61" y2="110.17">
+          <rect class="lib-plot__body" height="14.05" width="18" x="403.93" y="78.56">
+        <line class="lib-plot__last" x1="6" x2="428" y1="78.56" y2="78.56">
+        <rect class="lib-plot__tag" data-direction="up" height="16" rx="3" width="48" x="430" y="70.56">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 72.54%; transform: translate(0%, -50%)">
+      "$0.50"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 50.03%; transform: translate(0%, -50%)">
+      "$0.55"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 27.51%; transform: translate(0%, -50%)">
+      "$0.60"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 5%; transform: translate(0%, -50%)">
+      "$0.65"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 4.39%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 18"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 16.95%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 29.51%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 22"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 42.07%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 24"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 54.63%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 26"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 67.19%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 28"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 79.75%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 30"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value lib-plot__value--inside" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" style="left: 90.42%; top: 30.22%; transform: translate(0%, -50%)">
+      "$0.59"
+
+## Falling
+<figure aria-label="A100 80GB, price per hour" class="lib-plot lib-candles" data-legend="none" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 480px; aspect-ratio: 480 / 260">
+    <svg aria-label="A100 80GB, price per hour: 10 periods, $1.14 to $1.35, last $1.17, −11.5%" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 480 260">
+      <g class="lib-plot__axes">
+        <line class="lib-plot__grid" data-zero="true" x1="6" x2="428" y1="240" y2="240">
+        <line class="lib-plot__grid" x1="6" x2="428" y1="164.33" y2="164.33">
+        <line class="lib-plot__grid" x1="6" x2="428" y1="88.67" y2="88.67">
+        <line class="lib-plot__grid" x1="6" x2="428" y1="13" y2="13">
+      <g class="lib-plot__marks">
+        <g class="lib-plot__candle" data-direction="down" data-key="0">
+          <line class="lib-plot__wick" x1="27.1" x2="27.1" y1="48.56" y2="117.42">
+          <rect class="lib-plot__body" height="19.67" width="18" x="18.1" y="73.53">
+        <g class="lib-plot__candle" data-direction="up" data-key="1">
+          <line class="lib-plot__wick" x1="69.3" x2="69.3" y1="58.4" y2="117.42">
+          <rect class="lib-plot__body" height="9.84" width="18" x="60.3" y="83.37">
+        <g class="lib-plot__candle" data-direction="down" data-key="2">
+          <line class="lib-plot__wick" x1="111.5" x2="111.5" y1="58.4" y2="137.09">
+          <rect class="lib-plot__body" height="29.51" width="18" x="102.5" y="83.37">
+        <g class="lib-plot__candle" data-direction="down" data-key="3">
+          <line class="lib-plot__wick" x1="153.7" x2="153.7" y1="88.67" y2="146.17">
+          <rect class="lib-plot__body" height="9.84" width="18" x="144.7" y="112.88">
+        <g class="lib-plot__candle" data-direction="up" data-key="4">
+          <line class="lib-plot__wick" x1="195.9" x2="195.9" y1="79.59" y2="146.17">
+          <rect class="lib-plot__body" height="18.92" width="18" x="186.9" y="103.8">
+        <g class="lib-plot__candle" data-direction="down" data-key="5">
+          <line class="lib-plot__wick" x1="238.1" x2="238.1" y1="79.59" y2="165.85">
+          <rect class="lib-plot__body" height="38.59" width="18" x="229.1" y="103.8">
+        <g class="lib-plot__candle" data-direction="down" data-key="6">
+          <line class="lib-plot__wick" x1="280.3" x2="280.3" y1="118.93" y2="174.17">
+          <rect class="lib-plot__body" height="9.08" width="18" x="271.3" y="142.39">
+        <g class="lib-plot__candle" data-direction="up" data-key="7">
+          <line class="lib-plot__wick" x1="322.5" x2="322.5" y1="118.93" y2="174.17">
+          <rect class="lib-plot__body" height="9.08" width="18" x="313.5" y="142.39">
+        <g class="lib-plot__candle" data-direction="down" data-key="8">
+          <line class="lib-plot__wick" x1="364.7" x2="364.7" y1="118.93" y2="184.01">
+          <rect class="lib-plot__body" height="18.92" width="18" x="355.7" y="142.39">
+        <g class="lib-plot__candle" data-direction="down" data-key="9">
+          <line class="lib-plot__wick" x1="406.9" x2="406.9" y1="138.61" y2="210.49">
+          <rect class="lib-plot__body" height="27.24" width="18" x="397.9" y="161.31">
+        <line class="lib-plot__last" x1="6" x2="428" y1="188.55" y2="188.55">
+        <rect class="lib-plot__tag" data-direction="down" height="16" rx="3" width="48" x="430" y="180.55">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 92.31%; transform: translate(0%, -50%)">
+      "$1.10"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 63.2%; transform: translate(0%, -50%)">
+      "$1.20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 34.1%; transform: translate(0%, -50%)">
+      "$1.30"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 90.42%; top: 5%; transform: translate(0%, -50%)">
+      "$1.40"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 5.65%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 18"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 23.23%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 20"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 40.81%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 22"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 58.4%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 24"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 75.98%; top: 96.92%; transform: translate(-50%, -50%)">
+      "Nov 26"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__value lib-plot__value--inside" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" style="left: 90.42%; top: 72.52%; transform: translate(0%, -50%)">
+      "$1.17"

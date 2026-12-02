@@ -3,6 +3,7 @@ import { formatNumber, linePath, niceTicks, slicePath } from './plot';
 import { valueRange } from '../components/CategoryChart/CategoryChart.model';
 import { sliceTurns } from '../components/PieChart/PieChart.model';
 import { progressShare } from '../components/ProgressBar/ProgressBar.model';
+import { formatMoney, formatSignedPercent, seriesChange } from './money';
 
 describe('plot helpers', () => {
   it('rounds ticks to 1, 2, 2.5 or 5 steps', () => {
@@ -34,5 +35,23 @@ describe('plot helpers', () => {
   it('clamps progress and places its target', () => {
     expect(progressShare({ value: 3200, max: 6000, target: 5000 })).toEqual({ at: 53.3, mark: 83.3 });
     expect(progressShare({ value: 140 }).at).toBe(100);
+  });
+});
+
+describe('money', () => {
+  it('writes amounts in their currency', () => {
+    expect(formatMoney(1240.5)).toBe('$1,240.50');
+    expect(formatMoney(-3.2)).toBe('−$3.20');
+    expect(formatMoney(48210, { compact: true })).toBe('$48.2k');
+    expect(formatMoney(0.0421)).toBe('$0.042');
+    expect(formatMoney(0.06)).toBe('$0.06');
+    expect(formatMoney(0.004)).toBe('$0.004');
+    expect(formatMoney(0.00011)).toBe('$0.00011');
+    expect(formatMoney(18.9, { currency: 'EUR', sign: true })).toBe('+€18.90');
+  });
+  it('signs changes', () => {
+    expect(formatSignedPercent(4.71)).toBe('+4.7%');
+    expect(formatSignedPercent(-2.1)).toBe('−2.1%');
+    expect(seriesChange([0.58, 0.62])).toBeCloseTo(6.9, 1);
   });
 });

@@ -59,6 +59,11 @@ import ProgressBar from '../../chart/components/ProgressBar/ProgressBar.svelte';
 import ScatterChart from '../../chart/components/ScatterChart/ScatterChart.svelte';
 import RadarChart from '../../chart/components/RadarChart/RadarChart.svelte';
 import PieChart from '../../chart/components/PieChart/PieChart.svelte';
+import CandleChart from '../../chart/components/CandleChart/CandleChart.svelte';
+import PriceBand from '../../chart/components/PriceBand/PriceBand.svelte';
+import Ticker from '../../chart/components/Ticker/Ticker.svelte';
+import Amount from '../../chart/components/Amount/Amount.svelte';
+import DataTable from '../../chart/components/DataTable/DataTable.svelte';
 import Track from '../../components/Track/Track.svelte';
 import Sparkline from '../../components/Sparkline/Sparkline.svelte';
 import BarList from '../../components/BarList/BarList.svelte';
@@ -187,6 +192,11 @@ export function svelteComponent(name: string): Component<any> {
     ScatterChart,
     RadarChart,
     PieChart,
+    CandleChart,
+    PriceBand,
+    Ticker,
+    Amount,
+    DataTable,
     Track,
     Sparkline,
     BarList,

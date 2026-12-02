@@ -1,5 +1,5 @@
 // Storybook -> Figma for the drawn charts: the use_figma (Plugin API) helpers that build a chart's
-// packed fixtures (scripts/figma/pack-chart.py) into a variant set on the `Charts` page, one variant
+// packed fixtures (scripts/figma/pack-chart.py) into a variant set on the `Data` page, one variant
 // per fixture: the SVG plot imported and recoloured onto the Zen variables, labels as text bound to
 // `color/text/*` and `size/caption`, the legend as auto-layout. Prepend to a use_figma script, then:
 //   return await sheet(page, 'PieChart', 'One line on what it draws.', <packed JSON>, D('PieChart', 'pieChart'));
@@ -54,6 +54,6 @@ async function sheet(page, Name, blurb, data, desc) {
   set.fills = [bound('color/surface/1')]; set.cornerRadius = 12; set.setExplicitVariableModeForCollection(col, M0);
   return { set: set.id, head: head.id, variants: kids.map(c => [c.id, c.name]) };
 }
-const page = figma.root.children.find(p => p.name === 'Charts'); if (!page) throw new Error('no Charts page');
+const page = figma.root.children.find(p => p.name === 'Data'); if (!page) throw new Error('no Data page');
 await figma.setCurrentPageAsync(page);
 const D = (n, l) => `Zen <${n}>. import { ${n} } from '@satoramoto/zen'. Variant "story" = a fixture in src/library/chart/components/${n}/${n}.fixtures.ts (${l}Stories). Generated from Zen's Storybook render, pack Linear, colours bound to the Zen variables.`;

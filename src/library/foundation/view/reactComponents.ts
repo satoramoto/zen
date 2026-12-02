@@ -59,6 +59,11 @@ import { ProgressBar } from '../../chart/components/ProgressBar/ProgressBar';
 import { ScatterChart } from '../../chart/components/ScatterChart/ScatterChart';
 import { RadarChart } from '../../chart/components/RadarChart/RadarChart';
 import { PieChart } from '../../chart/components/PieChart/PieChart';
+import { CandleChart } from '../../chart/components/CandleChart/CandleChart';
+import { PriceBand } from '../../chart/components/PriceBand/PriceBand';
+import { Ticker } from '../../chart/components/Ticker/Ticker';
+import { Amount } from '../../chart/components/Amount/Amount';
+import { DataTable } from '../../chart/components/DataTable/DataTable';
 import { Track } from '../../components/Track/Track';
 import { Sparkline } from '../../components/Sparkline/Sparkline';
 import { BarList } from '../../components/BarList/BarList';
@@ -184,6 +189,11 @@ export function reactComponent(name: string): ComponentType<any> {
     ScatterChart,
     RadarChart,
     PieChart,
+    CandleChart,
+    PriceBand,
+    Ticker,
+    Amount,
+    DataTable,
     Track,
     Sparkline,
     BarList,

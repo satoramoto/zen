@@ -1,0 +1,514 @@
+## Machines
+<div aria-label="Your machines" class="lib-dtable" data-density="regular" data-part="root" role="region" tabindex="0">
+  <table class="lib-dtable__table">
+    <caption class="lib-dtable__caption">
+      <span class="lib-text lib-tone" data-role="label" data-text-size="caption" data-tone="muted">
+        "Your machines"
+    <thead>
+      <tr>
+        <th class="lib-dtable__head" data-align="start" data-kind="text" scope="col">
+          <button class="lib-dtable__sort" data-key="name" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Machine"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="start" data-kind="text" scope="col">
+          <button class="lib-dtable__sort" data-key="kind" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Kind"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="money" scope="col">
+          <button class="lib-dtable__sort" data-key="price" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Price"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="share" scope="col">
+          <button class="lib-dtable__sort" data-key="load" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Load"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th aria-sort="descending" class="lib-dtable__head" data-align="end" data-kind="money" scope="col">
+          <button class="lib-dtable__sort" data-key="earned" data-part="sort" data-sorted="desc" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="primary">
+              "Earned"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="change" scope="col">
+          <button class="lib-dtable__sort" data-key="week" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "7d"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="start" data-kind="spark" scope="col">
+          <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+            "Trend"
+        <th class="lib-dtable__head" data-align="start" data-kind="status" scope="col">
+          <button class="lib-dtable__sort" data-key="status" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Status"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+    <tbody>
+      <tr key=4090>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "RTX 4090 rig"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Desktop"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.62 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="share">
+          <span class="lib-dtable__share">
+            <span aria-hidden="true" class="lib-dtable__bar">
+              <span class="lib-dtable__fill" style="width: 92.3%">
+            <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "84"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$412.00"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="success">
+            "+18.9%"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="RTX 4090 rig Trend, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 22 L16.67 16.55 L33.33 14.73 L50 9.27 L66.67 10.18 L83.33 4.73 L100 2">
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="success">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Online"
+      <tr key=ps5>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "PlayStation 5"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Console"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.21 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="share">
+          <span class="lib-dtable__share">
+            <span aria-hidden="true" class="lib-dtable__bar">
+              <span class="lib-dtable__fill" style="width: 100%">
+            <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "91"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$188.90"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="success">
+            "+4.1%"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="PlayStation 5 Trend, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 22 L16.67 13.43 L33.33 16.29 L50 7.71 L66.67 10.57 L83.33 4.86 L100 2">
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="warning">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Busy"
+      <tr key=mini>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Mac mini M2"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Desktop"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.14 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="share">
+          <span class="lib-dtable__share">
+            <span aria-hidden="true" class="lib-dtable__bar">
+              <span class="lib-dtable__fill" style="width: 41.8%">
+            <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "38"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$96.45"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="danger">
+            "−6.8%"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="Mac mini M2 Trend, down" class="lib-spark" data-direction="down" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 2 L16.67 8.67 L33.33 8.67 L50 15.33 L66.67 22 L83.33 15.33 L100 22">
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="success">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Online"
+      <tr key=deck>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Steam Deck"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Handheld"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.06 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="share">
+          <span class="lib-dtable__share">
+            <span aria-hidden="true" class="lib-dtable__bar">
+              <span class="lib-dtable__fill" style="width: 79.1%">
+            <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "72"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$41.20"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="success">
+            "+12.4%"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="Steam Deck Trend, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 22 L16.67 17 L33.33 17 L50 12 L66.67 7 L83.33 7 L100 2">
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="success">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Online"
+      <tr key=pixel>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Pixel 8"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Phone"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.02 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="share">
+          <span class="lib-dtable__share">
+            <span aria-hidden="true" class="lib-dtable__bar">
+              <span class="lib-dtable__fill" style="width: 13.2%">
+            <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "12"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$7.30"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="muted">
+            "0.0%"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="Pixel 8 Trend, flat" class="lib-spark" data-direction="flat" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 12 L16.67 12 L33.33 12 L50 12 L66.67 12 L83.33 12 L100 12">
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="muted">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Offline"
+    <tfoot>
+      <tr>
+        <th class="lib-dtable__cell lib-dtable__total" data-align="start" scope="row">
+          <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+            "Total"
+        <td class="lib-dtable__cell lib-dtable__total" data-align="start">
+        <td class="lib-dtable__cell lib-dtable__total" data-align="end">
+        <td class="lib-dtable__cell lib-dtable__total" data-align="end">
+        <td class="lib-dtable__cell lib-dtable__total" data-align="end">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+            "$745.85"
+        <td class="lib-dtable__cell lib-dtable__total" data-align="end">
+        <td class="lib-dtable__cell lib-dtable__total" data-align="start">
+        <td class="lib-dtable__cell lib-dtable__total" data-align="start">
+
+## Payouts
+<div aria-label="Payouts" class="lib-dtable" data-density="regular" data-part="root" role="region" tabindex="0">
+  <table class="lib-dtable__table">
+    <caption class="lib-dtable__caption">
+      <span class="lib-text lib-tone" data-role="label" data-text-size="caption" data-tone="muted">
+        "Payouts"
+    <thead>
+      <tr>
+        <th class="lib-dtable__head" data-align="start" data-kind="text" scope="col">
+          <button class="lib-dtable__sort" data-key="date" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Date"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="start" data-kind="text" scope="col">
+          <button class="lib-dtable__sort" data-key="to" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "To"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="number" scope="col">
+          <button class="lib-dtable__sort" data-key="jobs" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Jobs"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="money" scope="col">
+          <button class="lib-dtable__sort" data-key="amount" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Amount"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="start" data-kind="status" scope="col">
+          <button class="lib-dtable__sort" data-key="status" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Status"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+    <tbody>
+      <tr key=p5>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Dec 1"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Bank ··4821"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "1,204"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$318.40"
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="warning">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Pending"
+      <tr key=p4>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Nov 24"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Bank ··4821"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "1,388"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$362.15"
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="success">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Paid"
+      <tr key=p3>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Nov 17"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "USDC wallet"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "1,012"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$255.00"
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="success">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Paid"
+      <tr key=p2>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Nov 10"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Bank ··4821"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "640"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$149.90"
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="danger">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Failed"
+      <tr key=p1>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Nov 3"
+        <td class="lib-dtable__cell" data-align="start" data-kind="text">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "Bank ··4821"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "977"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$240.62"
+        <td class="lib-dtable__cell" data-align="start" data-kind="status">
+          <span class="lib-dtable__status">
+            <span aria-hidden="true" class="lib-dtable__dot" data-tone="success">
+            <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+              "Paid"
+    <tfoot>
+      <tr>
+        <th class="lib-dtable__cell lib-dtable__total" data-align="start" scope="row">
+          <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+            "Total"
+        <td class="lib-dtable__cell lib-dtable__total" data-align="start">
+        <td class="lib-dtable__cell lib-dtable__total" data-align="end">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+            "5,221"
+        <td class="lib-dtable__cell lib-dtable__total" data-align="end">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+            "$1,326.07"
+        <td class="lib-dtable__cell lib-dtable__total" data-align="start">
+
+## Markets
+<div aria-label="Compute prices" class="lib-dtable" data-density="compact" data-part="root" data-striped="true" role="region" tabindex="0">
+  <table class="lib-dtable__table">
+    <caption class="lib-dtable__caption">
+      <span class="lib-text lib-tone" data-role="label" data-text-size="caption" data-tone="muted">
+        "Compute prices"
+    <thead>
+      <tr>
+        <th class="lib-dtable__head" data-align="start" data-kind="text" scope="col">
+          <button class="lib-dtable__sort" data-key="sku" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "SKU"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="money" scope="col">
+          <button class="lib-dtable__sort" data-key="price" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Price"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="change" scope="col">
+          <button class="lib-dtable__sort" data-key="day" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "24h"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="number" scope="col">
+          <button class="lib-dtable__sort" data-key="supply" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Supply"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="start" data-kind="spark" scope="col">
+          <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+            "24h trend"
+    <tbody>
+      <tr key=a100 aria-selected="true" data-selected="true">
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "A100 80GB"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$1.18 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="danger">
+            "−3.2%"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "412 units"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="A100 80GB 24h trend, down" class="lib-spark" data-direction="down" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 2 L20 8.67 L40 5.33 L60 15.33 L80 18.67 L100 22">
+      <tr key=4090>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "RTX 4090"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.62 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="success">
+            "+5.4%"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "1,880 units"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="RTX 4090 24h trend, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 22 L20 17 L40 12 L60 12 L80 7 L100 2">
+      <tr key=m2>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Apple M2"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.14 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="success">
+            "+1.1%"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "6,240 units"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="Apple M2 24h trend, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 22 L20 12 L40 2 L60 12 L80 2 L100 2">
+      <tr key=ps5>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "PS5 GPU"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.21 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="muted">
+            "0.0%"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "3,105 units"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="PS5 GPU 24h trend, flat" class="lib-spark" data-direction="flat" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 12 L20 12 L40 12 L60 12 L80 12 L100 12">
+      <tr key=arm>
+        <th class="lib-dtable__cell lib-dtable__rowhead" data-align="start" data-kind="text" scope="row">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="false" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="primary">
+            "Phone ARM"
+        <td class="lib-dtable__cell" data-align="end" data-kind="money">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "$0.004 / hr"
+        <td class="lib-dtable__cell" data-align="end" data-kind="change">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="danger">
+            "−0.8%"
+        <td class="lib-dtable__cell" data-align="end" data-kind="number">
+          <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-tone="secondary">
+            "51,200 units"
+        <td class="lib-dtable__cell" data-align="start" data-kind="spark">
+          <span aria-label="Phone ARM 24h trend, down" class="lib-spark" data-direction="down" data-part="root" role="img">
+            <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+              <path class="lib-spark__line" d="M0 2 L20 2 L40 22 L60 22 L80 22 L100 22">
+
+## Empty
+<div aria-label="Payouts" class="lib-dtable" data-density="regular" data-part="root" role="region" tabindex="0">
+  <table class="lib-dtable__table">
+    <caption class="lib-dtable__caption">
+      <span class="lib-text lib-tone" data-role="label" data-text-size="caption" data-tone="muted">
+        "Payouts"
+    <thead>
+      <tr>
+        <th class="lib-dtable__head" data-align="start" data-kind="text" scope="col">
+          <button class="lib-dtable__sort" data-key="date" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Date"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+        <th class="lib-dtable__head" data-align="end" data-kind="money" scope="col">
+          <button class="lib-dtable__sort" data-key="amount" data-part="sort" type="button" @click=sort>
+            <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-size="caption" data-tone="secondary">
+              "Amount"
+            <svg aria-hidden="true" class="lib-dtable__arrow" viewBox="0 0 8 8">
+              <path d="M1 2.5 4 5.5 7 2.5">
+    <tbody>
+      <tr>
+        <td class="lib-dtable__empty" colspan="2">
+          <span class="lib-text lib-tone" data-role="body" data-text-size="label" data-tone="muted">
+            "No payouts yet."

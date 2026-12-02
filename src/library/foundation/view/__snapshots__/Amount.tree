@@ -1,0 +1,43 @@
+## Earned
+<div aria-label="Earned this week: $1,240.50, +12.4% vs last week" class="lib-amount" data-direction="up" data-part="root" data-size="heading" role="group">
+  <span class="lib-text lib-tone lib-amount__label" data-role="label" data-text-size="caption" data-tone="muted">
+    "Earned this week"
+  <div class="lib-amount__row">
+    <span class="lib-text lib-tone lib-amount__value" data-part="value" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="heading">
+      "$1,240.50"
+    <span class="lib-amount__change" data-part="change">
+      <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="success">
+        "+12.4%"
+      <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+        "vs last week"
+
+## Balance
+<div aria-label="Balance: $48.2k" class="lib-amount" data-part="root" data-size="display" role="group">
+  <span class="lib-text lib-tone lib-amount__label" data-role="label" data-text-size="caption" data-tone="muted">
+    "Balance"
+  <div class="lib-amount__row">
+    <span class="lib-text lib-tone lib-amount__value" data-part="value" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="display">
+      "$48.2k"
+
+## Price
+<div aria-label="RTX 4090: $0.62 per hr, −3.2% 24h" class="lib-amount" data-direction="down" data-part="root" data-size="label" role="group">
+  <span class="lib-text lib-tone lib-amount__label" data-role="label" data-text-size="caption" data-tone="muted">
+    "RTX 4090"
+  <div class="lib-amount__row">
+    <span class="lib-text lib-tone lib-amount__value" data-part="value" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="label">
+      "$0.62"
+    <span class="lib-text lib-tone" data-part="per" data-role="body" data-text-leading="tight" data-text-size="label" data-tone="muted">
+      "/ hr"
+    <span class="lib-amount__change" data-part="change">
+      <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong" data-tone="danger">
+        "−3.2%"
+      <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+        "24h"
+
+## Credit
+<div aria-label="Refund: +€18.90" class="lib-amount" data-part="root" data-size="heading" role="group">
+  <span class="lib-text lib-tone lib-amount__label" data-role="label" data-text-size="caption" data-tone="muted">
+    "Refund"
+  <div class="lib-amount__row">
+    <span class="lib-text lib-tone lib-amount__value" data-part="value" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="heading">
+      "+€18.90"

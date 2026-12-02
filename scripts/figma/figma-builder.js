@@ -14,7 +14,10 @@ const SIZE = { 11: 'size/caption', 13: 'size/label', 14: 'size/body', 22: 'size/
 const AI = { center: 'CENTER', 'flex-end': 'MAX', end: 'MAX', baseline: 'BASELINE' };
 const JC = { center: 'CENTER', 'space-between': 'SPACE_BETWEEN', 'flex-end': 'MAX', end: 'MAX' };
 function bindSvg(n) { for (const v of n.findAll(x => 'strokes' in x)) { for (const key of ['fills', 'strokes']) { const ps = v[key]; if (!Array.isArray(ps)) continue; v[key] = ps.map(p => p.type === 'SOLID' && HEX[toHex(p.color)] ? figma.variables.setBoundVariableForPaint(p, 'color', HEX[toHex(p.color)]) : p); } } }
+// A text node packed by pack-spec.py, read back into a spec.
+const U = (s) => !Array.isArray(s) ? s : { k: 't', x: s[0], y: s[1], w: s[2], text: s[3], size: s[4], style: { R: 'Regular', M: 'Medium', S: 'Semi Bold', B: 'Bold' }[s[5]], color: String(s[6]).startsWith('#') ? { hex: s[6], a: s[7] } : { v: s[6], a: s[7] }, tracking: s[8], lh: s[9], font: ['Inter', 'IBM Plex Mono'][s[10]] };
 function build(s, parent, px, py) {
+  s = U(s);
   const free = !('layoutMode' in parent) || parent.layoutMode === 'NONE';
   if (s.k === 't') {
     const t = figma.createText(); t.fontName = { family: s.font, style: s.style }; t.characters = s.text; t.fontSize = s.size;

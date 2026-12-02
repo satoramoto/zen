@@ -47,6 +47,11 @@ import { ProgressBarDom } from '../../chart/components/ProgressBar/ProgressBar.d
 import { ScatterChartDom } from '../../chart/components/ScatterChart/ScatterChart.dom';
 import { RadarChartDom } from '../../chart/components/RadarChart/RadarChart.dom';
 import { PieChartDom } from '../../chart/components/PieChart/PieChart.dom';
+import { CandleChartDom } from '../../chart/components/CandleChart/CandleChart.dom';
+import { PriceBandDom } from '../../chart/components/PriceBand/PriceBand.dom';
+import { TickerDom } from '../../chart/components/Ticker/Ticker.dom';
+import { AmountDom } from '../../chart/components/Amount/Amount.dom';
+import { DataTableDom } from '../../chart/components/DataTable/DataTable.dom';
 import { TrackDom } from '../../components/Track/Track.dom';
 import { SparklineDom } from '../../components/Sparkline/Sparkline.dom';
 import { BarListDom } from '../../components/BarList/BarList.dom';
@@ -101,6 +106,11 @@ export function domParts(): Readonly<Record<string, DomPartDefinition>> {
     ScatterChart: ScatterChartDom,
     RadarChart: RadarChartDom,
     PieChart: PieChartDom,
+    CandleChart: CandleChartDom,
+    PriceBand: PriceBandDom,
+    Ticker: TickerDom,
+    Amount: AmountDom,
+    DataTable: DataTableDom,
     Track: TrackDom,
     Sparkline: SparklineDom,
     BarList: BarListDom,
