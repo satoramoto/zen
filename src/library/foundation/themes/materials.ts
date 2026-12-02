@@ -827,6 +827,12 @@ export const blueprintMaterials: Materials = {
   well: { fill: 'var(--surface-2)', shadow: 'inset 0 0 0 var(--border-width) var(--border)', texture: 'none' },
 };
 
+// ── Graphite, Porcelain, X32: opaque desktop panels (Figma zen collection) ───────────────────────
+// Linear's layered card and segmented chip, at each mode's own corners.
+export const graphiteMaterials: Materials = { ...linearMaterials, id: 'graphite', label: 'Graphite (opaque, 3px)', radiusControl: '3px', radiusCard: '4px', radiusInput: '3px' };
+export const porcelainMaterials: Materials = { ...linearMaterials, id: 'porcelain', label: 'Porcelain (opaque, 6px)', radiusControl: '6px', radiusCard: '8px', radiusInput: '6px' };
+export const x32Materials: Materials = { ...linearMaterials, id: 'x32', label: 'X32 (console steel, 2px)', radiusControl: '2px', radiusCard: '3px', radiusInput: '2px' };
+
 export const materials: Materials[] = [
   pushMaterials,
   push3Materials,
@@ -836,4 +842,4 @@ export const materials: Materials[] = [
   hardwareMaterials,
   frostMaterials,
   panelMaterials,
-  mixflowMaterials, consoleMaterials, blueprintMaterials];
+  mixflowMaterials, consoleMaterials, blueprintMaterials, graphiteMaterials, porcelainMaterials, x32Materials];
