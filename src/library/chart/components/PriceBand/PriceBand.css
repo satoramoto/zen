@@ -12,7 +12,7 @@
 .lib-priceband__limit { position: absolute; inset-block: calc(var(--space-2) * -1); inline-size: calc(var(--border-width) * 2); transform: translateX(-50%); border-radius: var(--radius-pill); }
 .lib-priceband__price { background: var(--text-1); }
 .lib-priceband__limit { background: var(--accent); }
-.lib-priceband__limit::before { content: ''; position: absolute; inset-block-start: 0; inset-inline-start: 0; inline-size: var(--space-2); block-size: var(--space-2); background: var(--accent); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.lib-priceband__flag { position: absolute; inset-block-start: 0; inset-inline-start: 0; inline-size: var(--space-2); block-size: var(--space-2); fill: var(--accent); overflow: visible; }
 .lib-priceband__scale { display: flex; justify-content: space-between; }
 .lib-priceband__figures { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0; }
 .lib-priceband__figure { display: grid; gap: calc(var(--space-1) / 2); }

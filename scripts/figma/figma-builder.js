@@ -41,6 +41,7 @@ function build(s, parent, px, py) {
   if (s.stroke && s.stroke.c) { f.strokes = [paint(s.stroke.c)]; f.strokeAlign = 'INSIDE'; const w = s.stroke.w; if (w.every(x => x === w[0])) { f.strokeWeight = w[0]; if (w[0] === 1) f.setBoundVariable('strokeWeight', V['border-width']); } else [f.strokeTopWeight, f.strokeRightWeight, f.strokeBottomWeight, f.strokeLeftWeight] = w; }
   if (s.r) { [f.topLeftRadius, f.topRightRadius, f.bottomRightRadius, f.bottomLeftRadius] = s.r.map(x => Math.min(x, Math.min(s.w, s.h) / 2)); if (s.r.every(x => x === 6)) for (const k of ['topLeftRadius', 'topRightRadius', 'bottomRightRadius', 'bottomLeftRadius']) f.setBoundVariable(k, V['radius/control']); }
   if (s.o !== undefined) f.opacity = s.o;
+  if (s.clip) f.clipsContent = true;
   if (s.fx) f.effects = s.fx.map(e => ({ type: 'DROP_SHADOW', color: { ...hex(e.hex), a: e.a }, offset: { x: e.x, y: e.y }, radius: e.blur, spread: e.spread, visible: true, blendMode: 'NORMAL' }));
   for (const c of s.c || []) build(c, f, s.x, s.y);
   if (s.al && s.al.hug) { if (f.layoutMode === 'HORIZONTAL') f.primaryAxisSizingMode = 'AUTO'; else f.counterAxisSizingMode = 'AUTO'; }

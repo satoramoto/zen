@@ -1,0 +1,13 @@
+// Storybook -> Figma: base64 + raw-deflate decoding for use_figma scripts, which have no atob or
+// DecompressionStream. `unpack(text)` reads a page that pack-page.py --deflate wrote.
+function B64(s){const A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/',m={};for(let i=0;i<64;i++)m[A[i]]=i;s=s.replace(/[^A-Za-z0-9+/]/g,'');const o=new Uint8Array(s.length*3>>2);let b=0,n=0,j=0;for(const c of s){b=b<<6|m[c];n+=6;if(n>=8){n-=8;o[j++]=b>>n&255}}return o.subarray(0,j)}
+function INF(d){let p=0,bb=0,bc=0;const out=[];const bit=()=>{if(!bc){bb=d[p++];bc=8}const v=bb&1;bb>>=1;bc--;return v};const bits=n=>{let v=0;for(let i=0;i<n;i++)v|=bit()<<i;return v};
+const mk=L=>{const cnt=new Array(16).fill(0),off=[0],sym=[];for(const l of L)cnt[l]++;cnt[0]=0;for(let i=1;i<16;i++)off[i]=off[i-1]+cnt[i-1];L.forEach((l,s)=>{if(l)sym[off[l]++]=s});return{cnt,sym}};
+const dec=t=>{let c=0,f=0,i=0;for(let l=1;l<16;l++){c|=bit();const n=t.cnt[l];if(c-n<f)return t.sym[i+c-f];i+=n;f+=n;f<<=1;c<<=1}throw 'bad'};
+const LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577],DE=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+let last;do{last=bit();const t=bits(2);if(t===0){bc=0;const len=d[p]|d[p+1]<<8;p+=4;for(let i=0;i<len;i++)out.push(d[p++]);continue}let lt,dt;
+if(t===1){const L=[];for(let i=0;i<288;i++)L[i]=i<144?8:i<256?9:i<280?7:8;lt=mk(L);dt=mk(new Array(30).fill(5))}else{const hl=bits(5)+257,hd=bits(5)+1,hc=bits(4)+4,O=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],CL=new Array(19).fill(0);for(let i=0;i<hc;i++)CL[O[i]]=bits(3);const ct=mk(CL),L=[];while(L.length<hl+hd){const s=dec(ct);if(s<16)L.push(s);else if(s===16){const r=L[L.length-1],n=bits(2)+3;for(let i=0;i<n;i++)L.push(r)}else{const n=s===17?bits(3)+3:bits(7)+11;for(let i=0;i<n;i++)L.push(0)}}lt=mk(L.slice(0,hl));dt=mk(L.slice(hl))}
+for(;;){const s=dec(lt);if(s<256)out.push(s);else if(s===256)break;else{const k=s-257,len=LB[k]+bits(LE[k]),dk=dec(dt),dist=DB[dk]+bits(DE[dk]);for(let i=0;i<len;i++)out.push(out[out.length-dist])}}}while(!last);
+return out}
+function UTF8(a){let s='',i=0;while(i<a.length){const c=a[i++];if(c<128)s+=String.fromCharCode(c);else if(c<224)s+=String.fromCharCode((c&31)<<6|a[i++]&63);else if(c<240)s+=String.fromCharCode((c&15)<<12|(a[i++]&63)<<6|a[i++]&63);else{const cp=((c&7)<<18|(a[i++]&63)<<12|(a[i++]&63)<<6|a[i++]&63)-65536;s+=String.fromCharCode(55296+(cp>>10),56320+(cp&1023))}}return s}
+const unpack=(s)=>JSON.parse(UTF8(INF(B64(s))));

@@ -9,7 +9,7 @@ truth for how a part looks. Two paths connect them:
   written out as a story that draws the same screen with Zen's own React.
 
 Pilot file: [Zen Library (pilot)](https://www.figma.com/design/MV0NEFy2DgoYYfeQ0ygOiF), pages
-`Components` and `Sketch`. Pilot story: `Core/Screens/Figma sketch`
+`Components`, `Sketch`, `Data`, `Layouts`, `Icons` and one `Opal · <group>` page per sidebar group. Pilot story: `Core/Screens/Figma sketch`
 (`src/library/screens/FigmaSketch/`).
 
 ## Tokens → variables
@@ -51,7 +51,7 @@ The data parts are on the library file's `Data` page (it was `Charts`), one comp
 and one variant per fixture, in three sections with a coverage table against Figma's community Data
 Visualization starter kit:
 
-- **Figures and money**: FigureStrip, Amount, Ticker, PriceBand.
+- **Figures and money**: FigureStrip, Amount, Ticker, PriceBand, BarList.
 - **Tables**: DataTable (sortable heads, totals, density, money, change, spark, status and share cells).
 - **Charts**: the drawn charts (`src/library/chart/components/`: CategoryChart, PieChart, RadarChart,
   ScatterChart, ProgressBar, CandleChart) plus Sparkline and TimeChart.
@@ -74,8 +74,35 @@ The drawn charts are packed small enough for one `use_figma` call per part:
 3. A `use_figma` script that starts with `scripts/figma/figma-chart-sheet.js` calls `sheet(…)` with
    the packed JSON.
 
-Known gaps: CSS-generated marks (PriceBand's limit flag, DataTable's hidden sort arrows) are not
-captured, and BarList is not on the page yet.
+Marks drawn only by CSS (a `::before` triangle) are not captured, so a part draws them as an inline
+SVG instead (PriceBand's limit flag). Rows that are `display: contents` (BarList's items) are lifted
+into their grid by the capture. DataTable's sort arrows show on the `Sorting` variant; the arrows a
+head shows only on hover (opacity 0) are dropped.
+
+## Opal screens and layouts
+
+The opal app is recreated screen by screen from its Storybook (`pages-*` stories), so a screen can be
+sketched and changed in Figma with the parts it is really made of:
+
+- `Layouts` holds `Opal/Sidebar`, the app shell's navigation as one component. Every screen draws an
+  instance of it with its own link marked, so a change to the sidebar reaches every screen.
+- `Icons` holds each icon once, as a component keyed `icon/<hash>` of its SVG; screens use instances.
+- `Opal · Overview`, `· Deployments`, `· Vast.ai`, `· Salad`, `· GPU.ai`, `· Find` and
+  `· Follow and set up` hold the screens of that sidebar group as 1440-wide frames, left to right.
+
+To build or rebuild a screen:
+
+1. `capture-story.mjs` and `reduce-capture.py` the page story, as above (opal's Storybook).
+2. `python3 scripts/figma/pack-page.py specs/<page>.json --deflate [--max-h=1200]` packs it: frames
+   and text become arrays, names, paints, layouts and icons go into tables, the sidebar is left out,
+   long tables keep 6 rows, and the JSON is raw-deflated and base64'd (about a fifth of the size).
+3. A `use_figma` script made of `scripts/figma/figma-page-builder.js` and `scripts/figma/figma-inflate.js`,
+   then `await place(unpack('<packed>'), '<group>', '<screen>')` per screen and `return out;`. Three
+   screens fit in one call. `place` replaces a frame of the same name on that page.
+
+Known gaps: gradients are drawn flat, canvas charts (Lightweight Charts) are left as placeholders on
+the screens, and the marked sidebar link is found by its text, so two links with the same label
+(the two Autopilots) both match the first.
 
 ## Figma → story
 

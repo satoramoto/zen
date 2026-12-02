@@ -47,6 +47,7 @@ def red(n, ox, oy, tm, imgs, outdir):
     if n.get('pseudo'):
         return None
     out = {'k': 'f', 'n': n['name'], 'x': round(n['x'] - ox, 1), 'y': round(n['y'] - oy, 1), 'w': round(n['w'], 1), 'h': round(n['h'], 1)}
+    if any(v in (n.get('overflow') or '') for v in ('hidden', 'auto', 'scroll', 'clip')): out['clip'] = 1
     f = color(n['bg'], 'fill', tm)
     if f: out['fill'] = f
     b = n.get('border', {})

@@ -63,7 +63,9 @@ export function priceBandView(props: PriceBandModelProps): Node {
       'div',
       { class: 'lib-priceband__rail', 'data-part': 'rail', 'aria-hidden': 'true' },
       h('span', { class: 'lib-priceband__range', 'data-part': 'range', style: styleText({ left: `${bandAt(low, scale)}%`, width: `${Number((bandAt(high, scale) - bandAt(low, scale)).toFixed(2))}%` }) }),
-      when(limit !== undefined, () => h('span', { class: 'lib-priceband__limit', 'data-part': 'limit', style: styleText({ left: `${bandAt(limit!, scale)}%` }) })),
+      when(limit !== undefined, () => h('span', { class: 'lib-priceband__limit', 'data-part': 'limit', style: styleText({ left: `${bandAt(limit!, scale)}%` }) },
+        h('svg', { class: 'lib-priceband__flag', viewBox: '0 0 8 8', 'aria-hidden': 'true' }, h('path', { d: 'M0 0 8 4 0 8Z' })),
+      )),
       h('span', { class: 'lib-priceband__price', 'data-part': 'price', style: styleText({ left: `${bandAt(price, scale)}%` }) }),
     ),
     h(

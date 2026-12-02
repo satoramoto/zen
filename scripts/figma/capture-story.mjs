@@ -16,7 +16,7 @@ const tree = await p.evaluate(() => {
     const cs = getComputedStyle(el); const r = el.getBoundingClientRect();
     if (cs.display === 'none' || cs.visibility === 'hidden' || (cs.position === 'absolute' && cs.clip && cs.clip.startsWith('rect(0')) || (cs.clipPath && cs.clipPath.includes('inset(50%'))) return null;
     if (r.width <= 1 && r.height <= 1 && el.tagName !== 'svg' && el.children.length === 0) return null;
-    if (r.width === 0 && r.height === 0 && el.tagName !== 'svg') { const kids = [...el.children].map((c) => walk(c, depth + 1)).filter(Boolean); return kids.length === 1 ? kids[0] : null; }
+    if (r.width === 0 && r.height === 0 && el.tagName !== 'svg') { const kids = [...el.children].map((c) => walk(c, depth + 1)).filter(Boolean); return kids.length === 1 ? kids[0] : kids.length ? { flatten: kids } : null; }
     const n = { tag: el.tagName.toLowerCase(), name: el.getAttribute('data-part') || (el.className && el.className.baseVal === undefined ? String(el.className).split(' ')[0] : el.tagName.toLowerCase()),
       x: r.x - R.x, y: r.y - R.y, w: r.width, h: r.height, bg: cs.backgroundColor, opacity: cs.opacity,
       radius: [px(cs.borderTopLeftRadius), px(cs.borderTopRightRadius), px(cs.borderBottomRightRadius), px(cs.borderBottomLeftRadius)],
@@ -37,7 +37,7 @@ const tree = await p.evaluate(() => {
         const rg = document.createRange(); rg.selectNodeContents(ch); const tr = rg.getBoundingClientRect();
         n.children.push({ tag: '#text', text: ch.textContent.replace(/\s+/g, ' ').trim(), x: tr.x - R.x, y: tr.y - R.y, w: tr.width, h: tr.height,
           font: cs.fontFamily, size: px(cs.fontSize), weight: cs.fontWeight, color: cs.color, tracking: cs.letterSpacing, lh: cs.lineHeight, transform: cs.textTransform, align: cs.textAlign });
-      } else if (ch.nodeType === 1) { const c = walk(ch, depth + 1); if (c) n.children.push(c); }
+      } else if (ch.nodeType === 1) { const c = walk(ch, depth + 1); if (c) n.children.push(...(c.flatten || [c])); }
     }
     for (const pseudo of ['::before', '::after']) {
       const k = getComputedStyle(el, pseudo); if (k.content && k.content !== 'none' && k.content !== 'normal' && (k.backgroundColor !== 'rgba(0, 0, 0, 0)' || k.borderTopWidth !== '0px'))
