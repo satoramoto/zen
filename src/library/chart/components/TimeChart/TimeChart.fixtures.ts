@@ -40,4 +40,6 @@ export const timeChartStories = defineFixtures<TimeChartModelProps>()({
   Empty: { args: { series: [{ name: 'KRX', points: [[START, 1]] }], label: 'KRX yield per hash', empty: 'One reading so far. The line starts with the next collector run.' } },
   /** Volume-like bars, no legend, short. */
   Bars: { args: { series: [{ name: 'Runs', kind: 'histogram', points: walk(30, DAY, 40, 0, 0.3) }], legend: false, height: 120, spans: false, label: 'Runs a day' } },
+  /** As tall as its box: a page template's chart slot, or a panel stretched beside a taller one. */
+  Fill: { args: { series: [yieldSeries], height: 'fill', spans: false, label: 'KRX yield per hash', format: { unit: 'USD / H/s / day', digits: 2 } } },
 });

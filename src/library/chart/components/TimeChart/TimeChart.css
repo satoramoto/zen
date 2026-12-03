@@ -4,13 +4,15 @@
 .lib-chart {
   --lib-chart-h: 240;
   display: grid;
+  grid-template-areas: 'head' 'plot';
+  grid-template-rows: auto auto;
   gap: var(--space-2);
   min-width: 0;
   color: var(--text-1);
   font-family: var(--font-sans);
 }
 
-.lib-chart__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); }
+.lib-chart__head { grid-area: head; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); }
 
 .lib-chart__legend { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: 0; padding: 0; list-style: none; }
 .lib-chart__key { --lib-chart-series: var(--hue-1); display: inline-flex; align-items: baseline; gap: var(--space-1); white-space: nowrap; }
@@ -22,10 +24,17 @@
 .lib-chart__key[data-kind='baseline'] .lib-chart__swatch { background: linear-gradient(90deg, var(--success) 50%, var(--danger) 50%); }
 aa.lib-chart__name:hover { text-decoration-color: currentColor; }
 
+.lib-chart__plot, .lib-chart__empty { grid-area: plot; }
 .lib-chart__plot { position: relative; block-size: calc(var(--lib-chart-h) * 0.0625rem); min-width: 0; }
 
-.lib-chart__readout { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); min-height: calc(var(--size-label) * 1.5); }
-.lib-chart__readout[hidden] { display: flex; visibility: hidden; }
+/* Filling: the chart is as tall as its box, the plot taking what the head leaves. */
+.lib-chart[data-fill='true'] { block-size: 100%; grid-template-rows: auto minmax(0, 1fr); }
+.lib-chart[data-fill='true'] .lib-chart__plot { block-size: auto; min-block-size: 10rem; }
+
+/* The readout of the moment under the pointer sits over the plot's top-left corner, as a trading
+   chart's does, so the chart keeps no empty row for it while the pointer is elsewhere. */
+.lib-chart__readout { grid-area: plot; align-self: start; justify-self: start; z-index: 1; display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); max-inline-size: calc(100% - var(--space-6) * 2); padding: 2px var(--space-2); border-radius: var(--radius-control); background: color-mix(in oklab, var(--surface-1) 85%, transparent); pointer-events: none; }
+.lib-chart__readout[hidden] { display: none; }
 
 .lib-chart__empty { margin: 0; padding: var(--space-6) var(--space-4); text-align: center; border: var(--border-width) dashed var(--border); border-radius: var(--radius-card); }
 

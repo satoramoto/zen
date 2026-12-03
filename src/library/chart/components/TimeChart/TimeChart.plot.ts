@@ -14,10 +14,17 @@ export interface TimeChartParams {
   lines?: readonly ChartLine[];
   markers?: readonly ChartMarker[];
   format?: ValueFormat;
-  /** The plot's height in px, and its size when the box can't be measured. */
-  height: number;
+  /** The plot's height in px, and its size when the box can't be measured; `fill` takes its box's. */
+  height: number | 'fill';
   /** The moment the pointer is at, in epoch ms, or null when it leaves. */
   onHover?: (time: number | null) => void;
+}
+
+/** A CSS length in px (px or rem at 16px), or undefined when it isn't one. */
+function px(value: string): number | undefined {
+  const n = parseFloat(value);
+  if (!Number.isFinite(n)) return undefined;
+  return value.trim().endsWith('rem') ? Math.round(n * 16) : Math.round(n);
 }
 
 type Lib = typeof import('lightweight-charts');
@@ -86,6 +93,8 @@ export function bindTimeChart(node: HTMLElement, initial: TimeChartParams) {
       crosshair: colour('--accent'),
       tone: (tone: ChartTone = 'accent') => colour(TONE_VAR[tone]),
       font: getComputedStyle(node).getPropertyValue('--font-sans').trim() || 'system-ui, sans-serif',
+      // The axes read at the caption size, like every other aside.
+      size: px(getComputedStyle(node).getPropertyValue('--size-caption')) ?? 12,
     };
   };
 
@@ -99,7 +108,7 @@ export function bindTimeChart(node: HTMLElement, initial: TimeChartParams) {
     if (!chart || !lib) return;
     const p = palette();
     chart.applyOptions({
-      layout: { background: { type: lib.ColorType.Solid, color: 'transparent' }, textColor: p.text, fontFamily: p.font, attributionLogo: true },
+      layout: { background: { type: lib.ColorType.Solid, color: 'transparent' }, textColor: p.text, fontFamily: p.font, fontSize: p.size, attributionLogo: true },
       grid: { vertLines: { color: p.fade(p.grid, 0.6) }, horzLines: { color: p.fade(p.grid, 0.6) } },
       crosshair: { vertLine: { color: p.crosshair, labelBackgroundColor: p.crosshair }, horzLine: { color: p.crosshair, labelBackgroundColor: p.crosshair } },
       rightPriceScale: { borderColor: p.grid },
@@ -210,7 +219,7 @@ export function bindTimeChart(node: HTMLElement, initial: TimeChartParams) {
         if (destroyed) return;
         lib = loaded;
         const measured = typeof ResizeObserver !== 'undefined';
-        chart = loaded.createChart(node, { autoSize: measured, ...(measured ? {} : { width: node.clientWidth || 600, height: params.height }), handleScale: { axisPressedMouseMove: true }, rightPriceScale: { scaleMargins: { top: 0.12, bottom: 0.08 } }, timeScale: { timeVisible: true, secondsVisible: false, rightOffset: 3 } });
+        chart = loaded.createChart(node, { autoSize: measured, ...(measured ? {} : { width: node.clientWidth || 600, height: params.height === 'fill' ? node.clientHeight || 240 : params.height }), handleScale: { axisPressedMouseMove: true }, rightPriceScale: { scaleMargins: { top: 0.12, bottom: 0.08 } }, timeScale: { timeVisible: true, secondsVisible: false, rightOffset: 3 } });
         chart.subscribeCrosshairMove(hover);
         node.dataset.chart = 'drawn';
         data();

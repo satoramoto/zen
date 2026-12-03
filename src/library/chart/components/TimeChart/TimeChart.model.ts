@@ -38,8 +38,8 @@ export interface TimeChartModelProps {
   /** The chosen span, by position; leave it out and the chart keeps its own, starting on the last. */
   span?: number;
   onSpan?(index: number): void;
-  /** In px. Default 240. */
-  height?: number;
+  /** In px, or `fill` to take the height of its box (a template's chart slot, a stretched panel). Default 240. */
+  height?: number | 'fill';
   /** The chart's accessible name. */
   label?: string;
   /** What it says with too few readings (an `empty` slot takes its place). */
@@ -90,7 +90,7 @@ export function timeChartView(props: TimeChartModelProps, state: TimeChartState 
 
   return h(
     'div',
-    { class: 'lib-chart', 'data-part': 'root', role: 'group', 'aria-label': label, 'data-rebased': rebase ? 'true' : undefined },
+    { class: 'lib-chart', 'data-part': 'root', role: 'group', 'aria-label': label, 'data-rebased': rebase ? 'true' : undefined, 'data-fill': height === 'fill' ? 'true' : undefined },
     when(legend || spans.length > 0, () =>
       h(
         'div',
@@ -144,7 +144,7 @@ export function timeChartView(props: TimeChartModelProps, state: TimeChartState 
             'data-part': 'plot',
             role: 'img',
             'aria-label': label ? `${label}: ${sentence}` : sentence,
-            style: styleText({ '--lib-chart-h': String(height) }),
+            style: height === 'fill' ? undefined : styleText({ '--lib-chart-h': String(height) }),
           }),
           { bind: [['timeChart', { series, rebase, span, lines, markers, format, height, onHover: 'hover' }]] },
         )
