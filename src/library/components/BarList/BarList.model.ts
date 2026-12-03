@@ -32,7 +32,8 @@ export function barListView({ items, label }: BarListModelProps): Node {
     { class: 'lib-bars', 'data-part': 'root', 'aria-label': label },
     each(
       items as BarListItem[],
-      (item) => item.name,
+      // Two items may share a name (two hosts with the same card), so the key carries the position too.
+      (item, i) => `${i}:${item.name}`,
       (item, i) =>
         h(
           'li',

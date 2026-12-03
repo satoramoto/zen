@@ -18,4 +18,6 @@ export const barListStories = defineFixtures<BarListModelProps>()({
   },
   /** Plain names, no notes. */
   Plain: { args: { items: [{ name: 'CPU', value: 30 }, { name: 'GPU', value: 90 }] } },
+  /** Notes on some items only, and two items with one name: each item keeps its own row. */
+  Mixed: { args: { items: [{ name: 'A100', value: 0.3, display: '$0.30', note: 'h-12' }, { name: 'RTX 4090', value: 0.21, display: '$0.21', note: 'h-7781' }, { name: 'RTX 4090', value: 0.12, display: '$0.12' }] } },
 });

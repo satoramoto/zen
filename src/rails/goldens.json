@@ -211,6 +211,32 @@
     "dom": "<ul class=\"lib-bars\" data-part=\"root\">\n  <li class=\"lib-bars__item\" data-part=\"item\">\n    <span class=\"lib-bars__name lib-text lib-tone\" data-role=\"body\" data-text-size=\"label\">\n      \"CPU\"\n    <span aria-hidden=\"true\" class=\"lib-bars__rail\">\n      <i class=\"lib-bars__bar\" style=\"width: 33.3%\">\n    <span class=\"lib-bars__value lib-text lib-tone\" data-role=\"body\" data-tabular=\"\" data-text-size=\"label\" data-text-weight=\"strong\">\n      \"30\"\n  <li class=\"lib-bars__item\" data-part=\"item\">\n    <span class=\"lib-bars__name lib-text lib-tone\" data-role=\"body\" data-text-size=\"label\">\n      \"GPU\"\n    <span aria-hidden=\"true\" class=\"lib-bars__rail\">\n      <i class=\"lib-bars__bar\" style=\"width: 100%\">\n    <span class=\"lib-bars__value lib-text lib-tone\" data-role=\"body\" data-tabular=\"\" data-text-size=\"label\" data-text-weight=\"strong\">\n      \"90\""
   },
   {
+    "part": "BarList",
+    "story": "Mixed",
+    "props": {
+      "items": [
+        {
+          "name": "A100",
+          "value": 0.3,
+          "display": "$0.30",
+          "note": "h-12"
+        },
+        {
+          "name": "RTX 4090",
+          "value": 0.21,
+          "display": "$0.21",
+          "note": "h-7781"
+        },
+        {
+          "name": "RTX 4090",
+          "value": 0.12,
+          "display": "$0.12"
+        }
+      ]
+    },
+    "dom": "<ul class=\"lib-bars\" data-part=\"root\">\n  <li class=\"lib-bars__item\" data-part=\"item\">\n    <span class=\"lib-bars__name lib-text lib-tone\" data-role=\"body\" data-text-size=\"label\">\n      \"A100\"\n    <span aria-hidden=\"true\" class=\"lib-bars__rail\">\n      <i class=\"lib-bars__bar\" style=\"width: 100%\">\n    <span class=\"lib-bars__value lib-text lib-tone\" data-role=\"body\" data-tabular=\"\" data-text-size=\"label\" data-text-weight=\"strong\">\n      \"$0.30\"\n    <span class=\"lib-bars__note lib-text lib-tone\" data-role=\"body\" data-text-size=\"caption\" data-tone=\"muted\">\n      \"h-12\"\n  <li class=\"lib-bars__item\" data-part=\"item\">\n    <span class=\"lib-bars__name lib-text lib-tone\" data-role=\"body\" data-text-size=\"label\">\n      \"RTX 4090\"\n    <span aria-hidden=\"true\" class=\"lib-bars__rail\">\n      <i class=\"lib-bars__bar\" style=\"width: 70%\">\n    <span class=\"lib-bars__value lib-text lib-tone\" data-role=\"body\" data-tabular=\"\" data-text-size=\"label\" data-text-weight=\"strong\">\n      \"$0.21\"\n    <span class=\"lib-bars__note lib-text lib-tone\" data-role=\"body\" data-text-size=\"caption\" data-tone=\"muted\">\n      \"h-7781\"\n  <li class=\"lib-bars__item\" data-part=\"item\">\n    <span class=\"lib-bars__name lib-text lib-tone\" data-role=\"body\" data-text-size=\"label\">\n      \"RTX 4090\"\n    <span aria-hidden=\"true\" class=\"lib-bars__rail\">\n      <i class=\"lib-bars__bar\" style=\"width: 40%\">\n    <span class=\"lib-bars__value lib-text lib-tone\" data-role=\"body\" data-tabular=\"\" data-text-size=\"label\" data-text-weight=\"strong\">\n      \"$0.12\""
+  },
+  {
     "part": "FigureStrip",
     "story": "Today",
     "props": {

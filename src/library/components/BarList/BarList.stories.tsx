@@ -39,3 +39,4 @@ export const HalfTheLargest: Story = scenario(
 
 /** Names only. */
 export const Plain: Story = story(s.Plain);
+export const Mixed: Story = story(s.Mixed);
