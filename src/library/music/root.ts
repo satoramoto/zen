@@ -16,6 +16,7 @@ export { SectionName, type SectionNameProps, type SectionState } from './compone
 export { PartMarks, type PartMarksProps } from './components/PartMarks/PartMarks';
 export { SoundCell, type SoundCellProps } from './components/SoundCell/SoundCell';
 export { RackCell, type RackCellProps } from './components/RackCell/RackCell';
+export { InsertSlot, type InsertSlotProps, type InsertSlotState, type InsertOpenKeys } from './components/InsertSlot/InsertSlot';
 
 // The live workspace's parts, and the plain data they share (docs/live-workspace.md).
 export * from './model/live.model';

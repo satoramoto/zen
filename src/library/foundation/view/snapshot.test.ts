@@ -24,6 +24,8 @@ import { faderView } from '../../music/components/Fader/Fader.model';
 import { faderStories } from '../../music/components/Fader/Fader.fixtures';
 import { sendReadoutView } from '../../music/components/SendReadout/SendReadout.model';
 import { sendReadoutStories } from '../../music/components/SendReadout/SendReadout.fixtures';
+import { insertSlotView } from '../../music/components/InsertSlot/InsertSlot.model';
+import { insertSlotStories } from '../../music/components/InsertSlot/InsertSlot.fixtures';
 import { keysView } from '../../music/components/Keys/Keys.model';
 import { keysStories } from '../../music/components/Keys/Keys.fixtures';
 import { chordReadoutView, type ChordReadoutModelProps } from '../../music/components/ChordReadout/ChordReadout.model';
@@ -163,6 +165,7 @@ snapshot('Pad', (props) => padView(props as Parameters<typeof padView>[0]), padS
 snapshot('BarBeat', (props) => barBeatView(props), barBeatStories);
 snapshot('Fader', (props) => faderView(props as Parameters<typeof faderView>[0]), faderStories);
 snapshot('SendReadout', (props) => sendReadoutView(props as Parameters<typeof sendReadoutView>[0]), sendReadoutStories);
+snapshot('InsertSlot', (props) => insertSlotView(props as Parameters<typeof insertSlotView>[0]), insertSlotStories);
 snapshot('Keys', (props) => keysView(props as Parameters<typeof keysView>[0]), keysStories);
 snapshot('ChordReadout', (props) => chordReadoutView(props as ChordReadoutModelProps), chordReadoutStories);
 snapshot('PartMarks', (props) => partMarksView(props as PartMarksModelProps)!, partMarksStories);
