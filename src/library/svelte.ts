@@ -68,6 +68,7 @@ import SectionNameSvelte from './music/components/SectionName/SectionName.svelte
 import TempoReadoutSvelte from './music/components/TempoReadout/TempoReadout.svelte';
 import BarReadoutSvelte from './music/components/BarReadout/BarReadout.svelte';
 import SendReadoutSvelte from './music/components/SendReadout/SendReadout.svelte';
+import InsertSlotSvelte from './music/components/InsertSlot/InsertSlot.svelte';
 import SoundCellSvelte from './music/components/SoundCell/SoundCell.svelte';
 import RackCellSvelte from './music/components/RackCell/RackCell.svelte';
 import type { PadModelProps } from './music/components/Pad/Pad.model';
@@ -81,6 +82,7 @@ import type { SectionNameModelProps } from './music/components/SectionName/Secti
 import type { TempoReadoutModelProps } from './music/components/TempoReadout/TempoReadout.model';
 import type { BarReadoutModelProps } from './music/components/BarReadout/BarReadout.model';
 import type { SendReadoutModelProps } from './music/components/SendReadout/SendReadout.model';
+import type { InsertSlotModelProps } from './music/components/InsertSlot/InsertSlot.model';
 import type { SoundCellModelProps } from './music/components/SoundCell/SoundCell.model';
 import type { RackCellModelProps } from './music/components/RackCell/RackCell.model';
 import SurfaceSvelte from './primitives/Surface/Surface.svelte';
@@ -338,6 +340,8 @@ export const BarReadout = BarReadoutSvelte as unknown as Component<BarReadoutPro
 export const barInput = actionOf(bindBarInput);
 export interface SendReadoutProps extends SendReadoutModelProps {}
 export const SendReadout = SendReadoutSvelte as unknown as Component<SendReadoutProps>;
+export interface InsertSlotProps extends InsertSlotModelProps {}
+export const InsertSlot = InsertSlotSvelte as unknown as Component<InsertSlotProps>;
 export interface SoundCellProps extends SoundCellModelProps {
   marks?: Snippet;
 }

@@ -1,0 +1,48 @@
+## Plugin
+<span aria-label="Insert a" class="yh-insert" data-kind="plugin" data-state="on" role="group" title="A: AUMatrixReverb · Apple">
+  <button aria-label="Insert a: AUMatrixReverb on" aria-pressed="true" class="yh-insert__power lib-focus-ring" data-part="power" type="button" @click=bypass>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M4 3.2A3.8 3.8 0 1 0 8 3.2M6 1.5V6">
+  <button aria-label="Insert a: AUMatrixReverb by Apple. Opens its editor" class="lib-text lib-tone yh-insert__name lib-focus-ring" data-part="name" data-role="caption" data-truncate="" type="button" @click=open @keydown=keys>
+    "AUMatrixReverb"
+  <button aria-label="Remove AUMatrixReverb from insert a" class="yh-insert__remove lib-focus-ring" data-part="remove" type="button" @click=remove>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M3 3l6 6M9 3l-6 6">
+
+## Builtin
+<span aria-label="Insert a" class="yh-insert" data-hue="3" data-kind="builtin" data-state="on" role="group" title="A: Reverb">
+  <button aria-label="Insert a: Reverb on" aria-pressed="true" class="yh-insert__power lib-focus-ring" data-part="power" type="button" @click=bypass>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M4 3.2A3.8 3.8 0 1 0 8 3.2M6 1.5V6">
+  <button aria-label="Insert a: Reverb. Opens it" class="lib-text lib-tone yh-insert__name lib-focus-ring" data-part="name" data-role="caption" data-truncate="" type="button" @click=open @keydown=keys>
+    "Reverb"
+  <button aria-label="Remove Reverb from insert a" class="yh-insert__remove lib-focus-ring" data-part="remove" type="button" @click=remove>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M3 3l6 6M9 3l-6 6">
+
+## Bypassed
+<span aria-label="Insert b" class="yh-insert" data-kind="plugin" data-state="bypassed" role="group" title="B: AUDelay · Apple (bypassed)">
+  <button aria-label="Insert b: AUDelay on" aria-pressed="false" class="yh-insert__power lib-focus-ring" data-part="power" type="button" @click=bypass>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M4 3.2A3.8 3.8 0 1 0 8 3.2M6 1.5V6">
+  <button aria-label="Insert b: AUDelay by Apple, bypassed. Opens it" class="lib-text lib-tone yh-insert__name lib-focus-ring" data-part="name" data-role="caption" data-truncate="" type="button" @click=open @keydown=keys>
+    "AUDelay"
+  <button aria-label="Remove AUDelay from insert b" class="yh-insert__remove lib-focus-ring" data-part="remove" type="button" @click=remove>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M3 3l6 6M9 3l-6 6">
+
+## Failed
+<span aria-label="Insert c" class="yh-insert" data-kind="plugin" data-state="failed" role="group" title="C: Valhalla Room · Valhalla DSP — couldn't load">
+  <button aria-label="Insert c: Valhalla Room on" aria-pressed="true" class="yh-insert__power lib-focus-ring" data-part="power" type="button" @click=bypass>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M4 3.2A3.8 3.8 0 1 0 8 3.2M6 1.5V6">
+  <button aria-label="Insert c: Valhalla Room by Valhalla DSP, couldn't load. Opens it" class="lib-text lib-tone yh-insert__name lib-focus-ring" data-part="name" data-role="caption" data-truncate="" type="button" @click=open @keydown=keys>
+    "Valhalla Room"
+  <button aria-label="Remove Valhalla Room from insert c" class="yh-insert__remove lib-focus-ring" data-part="remove" type="button" @click=remove>
+    <svg aria-hidden="true" class="yh-insert__glyph" focusable="false" viewBox="0 0 12 12">
+      <path d="M3 3l6 6M9 3l-6 6">
+
+## Empty
+<span aria-label="Insert d" class="yh-insert" data-state="empty" role="group" title="Insert D: add an effect">
+  <button aria-label="Insert d: empty. Adds an effect" class="lib-text lib-tone yh-insert__name lib-focus-ring" data-part="name" data-role="caption" data-truncate="" type="button" @click=open @keydown=keys>
+    "·"
