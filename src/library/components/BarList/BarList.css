@@ -7,3 +7,5 @@ a.lib-bars__name { text-decoration-color: var(--border-strong); text-underline-o
 .lib-bars__rail { display: block; block-size: var(--space-2); background: var(--surface-2); border-radius: var(--radius-pill); overflow: hidden; }
 .lib-bars__bar { display: block; block-size: 100%; min-inline-size: calc(var(--border-width) * 2); background: var(--accent); border-radius: var(--radius-pill); }
 .lib-bars__value { text-align: end; }
+/* An item with no note keeps an empty note cell, so the next item still starts its own row. */
+.lib-bars__item:not(:has(> .lib-bars__note))::after { content: ''; }

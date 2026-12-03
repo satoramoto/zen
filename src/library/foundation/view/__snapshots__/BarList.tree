@@ -1,6 +1,6 @@
 ## Ranked
 <ul aria-label="On the table by algorithm" class="lib-bars" data-part="root">
-  <li key=KeryxHashH6 class="lib-bars__item" data-part="item">
+  <li key=0:KeryxHashH6 class="lib-bars__item" data-part="item">
     <a class="lib-bars__name" href="#keryx">
       <span class="lib-text lib-tone" data-role="body" data-text-size="label">
         "KeryxHashH6"
@@ -10,7 +10,7 @@
       "$2.64k"
     <span class="lib-text lib-tone lib-bars__note" data-role="body" data-text-size="caption" data-tone="muted">
       "3 of 4 in reach"
-  <li key=Pearl class="lib-bars__item" data-part="item">
+  <li key=1:Pearl class="lib-bars__item" data-part="item">
     <a class="lib-bars__name" href="#pearl">
       <span class="lib-text lib-tone" data-role="body" data-text-size="label">
         "Pearl"
@@ -20,7 +20,7 @@
       "$1.32k"
     <span class="lib-text lib-tone lib-bars__note" data-role="body" data-text-size="caption" data-tone="muted">
       "1 of 1 in reach"
-  <li key=RandomX class="lib-bars__item" data-part="item">
+  <li key=2:RandomX class="lib-bars__item" data-part="item">
     <a class="lib-bars__name" href="#randomx">
       <span class="lib-text lib-tone" data-role="body" data-text-size="label">
         "RandomX"
@@ -30,7 +30,7 @@
       "$101"
     <span class="lib-text lib-tone lib-bars__note" data-role="body" data-text-size="caption" data-tone="muted">
       "5 of 9 in reach"
-  <li key=FishHash class="lib-bars__item" data-part="item">
+  <li key=3:FishHash class="lib-bars__item" data-part="item">
     <span class="lib-text lib-tone lib-bars__name" data-role="body" data-text-size="label">
       "FishHash"
     <span aria-hidden="true" class="lib-bars__rail">
@@ -42,17 +42,45 @@
 
 ## Plain
 <ul class="lib-bars" data-part="root">
-  <li key=CPU class="lib-bars__item" data-part="item">
+  <li key=0:CPU class="lib-bars__item" data-part="item">
     <span class="lib-text lib-tone lib-bars__name" data-role="body" data-text-size="label">
       "CPU"
     <span aria-hidden="true" class="lib-bars__rail">
       <i class="lib-bars__bar" style="width: 33.3%">
     <span class="lib-text lib-tone lib-bars__value" data-role="body" data-tabular="" data-text-size="label" data-text-weight="strong">
       "30"
-  <li key=GPU class="lib-bars__item" data-part="item">
+  <li key=1:GPU class="lib-bars__item" data-part="item">
     <span class="lib-text lib-tone lib-bars__name" data-role="body" data-text-size="label">
       "GPU"
     <span aria-hidden="true" class="lib-bars__rail">
       <i class="lib-bars__bar" style="width: 100%">
     <span class="lib-text lib-tone lib-bars__value" data-role="body" data-tabular="" data-text-size="label" data-text-weight="strong">
       "90"
+
+## Mixed
+<ul class="lib-bars" data-part="root">
+  <li key=0:A100 class="lib-bars__item" data-part="item">
+    <span class="lib-text lib-tone lib-bars__name" data-role="body" data-text-size="label">
+      "A100"
+    <span aria-hidden="true" class="lib-bars__rail">
+      <i class="lib-bars__bar" style="width: 100%">
+    <span class="lib-text lib-tone lib-bars__value" data-role="body" data-tabular="" data-text-size="label" data-text-weight="strong">
+      "$0.30"
+    <span class="lib-text lib-tone lib-bars__note" data-role="body" data-text-size="caption" data-tone="muted">
+      "h-12"
+  <li key=1:RTX 4090 class="lib-bars__item" data-part="item">
+    <span class="lib-text lib-tone lib-bars__name" data-role="body" data-text-size="label">
+      "RTX 4090"
+    <span aria-hidden="true" class="lib-bars__rail">
+      <i class="lib-bars__bar" style="width: 70%">
+    <span class="lib-text lib-tone lib-bars__value" data-role="body" data-tabular="" data-text-size="label" data-text-weight="strong">
+      "$0.21"
+    <span class="lib-text lib-tone lib-bars__note" data-role="body" data-text-size="caption" data-tone="muted">
+      "h-7781"
+  <li key=2:RTX 4090 class="lib-bars__item" data-part="item">
+    <span class="lib-text lib-tone lib-bars__name" data-role="body" data-text-size="label">
+      "RTX 4090"
+    <span aria-hidden="true" class="lib-bars__rail">
+      <i class="lib-bars__bar" style="width: 40%">
+    <span class="lib-text lib-tone lib-bars__value" data-role="body" data-tabular="" data-text-size="label" data-text-weight="strong">
+      "$0.12"
