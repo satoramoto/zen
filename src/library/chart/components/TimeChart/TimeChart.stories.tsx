@@ -298,3 +298,14 @@ export const ABreakEvenOffTheScale: Story = scenario(
 
 /** Runs a day as bars, no legend, short. */
 export const Bars: Story = story(s.Bars);
+
+/** Fills a 360px box: the plot takes the height the legend leaves, and the readout sits over it. */
+export const FillsItsBox: Story = {
+  ...story(s.Fill),
+  decorators: [(Story) => <div style={{ blockSize: 360, display: 'grid' }}><Story /></div>],
+  play: async ({ canvasElement }) => {
+    const plot = plotOf(canvasElement);
+    await waitFor(() => expect(plot.getBoundingClientRect().height).toBeGreaterThan(250));
+  },
+  tags: ['browser'],
+};
