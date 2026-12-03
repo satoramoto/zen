@@ -1,4 +1,4 @@
-import type { InstrumentScheme, Palette } from '../../contract';
+import type { InstrumentScheme, Palette, Scheme } from '../../contract';
 import { MIXFLOW_DEFAULT_SPECTRAL, MIXFLOW_DEFAULT_THEME, MIXFLOW_DARK_SURFACES, mixflowColor, mixflowDeckTones, type MixflowReferenceTheme } from './mixflow-reference';
 
 // Values from each Refero style's colour roles (or yahaha's Push boards, or yahaha's old desk UI).
@@ -347,14 +347,16 @@ export const frost: Palette = {
   id: 'frost',
   label: 'visual[flow] Frost',
   dark: {
-    // home.css: the window, the now playing panel (a faint step), raised, a field or pressed key
-    surface: ['rgba(0, 0, 0, 0.1)', 'rgba(0, 0, 0, 0.04)', 'rgba(255, 255, 255, 0.035)', 'rgba(255, 255, 255, 0.05)'],
-    // --fg, --ui, home.css --caption (4.5:1 over the lightest HUD, contrast.test.ts), --caption (palette.css)
-    text: ['#ececed', '#b7b7be', '#a4a4ac', '#5e5e66'],
-    border: 'rgba(255, 255, 255, 0.07)', // home.css --glass-edge: near borderless, a hint not a line
-    borderStrong: '#4a4a52', // --focus
-    action: '#b3b6bc', // --primary: theme.ts "Current favorite" hsl(220 6% 72%)
-    actionText: '#000000', // --on-primary (primary l ≥ 55)
+    // home.css: the window, the now playing panel (a faint step), raised, a field or pressed key.
+    // Pushed toward Liquid Glass with more contrast (Figma zen collection, Frost dark): a deeper
+    // window tint so type sits on a steadier ground, and brighter sheets so raised areas read.
+    surface: ['rgba(18, 18, 22, 0.28)', 'rgba(255, 255, 255, 0.06)', 'rgba(255, 255, 255, 0.075)', 'rgba(255, 255, 255, 0.14)'],
+    // Figma Frost dark: each ink a step brighter than home.css, so captions clear 4.5:1 over a light HUD
+    text: ['#f5f5f7', '#c9c9d1', '#9d9da8', '#696974'],
+    border: 'rgba(255, 255, 255, 0.1)', // home.css --glass-edge, a step firmer: near borderless, a hint not a line
+    borderStrong: '#5a5a64', // --focus, a step firmer
+    action: '#ececed', // Figma Frost dark: the primary is the ink itself, a white key under glass
+    actionText: '#0a0a0b', // --bg
     selected: '#ececed', // added: --fg, the chosen row's ink, as a solid block
     selectedText: '#0a0a0b', // --bg
     accent: '#b3b6bc', // --primary: home.css --line-active, the active control's underline
@@ -382,11 +384,12 @@ export const frost: Palette = {
   // Added: visual[flow] is dark only (the HUD material is dark). Its tints turned to white over a
   // light frost, its inks turned over, each role deepened along its hue for white ink.
   light: {
-    surface: ['rgba(255, 255, 255, 0.12)', 'rgba(255, 255, 255, 0.28)', 'rgba(255, 255, 255, 0.45)', 'rgba(255, 255, 255, 0.6)'], // added
-    text: ['#141416', '#3a3a41', '#56565e', '#8b8b93'], // added: --bg-ish ink; caption 5.8:1 over a #e6e6e6 frost; --detail faint
-    border: 'rgba(0, 0, 0, 0.08)', // added
+    // Figma Frost light: a milky window and sheets nearly opaque, so ink holds on any wallpaper
+    surface: ['rgba(246, 246, 248, 0.36)', 'rgba(255, 255, 255, 0.45)', 'rgba(255, 255, 255, 0.7)', 'rgba(255, 255, 255, 0.95)'],
+    text: ['#0d0d10', '#34343b', '#55555e', '#8a8a94'], // Figma Frost light: each ink a step deeper
+    border: 'rgba(0, 0, 0, 0.1)', // added
     borderStrong: '#a4a4ac', // added
-    action: '#55595f', // added: --primary deepened
+    action: '#141416', // Figma Frost light: the primary is the ink, as in the dark
     actionText: '#ffffff', // added
     selected: '#141416', // added
     selectedText: '#f4f4f5', // added
@@ -834,4 +837,89 @@ export const market: Palette = {
   },
 };
 
-export const palettes: Palette[] = [push, elektron, ableton, linear, market, classic, frost, claudeCode, bigRed, mixflow, console, blueprint, push3];
+// Graphite and Porcelain: the opaque pair (Figma zen collection, modes Graphite and Porcelain).
+// Graphite is mix[flow]'s near-black instrument without the deck colours: solid panels stepped by
+// tone, visual[flow]'s inks and stems. Porcelain is its daylight: warm paper, white cards, ink type.
+const graphiteDark: Scheme = {
+  surface: ['#0c0c0e', '#141417', '#1c1c20', '#26262b'], // Figma ground, sheet, tile, raised
+  text: ['#ececed', '#b7b7be', '#8b8b93', '#5c5c64'], // visual[flow]'s --fg, --ui, --caption; faint a step up
+  border: '#26262a', // Figma rim
+  borderStrong: '#3a3a41',
+  action: '#ececed',
+  actionText: '#0a0a0b',
+  selected: '#ececed',
+  selectedText: '#0a0a0b',
+  accent: '#b3b6bc', // visual[flow]'s neutral primary: the focus ring and the active underline
+  success: '#51cd85',
+  warning: '#f0b23c',
+  danger: '#e0483f',
+  successText: '#000000',
+  warningText: '#000000',
+  dangerText: '#000000',
+  hues: ['#36b8ec', '#7c86ff', '#c86ef0', '#f2659f', '#d900af'], // frost's stems
+  onHue: '#000000',
+  roles: ['#c6e34a', '#3ff4ff'], // frost's deck roles
+  roleText: ['#000000', '#000000'],
+  bloom: '0px',
+  keys: { white: '#ffffff', black: '#111113' },
+};
+
+const porcelainLight: Scheme = {
+  surface: ['#ebe9e4', '#f6f5f2', '#fdfdfc', '#ffffff'], // Figma ground and sheet, then white cards
+  text: ['#1a1a1c', '#45454b', '#606067', '#9a9aa1'], // Figma Porcelain; tertiary a step deeper for 5:1 on the ground
+  border: '#dcdad5', // Figma rim
+  borderStrong: '#b9b6b0',
+  action: '#1a1a1c',
+  actionText: '#ffffff',
+  selected: '#1a1a1c',
+  selectedText: '#f6f5f2',
+  accent: '#55595f',
+  success: '#1a7f45', // Figma #1f8a4c, deepened for white ink
+  warning: '#a86400',
+  danger: '#c42a22', // frost light's: clear of the warning
+  successText: '#ffffff',
+  warningText: '#ffffff',
+  dangerText: '#ffffff',
+  hues: ['#0080d0', '#5a48f0', '#a43fd0', '#d0187f', '#893271'], // frost light's stems
+  onHue: '#ffffff',
+  roles: ['#6f9a00', '#00a6b8'],
+  roleText: ['#000000', '#000000'],
+  bloom: '0px',
+  keys: { white: '#fbfbfc', black: '#18181a' },
+};
+
+export const graphite: Palette = { id: 'graphite', label: 'Graphite & Porcelain', dark: graphiteDark, light: porcelainLight };
+
+// X32: the Behringer X32's own face (Figma zen collection, mode X32). A blue-grey steel body,
+// white print, a blue select lamp, and the scribble strips' saturated colours for the stems.
+export const x32: Palette = {
+  id: 'x32',
+  label: 'X32 console',
+  dark: {
+    surface: ['#1a1d23', '#23272e', '#2c3139', '#3a3f49'], // Figma ground, sheet, tile, raised
+    text: ['#ffffff', '#c9cdd5', '#9aa0aa', '#646a74'], // Figma X32; tertiary a step up for 5:1 on the body
+    border: '#3a3f48', // Figma rim
+    borderStrong: '#555b67',
+    action: '#eceef2',
+    actionText: '#101114',
+    selected: '#eceef2', // a chosen row is a white plate, as the console's lit scribble strip
+    selectedText: '#101114',
+    accent: '#5aa9ff', // the select lamp: focus, the active control
+    success: '#3fdc5a', // the meters' green
+    warning: '#ffd21f',
+    danger: '#ff3b30', // the clip lamp
+    successText: '#000000',
+    warningText: '#000000',
+    dangerText: '#000000',
+    hues: ['#00e5d4', '#9b7bff', '#ff4fd8', '#ffa3c8', '#ff8c1a'], // scribble strips: cyan, violet, magenta, pink, orange (blue is the lamp)
+    onHue: '#000000',
+    roles: ['#c8ff6a', '#2f6bff'],
+    roleText: ['#000000', '#000000'],
+    bloom: '0px',
+    keys: { white: '#f4f5f7', black: '#121418' },
+  },
+  // added: the X32 has no light face; daylight is Porcelain with its blue lamp, the stems set clear of it
+  light: { ...porcelainLight, accent: '#1f6fd6', hues: ['#00a3b0', '#7a3ff0', '#b02ec8', '#d0187f', '#893271'], roles: ['#6f9a00', '#d9a400'] },
+};
+
+export const palettes: Palette[] = [push, elektron, ableton, linear, market, classic, frost, claudeCode, bigRed, mixflow, console, blueprint, push3, graphite, x32];

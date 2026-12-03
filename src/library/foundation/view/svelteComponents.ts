@@ -49,6 +49,7 @@ import DeviceFace from '../../music/components/DeviceFace/DeviceFace.svelte';
 import PianoRoll from '../../music/components/PianoRoll/PianoRoll.svelte';
 import BarReadout from '../../music/components/BarReadout/BarReadout.svelte';
 import SendReadout from '../../music/components/SendReadout/SendReadout.svelte';
+import InsertSlot from '../../music/components/InsertSlot/InsertSlot.svelte';
 import SoundCell from '../../music/components/SoundCell/SoundCell.svelte';
 import RackCell from '../../music/components/RackCell/RackCell.svelte';
 import PageList from '../../components/PageList/PageList.svelte';
@@ -182,6 +183,7 @@ export function svelteComponent(name: string): Component<any> {
     PianoRoll,
     BarReadout,
     SendReadout,
+    InsertSlot,
     SoundCell,
     RackCell,
     PageList,

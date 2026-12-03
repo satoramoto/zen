@@ -49,6 +49,7 @@ import { DeviceFace } from '../../music/components/DeviceFace/DeviceFace';
 import { PianoRoll } from '../../music/components/PianoRoll/PianoRoll';
 import { BarReadout } from '../../music/components/BarReadout/BarReadout';
 import { SendReadout } from '../../music/components/SendReadout/SendReadout';
+import { InsertSlot } from '../../music/components/InsertSlot/InsertSlot';
 import { SoundCell } from '../../music/components/SoundCell/SoundCell';
 import { RackCell } from '../../music/components/RackCell/RackCell';
 import { PageList } from '../../components/PageList/PageList';
@@ -179,6 +180,7 @@ export function reactComponent(name: string): ComponentType<any> {
     PianoRoll,
     BarReadout,
     SendReadout,
+    InsertSlot,
     SoundCell,
     RackCell,
     PageList,
