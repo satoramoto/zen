@@ -46,12 +46,12 @@
   background: var(--surface-2);
 }
 
-/* The open page: ink and a 2px bar on the row's left edge, the list's form of the bar's underline.
-   The solid fill is kept for what plays. The bar is an inset shadow, so nothing reflows. */
+/* The open page: the chosen fill and its ink, as FolderList marks its chosen row, so every Zen
+   list says "this one" the same way. No bar on the left edge: a whole-row fill reads at a glance
+   and needs no accent stripe. */
 .yh-page-list__row[aria-current='page'] {
-  color: var(--text-1);
-  background: var(--surface-2);
-  box-shadow: inset 2px 0 0 var(--text-1);
+  color: var(--selected-text);
+  background: var(--selected);
 }
 
 .yh-page-list__row:focus-visible {
