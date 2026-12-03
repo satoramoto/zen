@@ -1,0 +1,11 @@
+/* Ticker: a symbol, a sparkline and a price with its change. A row lines up in a list; a card puts
+   the price over a wider shaded sparkline. */
+.lib-ticker { display: grid; grid-template-columns: minmax(6rem, 1fr) auto auto; align-items: center; gap: var(--space-3); min-inline-size: 18rem; color: var(--text-1); font-family: var(--font-sans); }
+.lib-ticker__id { display: grid; gap: calc(var(--space-1) / 2); min-inline-size: 0; }
+.lib-ticker__figures { display: grid; justify-items: end; gap: calc(var(--space-1) / 2); }
+.lib-ticker__change { display: inline-flex; gap: var(--space-1); align-items: baseline; }
+.lib-ticker[data-layout='card'] { grid-template-columns: 1fr auto; grid-template-areas: 'id figures' 'spark spark'; align-items: start; padding: var(--space-4); background: var(--surface-1); border: var(--border-width) solid var(--border); border-radius: var(--radius-card); min-inline-size: 16rem; }
+.lib-ticker[data-layout='card'] .lib-ticker__id { grid-area: id; }
+.lib-ticker[data-layout='card'] .lib-ticker__figures { grid-area: figures; }
+.lib-ticker[data-layout='card'] .lib-ticker__spark { grid-area: spark; }
+.lib-ticker[data-layout='card'] .lib-spark { inline-size: 100%; block-size: 3rem; }

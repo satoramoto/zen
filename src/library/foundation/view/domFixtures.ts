@@ -34,6 +34,16 @@ import { stackStories } from '../../primitives/Stack/Stack.fixtures';
 import { surfaceStories } from '../../primitives/Surface/Surface.fixtures';
 import { textStories } from '../../primitives/Text/Text.fixtures';
 import { timeChartStories } from '../../chart/components/TimeChart/TimeChart.fixtures';
+import { categoryChartStories } from '../../chart/components/CategoryChart/CategoryChart.fixtures';
+import { progressBarStories } from '../../chart/components/ProgressBar/ProgressBar.fixtures';
+import { scatterChartStories } from '../../chart/components/ScatterChart/ScatterChart.fixtures';
+import { radarChartStories } from '../../chart/components/RadarChart/RadarChart.fixtures';
+import { pieChartStories } from '../../chart/components/PieChart/PieChart.fixtures';
+import { candleChartStories } from '../../chart/components/CandleChart/CandleChart.fixtures';
+import { priceBandStories } from '../../chart/components/PriceBand/PriceBand.fixtures';
+import { tickerStories } from '../../chart/components/Ticker/Ticker.fixtures';
+import { amountStories } from '../../chart/components/Amount/Amount.fixtures';
+import { dataTableStories } from '../../chart/components/DataTable/DataTable.fixtures';
 import { trackStories } from '../../components/Track/Track.fixtures';
 import { sparklineStories } from '../../components/Sparkline/Sparkline.fixtures';
 import { barListStories } from '../../components/BarList/BarList.fixtures';
@@ -81,6 +91,16 @@ export const DOM_FIXTURES: Record<string, Fixtures<any> | null> = {
   Surface: surfaceStories,
   Text: textStories,
   TimeChart: timeChartStories,
+  CategoryChart: categoryChartStories,
+  ProgressBar: progressBarStories,
+  ScatterChart: scatterChartStories,
+  RadarChart: radarChartStories,
+  PieChart: pieChartStories,
+  CandleChart: candleChartStories,
+  PriceBand: priceBandStories,
+  Ticker: tickerStories,
+  Amount: amountStories,
+  DataTable: dataTableStories,
   Track: trackStories,
   Sparkline: sparklineStories,
   BarList: barListStories,

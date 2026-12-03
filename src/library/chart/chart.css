@@ -1,0 +1,50 @@
+/* The drawn charts (CategoryChart, PieChart, RadarChart, ScatterChart): an SVG drawing with its
+   text over it as Text, and a legend, read entirely from the contract. Every mark names a hue slot
+   (`data-hue`), which sets `--plot-hue`; split lines take the border, labels the quiet inks. */
+.lib-plot { display: grid; gap: var(--space-2); justify-items: start; margin: 0; min-width: 0; color: var(--text-1); font-family: var(--font-sans); }
+.lib-plot[data-legend='right'] { grid-template-columns: auto auto; align-items: center; justify-content: start; column-gap: var(--space-4); }
+.lib-plot[data-legend='top'] .lib-legend,
+.lib-plot[data-legend='bottom'] .lib-legend { justify-self: center; }
+.lib-plot[data-legend='right'] .lib-legend { flex-direction: column; }
+
+.lib-plot__canvas { position: relative; max-inline-size: 100%; }
+.lib-plot__svg { position: absolute; inset: 0; display: block; inline-size: 100%; block-size: 100%; overflow: visible; }
+.lib-plot__label { position: absolute; white-space: nowrap; pointer-events: none; }
+.lib-plot__label.lib-plot__value--inside { color: var(--on-hue); }
+
+[data-hue='1'] { --plot-hue: var(--hue-1); }
+[data-hue='2'] { --plot-hue: var(--hue-2); }
+[data-hue='3'] { --plot-hue: var(--hue-3); }
+[data-hue='4'] { --plot-hue: var(--hue-4); }
+[data-hue='5'] { --plot-hue: var(--hue-5); }
+
+.lib-plot__grid { stroke: var(--border); stroke-width: 1; shape-rendering: crispEdges; }
+.lib-plot__grid[data-zero='true'] { stroke: var(--border-strong); }
+.lib-plot__ring { fill: none; stroke: var(--border); stroke-width: 1; }
+.lib-plot__spoke { stroke: var(--border); stroke-width: 1; }
+
+.lib-plot__bar,
+.lib-plot__slice { fill: var(--plot-hue); }
+.lib-plot__line { fill: none; stroke: var(--plot-hue); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.lib-plot__area { fill: var(--plot-hue); fill-opacity: 0.16; stroke: none; }
+.lib-plot__shape { fill: var(--plot-hue); fill-opacity: 0.16; stroke: var(--plot-hue); stroke-width: 2; stroke-linejoin: round; }
+.lib-plot__dot { fill: var(--surface-1); stroke: var(--plot-hue); stroke-width: 2; }
+.lib-plot__point { fill: var(--plot-hue); fill-opacity: 0.72; stroke: var(--plot-hue); stroke-width: 1; }
+
+.lib-legend { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: 0; padding: 0; list-style: none; }
+.lib-legend__key { display: inline-flex; align-items: center; gap: var(--space-1); white-space: nowrap; }
+.lib-legend__swatch { inline-size: var(--space-2); block-size: var(--space-2); background: var(--plot-hue); border-radius: var(--radius-input); }
+.lib-legend__swatch[data-mark='line'] { inline-size: var(--space-3); block-size: calc(var(--border-width) * 2); border-radius: var(--radius-pill); }
+.lib-legend__swatch[data-mark='dot'] { border-radius: var(--radius-pill); }
+
+/* CandleChart: gains in the success ink, losses in danger; the wick a hairline, the body solid; the
+   volume quiet along the foot; the last close a dashed rule and a tag in its direction. */
+.lib-plot__candle { --plot-way: var(--text-3); }
+.lib-plot__candle[data-direction='up'] { --plot-way: var(--success); }
+.lib-plot__candle[data-direction='down'] { --plot-way: var(--danger); }
+.lib-plot__wick { stroke: var(--plot-way); stroke-width: 1; }
+.lib-plot__body { fill: var(--plot-way); }
+.lib-plot__volume { fill: var(--text-4); fill-opacity: 0.5; }
+.lib-plot__last { stroke: var(--text-3); stroke-width: 1; stroke-dasharray: 3 3; }
+.lib-plot__tag { fill: var(--success); }
+.lib-plot__tag[data-direction='down'] { fill: var(--danger); }

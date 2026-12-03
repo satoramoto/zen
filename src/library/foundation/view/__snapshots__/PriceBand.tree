@@ -1,0 +1,122 @@
+## Within
+<div aria-label="RTX 4090: $0.62 / hr, 24h range $0.48 to $0.74, your limit $0.70, within your limit" class="lib-priceband" data-part="root" data-within="true" role="group">
+  <div class="lib-priceband__head">
+    <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "RTX 4090"
+    <span class="lib-priceband__verdict" data-part="verdict">
+      <span aria-hidden="true" class="lib-priceband__dot">
+      <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="success">
+        "Within your limit"
+  <div aria-hidden="true" class="lib-priceband__rail" data-part="rail">
+    <span class="lib-priceband__range" data-part="range" style="left: 20%; width: 65%">
+    <span class="lib-priceband__limit" data-part="limit" style="left: 75%">
+      <svg aria-hidden="true" class="lib-priceband__flag" viewBox="0 0 8 8">
+        <path d="M0 0 8 4 0 8Z">
+    <span class="lib-priceband__price" data-part="price" style="left: 55%">
+  <div aria-hidden="true" class="lib-priceband__scale">
+    <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="faint">
+      "$0.40"
+    <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="faint">
+      "$0.80"
+  <dl class="lib-priceband__figures">
+    <div class="lib-priceband__figure" data-figure="now">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "Now"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$0.62 / hr"
+    <div class="lib-priceband__figure" data-figure="range">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "24h range"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$0.48–$0.74"
+    <div class="lib-priceband__figure" data-figure="limit">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "Your limit"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$0.70 / hr"
+
+## Over
+<div aria-label="A100 80GB: $1.18 / hr, 24h range $1.02 to $1.41, your limit $1.10, over your limit" class="lib-priceband" data-part="root" data-within="false" role="group">
+  <div class="lib-priceband__head">
+    <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "A100 80GB"
+    <span class="lib-priceband__verdict" data-part="verdict">
+      <span aria-hidden="true" class="lib-priceband__dot">
+      <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="warning">
+        "Over your limit"
+  <div aria-hidden="true" class="lib-priceband__rail" data-part="rail">
+    <span class="lib-priceband__range" data-part="range" style="left: 20%; width: 65%">
+    <span class="lib-priceband__limit" data-part="limit" style="left: 33.33%">
+      <svg aria-hidden="true" class="lib-priceband__flag" viewBox="0 0 8 8">
+        <path d="M0 0 8 4 0 8Z">
+    <span class="lib-priceband__price" data-part="price" style="left: 46.67%">
+  <div aria-hidden="true" class="lib-priceband__scale">
+    <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="faint">
+      "$0.90"
+    <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="faint">
+      "$1.50"
+  <dl class="lib-priceband__figures">
+    <div class="lib-priceband__figure" data-figure="now">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "Now"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$1.18 / hr"
+    <div class="lib-priceband__figure" data-figure="range">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "24h range"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$1.02–$1.41"
+    <div class="lib-priceband__figure" data-figure="limit">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "Your limit"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$1.10 / hr"
+
+## Market
+<div aria-label="Apple M2: $0.14 / hr, 7d range $0.12 to $0.16" class="lib-priceband" data-part="root" role="group">
+  <div class="lib-priceband__head">
+    <span class="lib-text lib-tone" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "Apple M2"
+  <div aria-hidden="true" class="lib-priceband__rail" data-part="rail">
+    <span class="lib-priceband__range" data-part="range" style="left: 8.33%; width: 83.34%">
+    <span class="lib-priceband__price" data-part="price" style="left: 50%">
+  <div aria-hidden="true" class="lib-priceband__scale">
+    <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="faint">
+      "$0.12"
+    <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="faint">
+      "$0.16"
+  <dl class="lib-priceband__figures">
+    <div class="lib-priceband__figure" data-figure="now">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "Now"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$0.14 / hr"
+    <div class="lib-priceband__figure" data-figure="range">
+      <dt>
+        <span aria-hidden="true" class="lib-priceband__key">
+        <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+          "7d range"
+      <dd>
+        <span class="lib-text lib-tone" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="label" data-text-weight="strong">
+          "$0.12–$0.16"

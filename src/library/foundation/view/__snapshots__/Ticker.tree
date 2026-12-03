@@ -1,0 +1,95 @@
+## Rows #1
+<div aria-label="RTX4090, RTX 4090 · per hour: $0.62 / hr, +6.9% 24h" class="lib-ticker" data-direction="up" data-layout="row" data-part="root" role="group">
+  <div class="lib-ticker__id">
+    <span class="lib-text lib-tone" data-part="symbol" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "RTX4090"
+    <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted" data-truncate="">
+      "RTX 4090 · per hour"
+  <div class="lib-ticker__spark">
+    <span aria-label="RTX4090, 24h, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+      <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+        <path class="lib-spark__line" d="M0 22 L14.29 17 L28.57 19.5 L42.86 12 L57.14 12 L71.43 7 L85.71 9.5 L100 2">
+      <span class="lib-spark__dot" data-part="dot" style="left: 100%; top: 8.33%">
+  <div class="lib-ticker__figures">
+    <span class="lib-text lib-tone" data-part="price" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="label">
+      "$0.62 / hr"
+    <span class="lib-ticker__change">
+      <span class="lib-text lib-tone" data-part="change" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="success">
+        "+6.9%"
+
+## Rows #2
+<div aria-label="A100, A100 80GB · per hour: $1.18 / hr, −4.8% 24h" class="lib-ticker" data-direction="down" data-layout="row" data-part="root" role="group">
+  <div class="lib-ticker__id">
+    <span class="lib-text lib-tone" data-part="symbol" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "A100"
+    <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted" data-truncate="">
+      "A100 80GB · per hour"
+  <div class="lib-ticker__spark">
+    <span aria-label="A100, 24h, down" class="lib-spark" data-direction="down" data-part="root" role="img">
+      <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+        <path class="lib-spark__line" d="M0 2 L14.29 5.33 L28.57 3.67 L42.86 12 L57.14 15.33 L71.43 18.67 L85.71 18.67 L100 22">
+      <span class="lib-spark__dot" data-part="dot" style="left: 100%; top: 91.67%">
+  <div class="lib-ticker__figures">
+    <span class="lib-text lib-tone" data-part="price" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="label">
+      "$1.18 / hr"
+    <span class="lib-ticker__change">
+      <span class="lib-text lib-tone" data-part="change" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="danger">
+        "−4.8%"
+
+## Rows #3
+<div aria-label="KRX, Krex token: $0.042, 0.0% 24h" class="lib-ticker" data-direction="flat" data-layout="row" data-part="root" role="group">
+  <div class="lib-ticker__id">
+    <span class="lib-text lib-tone" data-part="symbol" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "KRX"
+    <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted" data-truncate="">
+      "Krex token"
+  <div class="lib-ticker__figures">
+    <span class="lib-text lib-tone" data-part="price" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="label">
+      "$0.042"
+    <span class="lib-ticker__change">
+      <span class="lib-text lib-tone" data-part="change" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="muted">
+        "0.0%"
+
+## Card
+<div aria-label="RTX4090, RTX 4090 · per hour: $0.62 / hr, +6.9% 24h" class="lib-ticker" data-direction="up" data-layout="card" data-part="root" role="group">
+  <div class="lib-ticker__id">
+    <span class="lib-text lib-tone" data-part="symbol" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "RTX4090"
+    <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted" data-truncate="">
+      "RTX 4090 · per hour"
+  <div class="lib-ticker__spark">
+    <span aria-label="RTX4090, 24h, up" class="lib-spark" data-direction="up" data-part="root" role="img">
+      <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+        <path class="lib-spark__area" d="M0 22 L14.29 17 L28.57 19.5 L42.86 12 L57.14 12 L71.43 7 L85.71 9.5 L100 2 L100 24 L0 24 Z">
+        <path class="lib-spark__line" d="M0 22 L14.29 17 L28.57 19.5 L42.86 12 L57.14 12 L71.43 7 L85.71 9.5 L100 2">
+      <span class="lib-spark__dot" data-part="dot" style="left: 100%; top: 8.33%">
+  <div class="lib-ticker__figures">
+    <span class="lib-text lib-tone" data-part="price" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="heading">
+      "$0.62 / hr"
+    <span class="lib-ticker__change">
+      <span class="lib-text lib-tone" data-part="change" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="success">
+        "+6.9%"
+      <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+        "24h"
+
+## CardDown
+<div aria-label="A100, A100 80GB · per hour: $1.18 / hr, −4.8% 24h" class="lib-ticker" data-direction="down" data-layout="card" data-part="root" role="group">
+  <div class="lib-ticker__id">
+    <span class="lib-text lib-tone" data-part="symbol" data-role="label" data-text-leading="tight" data-text-weight="strong">
+      "A100"
+    <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted" data-truncate="">
+      "A100 80GB · per hour"
+  <div class="lib-ticker__spark">
+    <span aria-label="A100, 24h, down" class="lib-spark" data-direction="down" data-part="root" role="img">
+      <svg aria-hidden="true" class="lib-spark__svg" preserveAspectRatio="none" viewBox="0 0 100 24">
+        <path class="lib-spark__area" d="M0 2 L14.29 5.33 L28.57 3.67 L42.86 12 L57.14 15.33 L71.43 18.67 L85.71 18.67 L100 22 L100 24 L0 24 Z">
+        <path class="lib-spark__line" d="M0 2 L14.29 5.33 L28.57 3.67 L42.86 12 L57.14 15.33 L71.43 18.67 L85.71 18.67 L100 22">
+      <span class="lib-spark__dot" data-part="dot" style="left: 100%; top: 91.67%">
+  <div class="lib-ticker__figures">
+    <span class="lib-text lib-tone" data-part="price" data-role="numeral" data-tabular="" data-text-leading="tight" data-text-size="heading">
+      "$1.18 / hr"
+    <span class="lib-ticker__change">
+      <span class="lib-text lib-tone" data-part="change" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-text-weight="strong" data-tone="danger">
+        "−4.8%"
+      <span class="lib-text lib-tone" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="muted">
+        "24h"

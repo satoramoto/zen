@@ -1,0 +1,166 @@
+## One
+<figure aria-label="Rig score" class="lib-plot lib-radar" data-legend="none" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 320px; aspect-ratio: 320 / 216">
+    <svg aria-label="Rig score: Rig A on Yield, Uptime, Efficiency, Price, Liquidity, Support" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 320 216">
+      <g class="lib-plot__axes">
+        <polygon class="lib-plot__ring" points="160,86.5 178.62,97.25 178.62,118.75 160,129.5 141.38,118.75 141.38,97.25">
+        <polygon class="lib-plot__ring" points="160,65 197.24,86.5 197.24,129.5 160,151 122.76,129.5 122.76,86.5">
+        <polygon class="lib-plot__ring" points="160,43.5 215.86,75.75 215.86,140.25 160,172.5 104.14,140.25 104.14,75.75">
+        <polygon class="lib-plot__ring" points="160,22 234.48,65 234.48,151 160,194 85.52,151 85.52,65">
+        <line class="lib-plot__spoke" x1="160" x2="160" y1="108" y2="22">
+        <line class="lib-plot__spoke" x1="160" x2="234.48" y1="108" y2="65">
+        <line class="lib-plot__spoke" x1="160" x2="234.48" y1="108" y2="151">
+        <line class="lib-plot__spoke" x1="160" x2="160" y1="108" y2="194">
+        <line class="lib-plot__spoke" x1="160" x2="85.52" y1="108" y2="151">
+        <line class="lib-plot__spoke" x1="160" x2="85.52" y1="108" y2="65">
+      <g class="lib-plot__marks">
+        <polygon class="lib-plot__shape" data-hue="1" data-key="0" points="160,37.48 230.75,67.15 207.67,135.52 160,168.2 116.8,132.94 103.4,75.32">
+      <g class="lib-plot__axes">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 50%; top: 1.85%; transform: translate(-50%, -50%)">
+      "Yield"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 75.98%; top: 27.78%; transform: translate(0%, -50%)">
+      "Uptime"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 75.98%; top: 72.22%; transform: translate(0%, -50%)">
+      "Efficiency"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 50%; top: 97.22%; transform: translate(-50%, -50%)">
+      "Price"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 24.02%; top: 72.22%; transform: translate(-100%, -50%)">
+      "Liquidity"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 24.02%; top: 27.78%; transform: translate(-100%, -50%)">
+      "Support"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 40.05%; transform: translate(0%, -50%)">
+      "25"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 30.09%; transform: translate(0%, -50%)">
+      "50"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 20.14%; transform: translate(0%, -50%)">
+      "75"
+
+## Two
+<figure aria-label="Rigs compared" class="lib-plot lib-radar" data-legend="bottom" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 320px; aspect-ratio: 320 / 216">
+    <svg aria-label="Rigs compared: Rig A, Rig B on Yield, Uptime, Efficiency, Price, Liquidity, Support" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 320 216">
+      <g class="lib-plot__axes">
+        <polygon class="lib-plot__ring" points="160,86.5 178.62,97.25 178.62,118.75 160,129.5 141.38,118.75 141.38,97.25">
+        <polygon class="lib-plot__ring" points="160,65 197.24,86.5 197.24,129.5 160,151 122.76,129.5 122.76,86.5">
+        <polygon class="lib-plot__ring" points="160,43.5 215.86,75.75 215.86,140.25 160,172.5 104.14,140.25 104.14,75.75">
+        <polygon class="lib-plot__ring" points="160,22 234.48,65 234.48,151 160,194 85.52,151 85.52,65">
+        <line class="lib-plot__spoke" x1="160" x2="160" y1="108" y2="22">
+        <line class="lib-plot__spoke" x1="160" x2="234.48" y1="108" y2="65">
+        <line class="lib-plot__spoke" x1="160" x2="234.48" y1="108" y2="151">
+        <line class="lib-plot__spoke" x1="160" x2="160" y1="108" y2="194">
+        <line class="lib-plot__spoke" x1="160" x2="85.52" y1="108" y2="151">
+        <line class="lib-plot__spoke" x1="160" x2="85.52" y1="108" y2="65">
+      <g class="lib-plot__marks">
+        <polygon class="lib-plot__shape" data-hue="1" data-key="0" points="160,37.48 230.75,67.15 207.67,135.52 160,168.2 116.8,132.94 103.4,75.32">
+        <circle class="lib-plot__dot" cx="160" cy="37.48" data-hue="1" data-key="0-0" r="3">
+        <circle class="lib-plot__dot" cx="230.75" cy="67.15" data-hue="1" data-key="0-1" r="3">
+        <circle class="lib-plot__dot" cx="207.67" cy="135.52" data-hue="1" data-key="0-2" r="3">
+        <circle class="lib-plot__dot" cx="160" cy="168.2" data-hue="1" data-key="0-3" r="3">
+        <circle class="lib-plot__dot" cx="116.8" cy="132.94" data-hue="1" data-key="0-4" r="3">
+        <circle class="lib-plot__dot" cx="103.4" cy="75.32" data-hue="1" data-key="0-5" r="3">
+        <polygon class="lib-plot__shape" data-hue="2" data-key="1" points="160,52.96 213.62,77.04 225.54,145.84 160,156.16 100.42,142.4 113.82,81.34">
+        <circle class="lib-plot__dot" cx="160" cy="52.96" data-hue="2" data-key="1-0" r="3">
+        <circle class="lib-plot__dot" cx="213.62" cy="77.04" data-hue="2" data-key="1-1" r="3">
+        <circle class="lib-plot__dot" cx="225.54" cy="145.84" data-hue="2" data-key="1-2" r="3">
+        <circle class="lib-plot__dot" cx="160" cy="156.16" data-hue="2" data-key="1-3" r="3">
+        <circle class="lib-plot__dot" cx="100.42" cy="142.4" data-hue="2" data-key="1-4" r="3">
+        <circle class="lib-plot__dot" cx="113.82" cy="81.34" data-hue="2" data-key="1-5" r="3">
+      <g class="lib-plot__axes">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 50%; top: 1.85%; transform: translate(-50%, -50%)">
+      "Yield"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 75.98%; top: 27.78%; transform: translate(0%, -50%)">
+      "Uptime"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 75.98%; top: 72.22%; transform: translate(0%, -50%)">
+      "Efficiency"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 50%; top: 97.22%; transform: translate(-50%, -50%)">
+      "Price"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 24.02%; top: 72.22%; transform: translate(-100%, -50%)">
+      "Liquidity"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 24.02%; top: 27.78%; transform: translate(-100%, -50%)">
+      "Support"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 40.05%; transform: translate(0%, -50%)">
+      "25"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 30.09%; transform: translate(0%, -50%)">
+      "50"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 20.14%; transform: translate(0%, -50%)">
+      "75"
+  <ul class="lib-legend" data-part="legend" data-place="bottom">
+    <li key=Rig A class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Rig A"
+    <li key=Rig B class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "Rig B"
+
+## Circles
+<figure aria-label="Pools compared" class="lib-plot lib-radar" data-legend="right" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 320px; aspect-ratio: 320 / 216">
+    <svg aria-label="Pools compared: KRX, PRL, RDX on Yield, Uptime, Efficiency, Price, Liquidity" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 320 216">
+      <g class="lib-plot__axes">
+        <circle class="lib-plot__ring" cx="160" cy="108" r="21.5">
+        <circle class="lib-plot__ring" cx="160" cy="108" r="43">
+        <circle class="lib-plot__ring" cx="160" cy="108" r="64.5">
+        <circle class="lib-plot__ring" cx="160" cy="108" r="86">
+        <line class="lib-plot__spoke" x1="160" x2="160" y1="108" y2="22">
+        <line class="lib-plot__spoke" x1="160" x2="241.79" y1="108" y2="81.42">
+        <line class="lib-plot__spoke" x1="160" x2="210.55" y1="108" y2="177.58">
+        <line class="lib-plot__spoke" x1="160" x2="109.45" y1="108" y2="177.58">
+        <line class="lib-plot__spoke" x1="160" x2="78.21" y1="108" y2="81.42">
+      <g class="lib-plot__marks">
+        <polygon class="lib-plot__shape" data-hue="1" data-key="0" points="160,30.6 217.25,89.4 190.33,149.75 119.56,163.66 119.1,94.71">
+        <polygon class="lib-plot__shape" data-hue="2" data-key="1" points="160,56.4 229.52,85.41 197.91,160.18 132.2,146.27 102.75,89.4">
+        <polygon class="lib-plot__shape" data-hue="3" data-key="2" points="160,69.3 209.07,92.05 205.49,170.62 127.14,153.22 90.48,85.41">
+      <g class="lib-plot__axes">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 50%; top: 1.85%; transform: translate(-50%, -50%)">
+      "Yield"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 78.53%; top: 36.26%; transform: translate(0%, -50%)">
+      "Uptime"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 67.63%; top: 88.74%; transform: translate(0%, -50%)">
+      "Efficiency"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 32.37%; top: 88.74%; transform: translate(-100%, -50%)">
+      "Price"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 21.47%; top: 36.26%; transform: translate(-100%, -50%)">
+      "Liquidity"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 40.05%; transform: translate(0%, -50%)">
+      "25"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 30.09%; transform: translate(0%, -50%)">
+      "50"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__tick" data-role="body" data-tabular="" data-text-leading="tight" data-text-size="caption" data-tone="muted" style="left: 51.25%; top: 20.14%; transform: translate(0%, -50%)">
+      "75"
+  <ul class="lib-legend" data-part="legend" data-place="right">
+    <li key=KRX class="lib-legend__key" data-hue="1">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "KRX"
+    <li key=PRL class="lib-legend__key" data-hue="2">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "PRL"
+    <li key=RDX class="lib-legend__key" data-hue="3">
+      <span aria-hidden="true" class="lib-legend__swatch" data-mark="block">
+      <span class="lib-text lib-tone" data-role="body" data-text-size="caption" data-tone="muted">
+        "RDX"
+
+## Three
+<figure aria-label="Balance" class="lib-plot lib-radar" data-legend="none" data-part="root">
+  <div class="lib-plot__canvas" style="inline-size: 320px; aspect-ratio: 320 / 280">
+    <svg aria-label="Balance: Plan on Cost, Speed, Risk" class="lib-plot__svg" data-part="plot" role="img" viewBox="0 0 320 280">
+      <g class="lib-plot__axes">
+        <polygon class="lib-plot__ring" points="160,110.5 185.55,154.75 134.45,154.75">
+        <polygon class="lib-plot__ring" points="160,81 211.1,169.5 108.9,169.5">
+        <polygon class="lib-plot__ring" points="160,51.5 236.64,184.25 83.36,184.25">
+        <polygon class="lib-plot__ring" points="160,22 262.19,199 57.81,199">
+        <line class="lib-plot__spoke" x1="160" x2="160" y1="140" y2="22">
+        <line class="lib-plot__spoke" x1="160" x2="262.19" y1="140" y2="199">
+        <line class="lib-plot__spoke" x1="160" x2="57.81" y1="140" y2="199">
+      <g class="lib-plot__marks">
+        <polygon class="lib-plot__shape" data-hue="1" data-key="0" points="160,57.4 211.1,169.5 129.34,157.7">
+      <g class="lib-plot__axes">
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 50%; top: 1.43%; transform: translate(-50%, -50%)">
+      "Cost"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 84.64%; top: 72.86%; transform: translate(0%, -50%)">
+      "Speed"
+    <span class="lib-text lib-tone lib-plot__label lib-plot__title" data-role="body" data-text-leading="tight" data-text-size="caption" data-tone="secondary" style="left: 15.36%; top: 72.86%; transform: translate(-100%, -50%)">
+      "Risk"

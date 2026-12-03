@@ -1,0 +1,4 @@
+/* Amount: a caption over a figure in the numeral face, its unit and its change on the same baseline. */
+.lib-amount { display: inline-grid; gap: var(--space-1); color: var(--text-1); font-family: var(--font-sans); }
+.lib-amount__row { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-2); row-gap: var(--space-1); }
+.lib-amount__change { display: inline-flex; align-items: baseline; gap: var(--space-1); }

@@ -1,0 +1,37 @@
+/* DataTable: ruled rows of records. Heads in the label face with a sort arrow, words to the start,
+   figures to the end in tabular digits, hairlines from the pack's border, a total row over a strong
+   rule. A long table scrolls in its own box under a head that stays put. */
+.lib-dtable { max-inline-size: 100%; min-inline-size: 0; overflow: auto; color: var(--text-1); font-family: var(--font-sans); --lib-dtable-pad-block: var(--space-2); --lib-dtable-pad-inline: var(--space-3); }
+.lib-dtable[data-density='compact'] { --lib-dtable-pad-block: var(--space-1); --lib-dtable-pad-inline: var(--space-2); }
+.lib-dtable__table { border-collapse: separate; border-spacing: 0; inline-size: 100%; min-inline-size: max-content; }
+.lib-dtable__caption { caption-side: top; text-align: start; padding-block-end: var(--space-2); }
+.lib-dtable__head,
+.lib-dtable__cell,
+.lib-dtable__empty { padding: var(--lib-dtable-pad-block) var(--lib-dtable-pad-inline); border-block-end: var(--border-width) solid var(--border); white-space: nowrap; vertical-align: middle; text-align: start; }
+.lib-dtable__head { background: var(--surface-1); border-block-end-color: var(--border-strong); }
+.lib-dtable[data-scroll] .lib-dtable__head { position: sticky; inset-block-start: 0; z-index: 1; }
+[data-align='end'].lib-dtable__head,
+[data-align='end'].lib-dtable__cell { text-align: end; }
+.lib-dtable__sort { all: unset; display: inline-flex; align-items: center; gap: var(--space-1); cursor: pointer; border-radius: var(--radius-input); }
+[data-align='end'] > .lib-dtable__sort { flex-direction: row-reverse; }
+.lib-dtable__sort:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+.lib-dtable__arrow { inline-size: var(--space-2); block-size: var(--space-2); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; color: var(--text-4); opacity: 0; }
+.lib-dtable__sort:hover .lib-dtable__arrow { opacity: 1; }
+.lib-dtable__sort[data-sorted] .lib-dtable__arrow { opacity: 1; color: var(--text-1); }
+.lib-dtable__rowhead { font-weight: inherit; }
+.lib-dtable[data-striped] tbody tr:nth-child(even) > * { background: var(--surface-2); }
+.lib-dtable tbody tr:hover > * { background: var(--surface-2); }
+.lib-dtable tbody tr[data-selected] > * { background: var(--surface-3); }
+.lib-dtable tbody tr[data-selected] > :first-child { box-shadow: inset calc(var(--border-width) * 2) 0 0 var(--selected); }
+.lib-dtable__total { border-block-start: var(--border-width) solid var(--border-strong); border-block-end: 0; }
+.lib-dtable__empty { text-align: center; }
+.lib-dtable__cell[data-kind='spark'] .lib-spark { inline-size: 4.5rem; }
+.lib-dtable__status { display: inline-flex; align-items: center; gap: var(--space-1); }
+.lib-dtable__dot { inline-size: var(--space-2); block-size: var(--space-2); border-radius: var(--radius-pill); background: var(--text-4); }
+.lib-dtable__dot[data-tone='success'] { background: var(--success); }
+.lib-dtable__dot[data-tone='warning'] { background: var(--warning); }
+.lib-dtable__dot[data-tone='danger'] { background: var(--danger); }
+.lib-dtable__dot[data-tone='accent'] { background: var(--accent); }
+.lib-dtable__share { display: inline-flex; align-items: center; gap: var(--space-2); }
+.lib-dtable__bar { position: relative; display: block; inline-size: 4rem; block-size: var(--space-1); background: var(--surface-3); border-radius: var(--radius-pill); overflow: hidden; }
+.lib-dtable__fill { position: absolute; inset-block: 0; inset-inline-start: 0; background: var(--hue-1); border-radius: var(--radius-pill); }

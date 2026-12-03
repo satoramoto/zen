@@ -8,6 +8,10 @@ Zen makes good interfaces easy to compose, with less infrastructure to maintain.
 
 **Swap the theme, change the character, preserve the quality.** Read the [mission and theme-quality contract](docs/mission.md) for the distinction between quality and stylistic preference.
 
+## Designing in Figma
+
+Start user interface work in the [Zen Library Figma file](https://www.figma.com/design/MV0NEFy2DgoYYfeQ0ygOiF). It holds Zen's tokens as Figma variables (one mode per pack and mode), the components as variant sets generated from their Storybook fixtures, and the opal operator dashboard screen by screen. Sketch there with those parts, then build in code and check the story. [docs/figma.md](docs/figma.md) explains how the file is generated and how a Figma frame becomes a story.
+
 ## Development
 
 Use Node.js 22.12+ and npm. Run `npm install`, then `npm run dev`.
