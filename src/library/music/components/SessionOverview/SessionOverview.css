@@ -1,0 +1,47 @@
+/* SessionOverview: a whole recording on one line. Only contract variables. */
+
+.yh-overview {
+  --yh-overview-h: calc(var(--control-h) * 1.5);
+  --yh-overview-ink: color-mix(in oklab, var(--text-2) 55%, transparent);
+  --yh-overview-region: var(--accent);
+  position: relative;
+  box-sizing: border-box;
+  min-width: 0;
+  height: var(--yh-overview-h);
+  overflow: hidden;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  border-radius: var(--radius-input);
+  background: var(--input-fill, transparent);
+  box-shadow: inset 0 0 0 var(--border-width) var(--border);
+}
+.yh-overview[aria-disabled='true'] { cursor: default; opacity: .6; }
+
+.yh-overview__wave { position: absolute; inset: var(--space-1) 0; width: 100%; height: calc(100% - 2 * var(--space-1)); pointer-events: none; }
+.yh-overview__wave path { fill: var(--yh-overview-ink); }
+.yh-overview__empty { position: absolute; left: 0; right: 0; top: 50%; height: var(--border-width); background: var(--border); }
+
+/* Regions: soft alternating fills behind the shape, numbered; the one under the playhead lit. */
+.yh-overview__region {
+  position: absolute; top: 0; bottom: 0; pointer-events: none;
+  background: color-mix(in oklab, var(--yh-overview-region) 13%, transparent);
+  box-shadow: inset var(--border-width) 0 0 color-mix(in oklab, var(--yh-overview-region) 55%, transparent);
+}
+.yh-overview__region[data-odd] { background: color-mix(in oklab, var(--yh-overview-region) 7%, transparent); }
+.yh-overview__region[data-on] { background: color-mix(in oklab, var(--yh-overview-region) 22%, transparent); }
+.yh-overview__num { position: absolute; left: var(--space-1); top: var(--space-1); color: var(--text-2); }
+.yh-overview__region[data-on] .yh-overview__num { color: var(--text-1); }
+
+.yh-overview__marker {
+  position: absolute; bottom: 0; width: 0; height: 0; margin-left: calc(-1 * var(--space-1)); pointer-events: none;
+  border: var(--space-1) solid transparent; border-bottom: calc(var(--space-1) * 1.5) solid var(--warning);
+}
+.yh-overview__played { position: absolute; left: 0; top: 0; bottom: 0; pointer-events: none; background: color-mix(in oklab, var(--text-1) 6%, transparent); }
+.yh-overview__head { position: absolute; top: 0; bottom: 0; width: calc(var(--border-width) * 2); margin-left: calc(-1 * var(--border-width)); pointer-events: none; background: var(--accent); }
+.yh-overview__hover { position: absolute; top: 0; bottom: 0; width: var(--border-width); pointer-events: none; background: color-mix(in oklab, var(--text-1) 45%, transparent); }
+.yh-overview__tip {
+  position: absolute; top: 50%; translate: var(--space-2) -50%; padding: 0 var(--space-1); pointer-events: none; white-space: nowrap;
+  border-radius: var(--radius-input); color: var(--text-1); background: var(--surface-2); box-shadow: 0 0 0 var(--border-width) var(--border);
+}
