@@ -179,7 +179,7 @@ export const SKINS = {
     blue: "#7c86ff",
     purple: "#c86ef0",
     cyan: "#3ff4ff",
-    slate: "#a8abce",
+    slate: "#b6b8dd",
     orchid: "#f2659f",
     ramp: {
       blue: [
@@ -189,17 +189,17 @@ export const SKINS = {
         "#444a8c"
       ],
       slate: [
-        "#a8abce",
-        "#7e809b",
-        "#c6c8df",
-        "#5c5e71"
+        "#b6b8dd",
+        "#898aa6",
+        "#d0d1e9",
+        "#64657a"
       ]
     },
-    muted: "#a4a4ac",
+    muted: "#9d9da8",
     gray: {
-      light: "#b7b7be",
-      mid: "#a4a4ac",
-      dark: "#5e5e66"
+      light: "#c9c9d1",
+      mid: "#9d9da8",
+      dark: "#696974"
     },
     hues: [
       "#36b8ec",
@@ -589,6 +589,132 @@ export const SKINS = {
     roles: [
       "#a4a698",
       "#ffeee8"
+    ]
+  },
+  graphite: {
+    label: "Graphite",
+    ok: "#51cd85",
+    warn: "#f0b23c",
+    bad: "#e0483f",
+    blue: "#7c86ff",
+    purple: "#c86ef0",
+    cyan: "#3ff4ff",
+    slate: "#a8abce",
+    orchid: "#d900af",
+    ramp: {
+      blue: [
+        "#7c86ff",
+        "#5d65bf",
+        "#aab0ff",
+        "#444a8c"
+      ],
+      slate: [
+        "#a8abce",
+        "#7e809b",
+        "#c6c8df",
+        "#5c5e71"
+      ]
+    },
+    muted: "#8b8b93",
+    gray: {
+      light: "#b7b7be",
+      mid: "#8b8b93",
+      dark: "#5c5c64"
+    },
+    hues: [
+      "#36b8ec",
+      "#7c86ff",
+      "#c86ef0",
+      "#f2659f",
+      "#d900af"
+    ],
+    roles: [
+      "#c6e34a",
+      "#3ff4ff"
+    ]
+  },
+  porcelain: {
+    label: "Porcelain",
+    ok: "#51cd85",
+    warn: "#f0b23c",
+    bad: "#e0483f",
+    blue: "#7c86ff",
+    purple: "#c86ef0",
+    cyan: "#3ff4ff",
+    slate: "#a8abce",
+    orchid: "#d900af",
+    ramp: {
+      blue: [
+        "#7c86ff",
+        "#5d65bf",
+        "#aab0ff",
+        "#444a8c"
+      ],
+      slate: [
+        "#a8abce",
+        "#7e809b",
+        "#c6c8df",
+        "#5c5e71"
+      ]
+    },
+    muted: "#8b8b93",
+    gray: {
+      light: "#b7b7be",
+      mid: "#8b8b93",
+      dark: "#5c5c64"
+    },
+    hues: [
+      "#36b8ec",
+      "#7c86ff",
+      "#c86ef0",
+      "#f2659f",
+      "#d900af"
+    ],
+    roles: [
+      "#c6e34a",
+      "#3ff4ff"
+    ]
+  },
+  "x32": {
+    label: "X32",
+    ok: "#3fdc5a",
+    warn: "#ffd21f",
+    bad: "#ff3b30",
+    blue: "#2f6bff",
+    purple: "#9b7bff",
+    cyan: "#00e5d4",
+    slate: "#a3b5e0",
+    orchid: "#ff4fd8",
+    ramp: {
+      blue: [
+        "#2f6bff",
+        "#2350bf",
+        "#789fff",
+        "#1a3b8c"
+      ],
+      slate: [
+        "#a3b5e0",
+        "#7a88a8",
+        "#c3cfeb",
+        "#5a647b"
+      ]
+    },
+    muted: "#9aa0aa",
+    gray: {
+      light: "#c9cdd5",
+      mid: "#9aa0aa",
+      dark: "#646a74"
+    },
+    hues: [
+      "#00e5d4",
+      "#9b7bff",
+      "#ff4fd8",
+      "#ffa3c8",
+      "#ff8c1a"
+    ],
+    roles: [
+      "#c8ff6a",
+      "#2f6bff"
     ]
   }
 } as const satisfies Record<string, Skin>
