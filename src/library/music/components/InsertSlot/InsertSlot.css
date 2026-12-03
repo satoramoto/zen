@@ -32,20 +32,29 @@
 
 /* Bypassed: the name steps back; failed: the warning colour, plate and all. */
 .yh-insert[data-state='bypassed'] { background: transparent; }
-.yh-insert[data-state='bypassed'] .yh-insert__name { color: var(--text-3); }
+.yh-insert[data-state='bypassed'] .yh-insert__name { color: var(--text-3); opacity: .6; }
 .yh-insert[data-state='failed'] { box-shadow: inset 0 0 0 var(--border-width) color-mix(in oklab, var(--warning) 55%, transparent); }
 .yh-insert[data-state='failed'] .yh-insert__name { color: var(--warning); }
 
-.yh-insert__name,
+/* The keys drop the button chrome; the name keeps its Text type (no `all: unset` there). */
 .yh-insert__power,
 .yh-insert__remove {
   all: unset;
+}
+.yh-insert__name,
+.yh-insert__power,
+.yh-insert__remove {
   box-sizing: border-box;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
 .yh-insert__name {
   --text-leading: var(--yh-insert-h);
+  appearance: none;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
   flex: 1;
   min-width: 0;
   padding: 0 var(--space-1);
