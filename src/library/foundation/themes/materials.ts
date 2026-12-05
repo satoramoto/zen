@@ -865,6 +865,59 @@ export const graphiteMaterials: Materials = { ...linearMaterials, id: 'graphite'
 export const porcelainMaterials: Materials = { ...linearMaterials, id: 'porcelain', label: 'Porcelain (opaque, 6px)', radiusControl: '6px', radiusCard: '8px', radiusInput: '6px' };
 export const x32Materials: Materials = { ...linearMaterials, id: 'x32', label: 'X32 (console steel, 2px)', radiusControl: '2px', radiusCard: '3px', radiusInput: '2px' };
 
+// ── Crate (Crate-Digger 2.0) ─────────────────────────────────────────────────────────────────────
+// A dark room with soft charcoal plates in it, after the listening apps Crate-Digger sits beside
+// (ElevenMusic's shell, ElevenLabs' sound list): nothing is glass, everything is opaque. Depth is
+// read three ways at once, each growing with height: the tone lifts a step, a pale rim catches the
+// light along the top edge, and the cast shadow lengthens. What holds a signal (a waveform, a
+// reading, a progress groove) is sunk the other way: darker than its plate, shaded under its top
+// edge. Corners are generous; controls are rounded, chips are pills. All values are added.
+
+/** The rim of a Crate plate: a hairline all round, and the light caught along its top edge. */
+const crateRim = (ring: string, catchlight: number) => `inset 0 0 0 var(--border-width) ${ring}, inset 0 1px 0 0 ${light(catchlight)}`;
+/** Something sunk into a Crate plate: the room's tone showing through, a little deeper (a tenth of
+ *  the way to the shade, so paper stays paper in the light mode). */
+const crateSunk = `color-mix(in oklab, var(--surface-0), ${shade(1)} 10%)`;
+/** The shade under a sunk part's top edge, and the faint lip the light catches below it. */
+const crateHollow = `inset 0 1px 2px 0 ${shade(0.55)}, inset 0 0 0 var(--border-width) var(--border), 0 1px 0 0 ${light(0.04)}`;
+
+export const crateMaterials: Materials = {
+  id: 'crate',
+  label: 'Crate (dark room, soft charcoal plates)',
+  radiusControl: '8px',
+  radiusCard: '14px',
+  radiusInput: '10px',
+  radiusPill: '9999px',
+  borderWidth: '1px',
+  input: 'filled',
+  light: '180deg',
+  layers: {
+    ground: plain('var(--surface-0)'), // the room: the sidebar stands straight on it
+    base: { ...plain('var(--surface-1)'), edge: `inset 0 0 0 var(--border-width) var(--border)` }, // the one big panel: a tone up, hairlined, casting nothing
+    raised: { ...plain('var(--surface-2)'), edge: crateRim('var(--border)', 0.05), cast: `0 1px 2px 0 ${shade(0.5)}` }, // a card on the panel
+    float: { ...plain('var(--surface-2)'), edge: crateRim(light(0.1), 0.08), cast: `0 2px 6px 0 ${shade(0.5)}, 0 16px 36px -10px ${shade(0.85)}` }, // the player, a menu
+    overlay: { ...plain('var(--surface-2)'), edge: crateRim(light(0.1), 0.08), cast: `0 4px 10px 0 ${shade(0.5)}, 0 28px 64px -12px ${shade(0.9)}` }, // a dialog
+    top: { ...plain('var(--surface-3)'), edge: crateRim(light(0.14), 0.1), cast: `0 4px 10px 0 ${shade(0.5)}, 0 32px 72px -12px ${shade(0.9)}` }, // a toast
+  },
+  plate: {
+    inset: 'var(--space-4)',
+    gap: 'var(--space-2)',
+    head: { inset: 'var(--space-3) var(--space-4)', rule: 'inset 0 calc(var(--border-width) * -1) 0 var(--border)' },
+  },
+  tabs: underlineTabs, // text tabs, the chosen one underlined
+  well: { fill: crateSunk, shadow: `inset 0 1px 2px 0 ${shade(0.55)}`, texture: 'none' }, // a progress groove, a meter channel
+  screen: { fill: crateSunk, shadow: crateHollow, texture: 'none' }, // a waveform, a reading
+  key: {
+    fill: 'var(--surface-3)', // a button stands a step above whatever plate it is on
+    shadow: `inset 0 1px 0 0 ${light(0.07)}, 0 1px 2px 0 ${shade(0.45)}`,
+    texture: 'none',
+    pressed: `inset 0 1px 3px 0 ${shade(0.6)}`,
+  },
+  handle: { fill: 'var(--text-1)', shadow: `0 1px 3px 0 ${shade(0.7)}`, texture: 'none' }, // a pale cap you grab
+  lit: { radius: '10px', strength: '40%' }, // a lamp throws a little of its colour, no more
+};
+
+
 export const materials: Materials[] = [
   pushMaterials,
   push3Materials,
@@ -874,4 +927,4 @@ export const materials: Materials[] = [
   hardwareMaterials,
   frostMaterials,
   panelMaterials,
-  mixflowMaterials, consoleMaterials, blueprintMaterials, graphiteMaterials, porcelainMaterials, x32Materials];
+  mixflowMaterials, consoleMaterials, blueprintMaterials, graphiteMaterials, porcelainMaterials, x32Materials, crateMaterials];

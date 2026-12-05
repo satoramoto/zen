@@ -930,15 +930,15 @@ export const crateDigger: Palette = {
   id: 'crate-digger',
   label: 'Crate-Digger (grey & gold)',
   dark: {
-    // 2.0: the window is Live's (a near-black desktop under grey views), since Crate-Digger also
-    // runs inside Live; the gold stays the one lamp.
-    surface: ['#161616', '#303030', '#3a3a3a', '#464646'], // the desktop; a view; a raised plate; a header
-    text: ['#f2f2f2', '#d0d0d0', '#a0a0a0', '#7a7a7a'], // --text; added; --muted; faint
-    border: '#242424', // the seams
-    borderStrong: '#6a6a6a', // a view's outline, a field's edge
+    // 2.0: a dark room. The ground is near black, the one big panel a breath above it, cards and
+    // buttons a step above that; the gold stays the one lamp.
+    surface: ['#0a0a0a', '#131313', '#1c1c1c', '#272727'], // the room; the panel; a card; a button, a toast
+    text: ['#f4f4f4', '#cfcfcf', '#9c9c9c', '#787878'], // --text; added; --muted; faint
+    border: '#242424', // the hairline round a plate
+    borderStrong: '#5c5c5c', // a field's edge, a divider that has to be seen
     action: '#e2b13c', // --accent: the gold button
     actionText: '#000000', // .primary color
-    selected: '#5a4a1c', // added: the gold laid over a grey view, made solid
+    selected: '#3a2f10', // added: the gold laid over the dark panel, made solid
     selectedText: '#fbe6a8', // --gold-light: small gold text, lifted for the grey
     accent: '#f0c455', // --accent-hover: the brighter gold, for focus and carets
     success: '#4ade80', // --ok
