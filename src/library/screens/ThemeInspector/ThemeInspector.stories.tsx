@@ -28,3 +28,4 @@ export const Visuals: Story = { name: 'visual[flow] (glass)', globals: { theme: 
 export const Elektron: Story = { globals: { theme: 'elektron' } };
 export const Ableton: Story = { globals: { theme: 'ableton' } };
 export const Linear: Story = { globals: { theme: 'linear' } };
+export const CrateDigger: Story = { name: 'Crate-Digger', globals: { theme: 'crate-digger' } };
