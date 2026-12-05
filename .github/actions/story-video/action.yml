@@ -1,0 +1,177 @@
+name: Story videos
+description: >
+  Records every Storybook story a pull request adds or changes, played out in Chromium (its play
+  function too), and keeps one comment on the pull request with the videos. For a fix it records
+  the base as well and shows before beside after. docs/story-video.md in satoramoto/zen.
+
+# A repo uses it on its pull requests, after checking out with its history:
+#
+#   on:
+#     pull_request:
+#       types: [opened, synchronize, reopened, labeled]
+#   permissions:
+#     contents: write        # the previews' branch
+#     pull-requests: write   # the comment
+#   jobs:
+#     videos:
+#       runs-on: ubuntu-24.04
+#       steps:
+#         - uses: actions/checkout@v4
+#           with: { fetch-depth: 0 }
+#         - uses: satoramoto/zen/.github/actions/story-video@main
+#
+# By default it builds the Storybook with `npx storybook build`; give `build` and `static-dir`
+# for another build, or `serve` and `url` to play against the dev server.
+
+inputs:
+  working-directory:
+    description: Where the Storybook project (package.json, .storybook) is, from the repo's root
+    default: .
+  build:
+    description: Builds the Storybook, run in working-directory on each side
+    default: npx storybook build --disable-telemetry -o storybook-static
+  static-dir:
+    description: What build writes, from working-directory
+    default: storybook-static
+  serve:
+    description: Serves the Storybook's dev server instead of building it (the stories are then played against it); with url
+    default: ''
+  url:
+    description: Where serve answers
+    default: http://127.0.0.1:6006
+  install:
+    description: Installs the project's packages, on the base and (when node_modules is not there yet) on the head
+    default: npm ci
+  setup:
+    description: Commands run before anything else (git settings, say)
+    default: ''
+  node-version:
+    description: Node for the project and the recorder
+    default: '24'
+  stories:
+    description: Stories to record as well as the changed ones, by id or id/title prefix, split by commas or new lines. A pull request's `story:<prefix>` labels add more.
+    default: ''
+  detect:
+    description: Find the stories the pull request changes from its diff (false records only the named ones)
+    default: 'true'
+  before:
+    description: Record the base too, shown beside the head. auto does it for a fix (a bug label, a title starting `fix`, a fix/ branch); always or never.
+    default: auto
+  bug-labels:
+    description: The labels that make a pull request a fix
+    default: bug,fix,bugfix
+  max-stories:
+    description: Stories recorded at most; the rest are counted in the comment
+    default: '12'
+  viewport:
+    description: The page's size, WxH
+    default: 1280x800
+  pace:
+    description: Milliseconds before each userEvent call of a play, so each click and keystroke can be seen
+    default: '600'
+  hold:
+    description: Milliseconds filmed after the play ends
+    default: '1500'
+  preview-branch:
+    description: The branch the GIF previews and MP4s are pushed to so the comment can show them inline (empty keeps them in the artifact only)
+    default: story-videos
+  comment:
+    description: Write the pull request comment (false writes the step summary only)
+    default: 'true'
+  token:
+    description: Token for the comment and the previews' branch
+    default: ${{ github.token }}
+  playwright-version:
+    description: The Playwright the recorder installs for itself
+    default: 1.64.1
+
+outputs:
+  artifact-url:
+    description: The uploaded videos
+    value: ${{ steps.upload.outputs.artifact-url }}
+  stories:
+    description: How many stories were recorded
+    value: ${{ steps.record.outputs.stories }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+
+    - if: inputs.setup != ''
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      run: ${{ inputs.setup }}
+
+    # The recorder's own Playwright and Chromium, apart from the project's, and ffmpeg for the
+    # MP4s and GIF previews.
+    - name: Install the recorder's browser
+      shell: bash
+      env:
+        PLAYWRIGHT_VERSION: ${{ inputs.playwright-version }}
+      run: |
+        dir="$RUNNER_TEMP/zen-story-video-tools"
+        mkdir -p "$dir" && cd "$dir"
+        [ -f package.json ] || echo '{"private":true}' > package.json
+        npm install --no-save --no-audit --no-fund "playwright@$PLAYWRIGHT_VERSION" > /dev/null
+        npx playwright install --with-deps chromium
+        if ! command -v ffmpeg > /dev/null; then
+          if command -v apt-get > /dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          elif command -v brew > /dev/null; then brew install ffmpeg; fi
+        fi
+        echo "ZEN_STORY_VIDEO_TOOLS=$dir" >> "$GITHUB_ENV"
+
+    - name: Record the stories
+      id: record
+      shell: bash
+      env:
+        BASE: ${{ github.event.pull_request.base.sha }}
+        DIR: ${{ inputs.working-directory }}
+        BUILD: ${{ inputs.build }}
+        STATIC: ${{ inputs.static-dir }}
+        SERVE: ${{ inputs.serve }}
+        URL: ${{ inputs.url }}
+        INSTALL: ${{ inputs.install }}
+        STORIES: ${{ inputs.stories }}
+        DETECT: ${{ inputs.detect }}
+        BEFORE: ${{ inputs.before }}
+        BUG_LABELS: ${{ inputs.bug-labels }}
+        MAX: ${{ inputs.max-stories }}
+        VIEWPORT: ${{ inputs.viewport }}
+        PACE: ${{ inputs.pace }}
+        HOLD: ${{ inputs.hold }}
+      run: |
+        out="$RUNNER_TEMP/story-video"
+        node "$GITHUB_ACTION_PATH/../../../src/harness/stories/video.mjs" record --out "$out" \
+          --base "$BASE" --dir "$DIR" --build "$BUILD" --static "$STATIC" --serve "$SERVE" --url "$URL" \
+          --install "$INSTALL" --stories "$STORIES" $([ "$DETECT" = false ] && echo --no-detect) \
+          --before "$BEFORE" --bug-labels "$BUG_LABELS" --max "$MAX" --viewport "$VIEWPORT" \
+          --pace "$PACE" --hold "$HOLD" --playwright "$ZEN_STORY_VIDEO_TOOLS"
+        echo "out=$out" >> "$GITHUB_OUTPUT"
+        echo "stories=$(node -p "require('$out/result.json').stories.length")" >> "$GITHUB_OUTPUT"
+
+    - name: Upload the videos
+      id: upload
+      if: steps.record.outputs.stories != '0'
+      uses: actions/upload-artifact@v4
+      with:
+        name: story-videos-${{ github.event.pull_request.number }}-${{ github.run_attempt }}
+        path: |
+          ${{ steps.record.outputs.out }}/before
+          ${{ steps.record.outputs.out }}/after
+          ${{ steps.record.outputs.out }}/result.json
+        if-no-files-found: ignore
+
+    - name: Comment on the pull request
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.token }}
+        ARTIFACT_URL: ${{ steps.upload.outputs.artifact-url }}
+        RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        BRANCH: ${{ inputs.preview-branch }}
+        COMMENT: ${{ inputs.comment }}
+      run: |
+        node "$GITHUB_ACTION_PATH/../../../src/harness/stories/video.mjs" post --out "${{ steps.record.outputs.out }}" \
+          --artifact-url "$ARTIFACT_URL" --run-url "$RUN_URL" --branch "$BRANCH" $([ "$COMMENT" = false ] && echo --no-comment)

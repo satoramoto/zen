@@ -1,0 +1,31 @@
+name: story videos
+
+# Records the stories each pull request adds or changes, played out in Chromium, and keeps one
+# comment on the pull request with them; for a fix, the base's beside the head's. It uses zen's
+# own story-video action (docs/story-video.md), as any repo with a Storybook can.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+
+concurrency:
+  group: story-video-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  videos:
+    # A fork's pull request has no write access: its videos stay in the artifact.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/story-video
+        with:
+          # The dev server: zen's plays are written against it (docs/harness-stories.md).
+          serve: npx storybook dev --ci --no-open --disable-telemetry --host 127.0.0.1 --port 6006
+          url: http://127.0.0.1:6006

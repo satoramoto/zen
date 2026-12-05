@@ -143,6 +143,9 @@ split across with `--shard`, which also needs a zen that has it), `timeout-minut
 in both jobs) and `browser-setup` (commands before the browser plays on main, for a tool the dev
 server calls: harmonigram installs Lean there).
 
+On a pull request, the story-video action records the stories the pull request changes, played
+out in Chromium, and comments with the videos (`story-video.md`).
+
 ## How it works
 
 - **Which stories.** Storybook's own indexer reads the stories globs, with no server and no
