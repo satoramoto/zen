@@ -243,7 +243,7 @@ export const abletonMaterials: Materials = {
     ink: 'var(--text-2)',
     chosenInk: 'var(--action-text)',
     pad: '0px',
-    gap: 'var(--border-width)',
+    gap: '1px', // a hairline apart (this material's border width; the solver reads px, not --border-width)
     tabPad: '0 var(--space-2)',
   },
   well: { fill: liveField, shadow: NO_SHADOW, texture: 'none' }, // meter channels, slots

@@ -260,36 +260,36 @@ export const SKINS = {
     ok: "#36b958",
     warn: "#ffe630",
     bad: "#ff3254",
-    blue: "#4d4dff",
+    blue: "#7ec1ff",
     purple: "#8a8aff",
     cyan: "#018fd2",
-    slate: "#d3d3ff",
+    slate: "#b6c7d7",
     orchid: "#db77ff",
     ramp: {
       blue: [
-        "#4d4dff",
-        "#3a3abf",
-        "#8b8bff",
-        "#2a2a8c"
+        "#7ec1ff",
+        "#5f91bf",
+        "#abd7ff",
+        "#456a8c"
       ],
       slate: [
-        "#d3d3ff",
-        "#9e9ebf",
-        "#e2e2ff",
-        "#74748c"
+        "#b6c7d7",
+        "#8995a1",
+        "#d0dbe5",
+        "#646d76"
       ]
     },
-    muted: "#aaaaaa",
+    muted: "#9a9a9a",
     gray: {
-      light: "#ffffff",
-      mid: "#aaaaaa",
-      dark: "#666666"
+      light: "#c9c9c9",
+      mid: "#9a9a9a",
+      dark: "#757575"
     },
     hues: [
       "#ff8389",
       "#00d2be",
       "#8a8aff",
-      "#ffb347",
+      "#7ec1ff",
       "#f529b5"
     ],
     roles: [
@@ -463,6 +463,48 @@ export const SKINS = {
     roles: [
       "#4a98ff",
       "#badbfe"
+    ]
+  },
+  "crate-digger": {
+    label: "Crate-Digger",
+    ok: "#4ade80",
+    warn: "#d98a0d",
+    bad: "#f87171",
+    blue: "#8cbaf7",
+    purple: "#ae84f2",
+    cyan: "#36dede",
+    slate: "#becad9",
+    orchid: "#fe8acf",
+    ramp: {
+      blue: [
+        "#8cbaf7",
+        "#698cb9",
+        "#b4d2fa",
+        "#4d6688"
+      ],
+      slate: [
+        "#becad9",
+        "#8f98a3",
+        "#d5dde6",
+        "#696f77"
+      ]
+    },
+    muted: "#9c9c9c",
+    gray: {
+      light: "#cfcfcf",
+      mid: "#9c9c9c",
+      dark: "#787878"
+    },
+    hues: [
+      "#8cbaf7",
+      "#ae84f2",
+      "#36dede",
+      "#fe8acf",
+      "#9ab580"
+    ],
+    roles: [
+      "#f6f4ce",
+      "#7089a4"
     ]
   },
   mixflow: {
