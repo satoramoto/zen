@@ -205,8 +205,9 @@ export const elektronMaterials: Materials = {
 
 /** A field cut into a plate: the plate's tone, darkened. Menus, slots, number boxes, buttons. */
 const liveField = 'oklch(from var(--surface-1) calc(l * 0.74) c h)';
-/** The seam between cells and around fields: the desktop showing through. */
-const liveSeam = 'var(--surface-0)';
+/** The seam between cells and around fields: the palette's border tone, near the desktop's in the
+ *  dark scheme and still a visible line in the light one, where desktop and views are both white. */
+const liveSeam = 'var(--border)';
 /** A Live plate above the desktop: one tone step up, seamed, casting nothing (floats cast a little). */
 function livePlate(fill: string, cast: string = NO_SHADOW): Layer {
   return { ...plain(fill), edge: `inset 0 0 0 var(--border-width) ${liveSeam}`, cast };
@@ -215,16 +216,16 @@ function livePlate(fill: string, cast: string = NO_SHADOW): Layer {
 export const abletonMaterials: Materials = {
   id: 'ableton',
   label: 'Ableton (Live: grey plates, dark fields)',
-  radiusControl: '0px', // Live: every button, menu and slot is square
-  radiusCard: '5px', // Live 12: the views' softly rounded corners
+  radiusControl: '0px', // added: Live: every button, menu and slot is square
+  radiusCard: '5px', // added: Live 12: the views' softly rounded corners
   radiusInput: '0px',
-  radiusPill: '2px', // Live: tags and chips are barely eased
+  radiusPill: '2px', // added: Live: tags and chips are barely eased
   borderWidth: '1px',
   input: 'filled',
   light: '180deg',
   layers: {
     ground: plain('var(--surface-0)'), // the desktop between the views
-    base: plain('var(--surface-1)'), // a view: the browser, the session, the detail view
+    base: { ...plain('var(--surface-1)'), edge: hairline(liveSeam) }, // a view: the browser, the session, the detail view; ruled, so the light scheme shows its regions
     raised: livePlate('var(--surface-2)'), // a track, a device: a step up, seamed
     float: livePlate('var(--surface-2)', `0 6px 18px -6px ${shade(0.7)}`), // a menu
     overlay: livePlate('var(--surface-2)', `0 14px 40px -10px ${shade(0.75)}`), // a dialog
@@ -249,7 +250,7 @@ export const abletonMaterials: Materials = {
   well: { fill: liveField, shadow: NO_SHADOW, texture: 'none' }, // meter channels, slots
   screen: { fill: liveField, shadow: `inset 0 0 0 var(--border-width) ${liveSeam}`, texture: 'none' }, // number boxes, the clip view
   key: { fill: liveField, shadow: NO_SHADOW, texture: 'none', pressed: NO_SHADOW }, // a button is a field; on is its fill
-  handle: { fill: 'var(--text-2)', shadow: NO_SHADOW, texture: 'none' }, // Live's pale fader caps
+  handle: flatHandle, // a cap lifted a step and ringed, so the Fader's grip line (--text-1) shows on it in both schemes
   lit: { radius: '0px', strength: '100%' }, // nothing glows
 };
 
@@ -913,7 +914,7 @@ export const crateMaterials: Materials = {
     texture: 'none',
     pressed: `inset 0 1px 3px 0 ${shade(0.6)}`,
   },
-  handle: { fill: 'var(--text-1)', shadow: `0 1px 3px 0 ${shade(0.7)}`, texture: 'none' }, // a pale cap you grab
+  handle: { ...flatHandle, shadow: `inset 0 0 0 var(--border-width) var(--border-strong), 0 1px 3px 0 ${shade(0.7)}` }, // a ringed cap you grab; the grip line (--text-1) shows on it in both schemes
   lit: { radius: '10px', strength: '40%' }, // a lamp throws a little of its colour, no more
 };
 

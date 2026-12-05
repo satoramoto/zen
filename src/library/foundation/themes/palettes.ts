@@ -173,15 +173,15 @@ export const ableton: Palette = {
   // desktop, grey views standing on it, pale grey print, an orange lamp for whatever is on, and a
   // slate-blue selection. The site (the light scheme) has no dark of its own.
   dark: {
-    surface: ['#1c1c1c', '#363636', '#404040', '#4c4c4c'], // the desktop; a view; a track; a header
+    surface: ['#1c1c1c', '#363636', '#404040', '#4c4c4c'], // added: the desktop; a view; a track; a header
     text: ['#e6e6e6', '#c9c9c9', '#9a9a9a', '#757575'], // Live's pale grey print; muted and faint added
-    border: '#2a2a2a', // the seams between cells
-    borderStrong: '#8c8c8c', // the pale outline around the view in focus
-    action: '#ffad56', // Live's orange: a toggle that is on
+    border: '#2a2a2a', // added: the seams between cells
+    borderStrong: '#8c8c8c', // added: the pale outline around the view in focus
+    action: '#ffad56', // added: Live's orange: a toggle that is on
     actionText: '#000000',
-    selected: '#5b7684', // the browser's slate-blue selection
+    selected: '#5b7684', // added: the browser's slate-blue selection
     selectedText: '#ffffff',
-    accent: '#ffad56', // the same orange, for focus and carets
+    accent: '#ffad56', // added: the same orange, for focus and carets
     success: '#36b958', // added: a green, off Right 2's teal
     warning: '#ffe630', // added: a yellow, off Left's apricot
     danger: '#ff3254', // added: the light red brightened
