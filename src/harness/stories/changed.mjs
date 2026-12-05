@@ -93,26 +93,44 @@ export function resolveImport(from, specifier, exists) {
 export function changedStories({ entries, diff, read, exists }) {
   const stories = entries.filter((e) => e.type === undefined || e.type === 'story');
   const rel = (p) => path.posix.normalize(p.replace(/^\.\//, ''));
-  // How far each file is from a changed one, through its imports: 0 for a changed file.
+  // How far each file is from a changed one, through its imports: 0 for a changed file. Found
+  // by a breadth-first walk from the changed files over the imports turned around, so a file's
+  // distance never depends on the order the files are visited, import cycles included.
   const distance = new Map();
   const changedVia = new Map();
-  const visiting = new Set();
-  const reach = (file) => {
-    if (distance.has(file)) return distance.get(file);
-    if (diff.has(file)) { distance.set(file, 0); changedVia.set(file, file); return 0; }
-    if (visiting.has(file)) return Infinity;
-    visiting.add(file);
-    let best = Infinity;
-    const source = read(file);
-    if (source != null) for (const spec of localImports(source)) {
-      const target = resolveImport(file, spec, exists);
-      if (!target) continue;
-      const d = reach(target) + 1;
-      if (d < best) { best = d; changedVia.set(file, changedVia.get(target)); }
+  const reach = (file) => distance.get(file) ?? Infinity;
+  const settle = (files) => {
+    const edges = new Map();
+    const pending = [...files];
+    while (pending.length) {
+      const file = pending.pop();
+      if (edges.has(file)) continue;
+      const targets = [];
+      edges.set(file, targets);
+      const source = read(file);
+      if (source == null) continue;
+      for (const spec of localImports(source)) {
+        const target = resolveImport(file, spec, exists);
+        if (target) { targets.push(target); pending.push(target); }
+      }
     }
-    visiting.delete(file);
-    distance.set(file, best);
-    return best;
+    const importers = new Map();
+    for (const [file, targets] of edges) for (const target of targets) {
+      if (!importers.has(target)) importers.set(target, []);
+      importers.get(target).push(file);
+    }
+    let level = [...edges.keys()].filter((file) => diff.has(file)).sort();
+    for (const file of level) { distance.set(file, 0); changedVia.set(file, file); }
+    while (level.length) {
+      const next = [];
+      for (const file of level) for (const from of importers.get(file) ?? []) {
+        if (distance.has(from)) continue;
+        distance.set(from, distance.get(file) + 1);
+        changedVia.set(from, changedVia.get(file));
+        next.push(from);
+      }
+      level = next;
+    }
   };
 
   const out = [];
@@ -122,6 +140,7 @@ export function changedStories({ entries, diff, read, exists }) {
     if (!byFile.has(file)) byFile.set(file, []);
     byFile.get(file).push(e);
   }
+  settle(byFile.keys());
   for (const [file, list] of byFile) {
     const own = diff.get(file);
     if (own) {
@@ -129,9 +148,11 @@ export function changedStories({ entries, diff, read, exists }) {
       const ranges = storyRanges(source);
       const touched = new Set();
       let shared = own.added;
+      const exported = new Set(list.map((e) => e.exportName));
       for (const line of own.lines) {
         const range = ranges.find((r) => line >= r.start && line <= r.end);
-        if (range) touched.add(range.name); else shared = true;
+        // An export that is no story (a fixture, a helper) is shared by the stories, like the meta.
+        if (range && exported.has(range.name)) touched.add(range.name); else shared = true;
       }
       for (const e of list) {
         // A story whose export the ranges do not name (built some other way) counts as the file's.

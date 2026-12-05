@@ -12,6 +12,9 @@ const WHY = {
   named: 'named for this run',
 };
 
+const LINES = 20; // distinct lines a story's play may report here
+const LIMIT = 60000; // characters: GitHub's comment limit is 65536
+
 const short = (sha) => (sha ? sha.slice(0, 7) : '');
 
 function cell(side, url) {
@@ -55,7 +58,14 @@ export function commentBody({ result, url = () => null, artifact = null, run = n
       lines.push('| After |', '| --- |', `| ${cell(story.after, url)} |`);
     }
     const problems = [...(story.before?.problems ?? []).map((p) => `before: ${p}`), ...(story.after?.problems ?? []).map((p) => `after: ${p}`)];
-    if (problems.length) lines.push('', '<details><summary>What the play reported</summary>', '', '```', ...problems, '```', '</details>');
+    if (problems.length) {
+      const shown = [...new Set(problems)].slice(0, LINES).map((p) => p.replace(/```/g, "'''").slice(0, 400));
+      if (problems.length > shown.length) shown.push(`+${problems.length - shown.length} more`);
+      lines.push('', '<details><summary>What the play reported</summary>', '', '```', ...shown, '```', '</details>');
+    }
   }
-  return lines.join('\n') + '\n';
+  // GitHub refuses a comment over 65536 characters: stop short of it, and say so.
+  let body = lines.join('\n') + '\n';
+  if (body.length > LIMIT) body = `${body.slice(0, LIMIT)}\n\n> ⚠️ This comment was cut short to fit GitHub's size limit: the rest is in the artifact.\n`;
+  return body;
 }

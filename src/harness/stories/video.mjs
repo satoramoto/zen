@@ -98,7 +98,8 @@ async function record() {
   const max = Number(values.max) || 12;
   const chromium = await loadChromium([values.playwright].filter(Boolean));
   if (!chromium) throw new Error('Playwright is not installed: npm install --save-dev playwright (or pass --playwright DIR)');
-  fs.rmSync(out, { recursive: true, force: true });
+  // Only what an earlier run wrote: --out may be a folder that holds other things.
+  for (const name of ['before', 'after', 'result.json', 'comment.md']) fs.rmSync(path.join(out, name), { recursive: true, force: true });
   fs.mkdirSync(out, { recursive: true });
   const result = { base: base ?? null, head, before: false, stories: [], more: 0, errors: [] };
 
@@ -108,7 +109,7 @@ async function record() {
   if (base && !values['no-detect']) {
     let from = base;
     try { from = git(['merge-base', base, head]); } catch {}
-    diffText = git(['diff', '-U0', '--no-color', '--no-renames', '--no-ext-diff', from, head]);
+    diffText = git(['-c', 'core.quotePath=false', 'diff', '-U0', '--no-color', '--no-renames', '--no-ext-diff', from, head]);
   }
   const diff = parseDiff(diffText);
   say(`${diff.size} files changed since ${base ? base.slice(0, 7) : '(no base)'}${named.length ? `; named: ${named.join(', ')}` : ''}; before: ${wantBefore ? 'yes' : 'no'}`);
@@ -144,8 +145,8 @@ async function record() {
     const tree = fs.mkdtempSync(path.join(os.tmpdir(), 'story-video-base-'));
     try {
       git(['worktree', 'add', '--detach', tree, base]);
-      result.before = true;
       await withStorybook(path.join(tree, dirRel), { install: true }, async (url, entries) => {
+        result.before = true;
         const there = new Set(entries.map((e) => e.id));
         const stories = selected.filter((s) => there.has(s.id));
         say(`${stories.length} of them are on the base`);
@@ -280,11 +281,12 @@ async function post() {
   if (values.branch && files.length && repo && pr) {
     const folder = `pr-${pr.number}/${result.head.slice(0, 7)}`;
     try {
-      publish(values.branch, folder, files);
+      publish(values.branch, folder, files, { token, server });
       url = (file) => `${server}/${repo}/blob/${values.branch}/${folder}/${file}?raw=true`;
     } catch (e) {
-      result.errors.push(`The previews could not be pushed to \`${values.branch}\` (a fork's pull request has no write access): they are in the artifact.`);
-      console.error(String(e.stderr ?? e.message));
+      const why = String(e.stderr || e.message).split('\n').map((l) => l.trim()).find(Boolean) ?? 'unknown error';
+      result.errors.push(`The previews could not be pushed to \`${values.branch}\` (${redact(why, token)}; a fork's pull request has no write access): they are in the artifact.`);
+      console.error(redact(String(e.stderr ?? e.message), token));
     }
   }
   const body = commentBody({ result, url, artifact: values['artifact-url'] || null, run: values['run-url'] || null });
@@ -307,23 +309,33 @@ async function post() {
     ? await fetch(`${api}/repos/${repo}/issues/comments/${existing.id}`, { method: 'PATCH', headers, body: JSON.stringify({ body }) })
     : await fetch(`${api}/repos/${repo}/issues/${pr.number}/comments`, { method: 'POST', headers, body: JSON.stringify({ body }) });
   if (!res.ok) {
-    console.log(`::warning::The comment could not be written (${res.status}): a fork's pull request has no write access. It is in the step summary.`);
+    const said = await res.text().then((t) => { try { return JSON.parse(t).message ?? t; } catch { return t; } }).catch(() => '');
+    console.log(`::warning::The comment could not be written (${res.status}${said ? `: ${String(said).slice(0, 200).replace(/\s+/g, ' ')}` : ''}; a fork's pull request has no write access). It is in the step summary.`);
     return;
   }
   say(`${existing ? 'updated' : 'wrote'} ${(await res.json()).html_url}`);
 }
 
+// `text` with the token, and its base64 form, masked.
+function redact(text, token) {
+  if (!token) return text;
+  return text.split(token).join('***').split(Buffer.from(`x-access-token:${token}`).toString('base64')).join('***');
+}
+
 // Commits `files` (relative to the run's output) under `folder` on `branch`, which is made with
 // no history when it does not exist yet. A push another run beat is tried again on its tip.
-function publish(branch, folder, files) {
+function publish(branch, folder, files, { token = '', server = 'https://github.com' } = {}) {
   const top = root();
   const tree = fs.mkdtempSync(path.join(os.tmpdir(), 'story-video-publish-'));
   const who = ['-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com'];
+  // The `token` input signs the fetch and the push, whatever actions/checkout left behind: its
+  // own header for the server is cleared first, so only this one is sent.
+  const auth = token ? ['-c', `http.${server}/.extraheader=`, '-c', `http.extraheader=AUTHORIZATION: basic ${Buffer.from(`x-access-token:${token}`).toString('base64')}`] : [];
   git(['worktree', 'add', '--detach', tree, 'HEAD'], top);
   try {
     for (let attempt = 1; ; attempt++) {
       let exists = true;
-      try { git(['fetch', '--no-tags', '--depth=1', 'origin', `+refs/heads/${branch}:refs/remotes/origin/${branch}`], tree); } catch { exists = false; }
+      try { git([...auth, 'fetch', '--no-tags', '--depth=1', 'origin', `+refs/heads/${branch}:refs/remotes/origin/${branch}`], tree); } catch { exists = false; }
       if (exists) git(['checkout', '--force', '--detach', `origin/${branch}`], tree);
       else {
         git(['checkout', '--force', '--orphan', `story-video-${Date.now()}`], tree);
@@ -337,7 +349,7 @@ function publish(branch, folder, files) {
       }
       git(['add', '-A'], tree);
       git([...who, 'commit', '-qm', `Story videos for ${folder}`, '--allow-empty'], tree);
-      try { git(['push', 'origin', `HEAD:refs/heads/${branch}`], tree); return; } catch (e) {
+      try { git([...auth, 'push', 'origin', `HEAD:refs/heads/${branch}`], tree); return; } catch (e) {
         if (attempt >= 3) throw e;
       }
     }

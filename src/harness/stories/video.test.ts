@@ -95,6 +95,29 @@ describe('which stories a diff touches', () => {
     ]);
   });
 
+  it('a story that reaches a change through an import cycle, whatever order the files are walked in', () => {
+    const cyc: Record<string, string> = {
+      'src/index.ts': "export * from './A';\nexport * from './B';\n",
+      'src/A.ts': "import { b } from './index';\nexport const a = b;\n",
+      'src/B.ts': 'export const b = 1;\n',
+      'src/A.stories.tsx': "import { a } from './A';\nexport default {};\nexport const One = {};\n",
+      'src/Z.stories.tsx': "import './index';\nexport default {};\nexport const Two = {};\n",
+    };
+    const es = [
+      { type: 'story', id: 'a--one', title: 'A', name: 'One', exportName: 'One', importPath: './src/A.stories.tsx' },
+      { type: 'story', id: 'z--two', title: 'Z', name: 'Two', exportName: 'Two', importPath: './src/Z.stories.tsx' },
+    ];
+    const ids = changedStories({ entries: es, diff: diff(edit('src/B.ts', '@@ -1 +1 @@\n-x\n+y')), read: (f: string) => cyc[f] ?? null, exists: (f: string) => f in cyc }).map((e: { id: string }) => e.id);
+    expect(ids.sort()).toEqual(['a--one', 'z--two']);
+  });
+
+  it('a change to an export that is no story counts as the stories file changing', () => {
+    const src = "export default { title: 'T' };\n\nexport const mockItems = [1, 2];\n\nexport const One = {};\n";
+    const es = [{ type: 'story', id: 't--one', title: 'T', name: 'One', exportName: 'One', importPath: './src/T.stories.tsx' }];
+    const got = changedStories({ entries: es, diff: diff(edit('src/T.stories.tsx', '@@ -3 +3 @@\n-x\n+y')), read: () => src, exists: () => true });
+    expect(got.map((e: { id: string; why: string }) => [e.id, e.why])).toEqual([['t--one', 'file']]);
+  });
+
   it('nothing for a change no story reaches', () => {
     expect(touched(edit('README.md', '@@ -1 +1 @@\n-x\n+y'))).toEqual([]);
   });
@@ -131,6 +154,20 @@ describe('the comment', () => {
     const body = commentBody({ result: { base: 'a', head: 'b', before: true, stories: [{ ...story, before: null, after: side(true, 'after') }] } });
     expect(body).toContain('_not on the base branch_');
     expect(body).toContain('_in the artifact_');
+  });
+
+  it('lists a story\'s reported lines once each, the first twenty', () => {
+    const problems = Array.from({ length: 5000 }, (_, k) => `page error: boom ${k % 50}`);
+    const body = commentBody({ result: { base: 'a', head: 'b', before: false, stories: [{ ...story, after: { ...side(false, 'after'), problems } }] } });
+    expect(body.match(/after: page error: boom/g)?.length).toBe(20);
+    expect(body).toContain('+4980 more');
+  });
+
+  it('stays under GitHub\'s size limit however many stories fail', () => {
+    const problems = Array.from({ length: 30 }, (_, k) => `page error: ${k} ${'x'.repeat(400)}`);
+    const body = commentBody({ result: { base: 'a', head: 'b', before: false, stories: Array.from({ length: 40 }, () => ({ ...story, after: { ...side(false, 'after'), problems } })) } });
+    expect(body.length).toBeLessThan(65536);
+    expect(body).toContain('cut short');
   });
 
   it('only after, when the base was not recorded; and says when nothing changed', () => {

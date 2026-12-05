@@ -11,7 +11,7 @@ import { pathToFileURL } from 'node:url';
 // so a reader of the video sees each click and keystroke land. Storybook's instrumenter routes
 // every `userEvent` call through its `intercept`; the page is opened with `instrument=true` so
 // the instrumenter is there outside Storybook's manager too.
-function observe({ pace }) {
+function observe({ pace, box = true }) {
   const run = (window.__STORY_VIDEO__ = { events: [] });
   const types = ['storyRenderPhaseChanged', 'storyFinished', 'storyRendered', 'storyThrewException', 'storyErrored', 'playFunctionThrewException', 'unhandledErrorsWhilePlaying', 'storyMissing'];
   const attached = new WeakSet();
@@ -33,7 +33,8 @@ function observe({ pace }) {
   let channel = window.__STORYBOOK_ADDONS_CHANNEL__;
   attach(channel);
   Object.defineProperty(window, '__STORYBOOK_ADDONS_CHANNEL__', { configurable: true, get: () => channel, set: (next) => { channel = next; attach(next); } });
-  if (!pace) return;
+  // The unfilmed warm pass asks for neither: it has no use for the marks or the box.
+  if (!pace && !box) return;
   // A play's events are synthetic: no pointer moves and no key shows. A ring marks the element
   // each press lands on, and a badge names each key, outside the story's root and hidden from
   // assistive technology so no query of a play finds them.
@@ -47,7 +48,7 @@ function observe({ pace }) {
     setTimeout(() => { el.style.opacity = '0'; }, pace);
     setTimeout(() => el.remove(), pace + 600);
   };
-  addEventListener('pointerdown', (e) => {
+  if (pace) addEventListener('pointerdown', (e) => {
     const r = e.target?.getBoundingClientRect?.();
     if (!r) return;
     const x = e.clientX || r.left + r.width / 2, y = e.clientY || r.top + r.height / 2;
@@ -92,6 +93,7 @@ function observe({ pace }) {
       add(r);
     }
   }, 300);
+  if (!pace) return;
   addEventListener('keydown', (e) => {
     // Just under the element the key went to, so it stays in the part of the page filmed.
     const r = (e.target === document.body ? null : e.target?.getBoundingClientRect?.()) ?? { left: 16, bottom: 16 };
@@ -151,7 +153,7 @@ export async function recordStories({ chromium, base, stories, out, viewport = {
       if (warm) {
         const context = await browser.newContext({ viewport });
         const page = await context.newPage();
-        await page.addInitScript(observe, { pace: 0 });
+        await page.addInitScript(observe, { pace: 0, box: false });
         await page.goto(url, { waitUntil: 'domcontentloaded', timeout }).catch(() => {});
         await page.waitForFunction(finished, story.id, { timeout, polling: 200 }).catch(() => {});
         await context.close();
@@ -177,7 +179,10 @@ export async function recordStories({ chromium, base, stories, out, viewport = {
         if (FAILING.has(e.type)) problems.push(`${e.type}: ${describe(e.args)}`);
         if (e.type === 'storyFinished' && e.args[0]?.status !== 'success') problems.push(`storyFinished ${e.args[0]?.status}`);
       }
-      problems.push(...errors.map((m) => `page error: ${m}`));
+      // A story that throws on every frame says the same thing thousands of times: each once, the first few.
+      const distinct = [...new Set(errors.map((m) => m.replace(/\s+/g, ' ').slice(0, 400)))];
+      problems.push(...distinct.slice(0, 20).map((m) => `page error: ${m}`));
+      if (distinct.length > 20) problems.push(`page error: +${distinct.length - 20} more distinct errors`);
       const video = page.video();
       await context.close();
       const file = path.join(out, `${fileName(story.id)}.webm`);
