@@ -922,4 +922,59 @@ export const x32: Palette = {
   light: { ...porcelainLight, accent: '#1f6fd6', hues: ['#00a3b0', '#7a3ff0', '#b02ec8', '#d0187f', '#893271'], roles: ['#6f9a00', '#d9a400'] },
 };
 
-export const palettes: Palette[] = [push, elektron, ableton, linear, market, classic, frost, claudeCode, bigRed, mixflow, console, blueprint, push3, graphite, x32];
+// Crate-Digger (openflowfm/crate-digger app/style.css): a record-digging app in black, white and
+// gold. The source's own values are kept (its ground, sidebar, panel and raised greys, its white and
+// grey ink, its gold call to action and its green and red); everything else is added around them.
+export const crateDigger: Palette = {
+  id: 'crate-digger',
+  label: 'Crate-Digger (black & gold)',
+  dark: {
+    surface: ['#0a0a0a', '#0f0f0f', '#151515', '#222222'], // --bg, --side, --panel, --raised
+    text: ['#ffffff', '#d4d4d4', '#a3a3a3', '#6e6e6e'], // --text; added; --muted; the faint #6E6E6E
+    border: '#222222', // --line
+    borderStrong: '#3a3a3a', // --line-strong
+    action: '#e2b13c', // --accent: the gold button
+    actionText: '#000000', // .primary color
+    selected: '#3a2f14', // added: --accent-soft (gold at 16%) laid on the ground, made solid
+    selectedText: '#f0d58a', // --gold-light: small gold text
+    accent: '#f0c455', // --accent-hover: the brighter gold, for focus and carets
+    success: '#4ade80', // --ok
+    warning: '#d98a0d', // added: an amber, darker than the gold and apart from it
+    danger: '#f87171', // --unclear
+    successText: '#052e16', // added
+    warningText: '#000000', // added
+    dangerText: '#1f0505', // added
+    hues: ['#8cbaf7', '#ae84f2', '#36dede', '#fe8acf', '#9ab580'], // added: blue, violet, cyan, pink, sage
+    onHue: '#0a0a0a', // added
+    roles: ['#f6f4ce', '#7089a4'], // added: a pale cream lamp, and a cool slate
+    roleText: ['#000000', '#000000'], // added
+    bloom: '0px', // added: flat
+    keys: { white: '#f5f5f5', black: '#141414' }, // added
+  },
+  // Added: the same app printed on warm paper, with the gold deepened to stay legible.
+  light: {
+    surface: ['#faf9f6', '#f3f1ec', '#ebe8e1', '#e0dcd2'], // added
+    text: ['#0a0a0a', '#2b2b2b', '#55524c', '#8a857b'], // added
+    border: '#dcd7cc', // added
+    borderStrong: '#b5ae9f', // added
+    action: '#e2b13c', // --accent: the gold button, kept
+    actionText: '#000000', // .primary color
+    selected: '#f3e1ad', // added: a pale gold
+    selectedText: '#3a2a05', // added
+    accent: '#8a6206', // added: the gold deepened for carets and focus on paper
+    success: '#15803d', // added
+    warning: '#791b0f', // added: a brick red, darker than the danger
+    danger: '#b91c1c', // added
+    successText: '#ffffff', // added
+    warningText: '#ffffff', // added
+    dangerText: '#ffffff', // added
+    hues: ['#0559d2', '#7f36bc', '#336163', '#aa167d', '#2a400c'], // added: the dark hues deepened
+    onHue: '#ffffff', // added
+    roles: ['#3e1e21', '#5b3862'], // added: an oxblood and a plum, the paper's deep inks
+    roleText: ['#ffffff', '#ffffff'], // added
+    bloom: '0px', // added
+    keys: { white: '#fbfaf7', black: '#141414' }, // added
+  },
+};
+
+export const palettes: Palette[] = [push, elektron, ableton, linear, market, classic, frost, claudeCode, bigRed, mixflow, console, blueprint, push3, graphite, x32, crateDigger];
