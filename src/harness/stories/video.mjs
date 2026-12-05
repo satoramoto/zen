@@ -124,9 +124,13 @@ async function record() {
       exists: (f) => { try { return fs.statSync(path.join(top, f)).isFile(); } catch { return false; } },
     });
     const byId = new Map(touched.map((e) => [e.id, e]));
-    for (const e of namedStories(entries, named)) if (!byId.has(e.id)) byId.set(e.id, { ...e, why: 'named' });
-    // Named stories first: a reader asked for them.
-    const all = [...byId.values()].sort((a, b) => (a.why === 'named' ? 0 : 1) - (b.why === 'named' ? 0 : 1));
+    const asked = new Set();
+    for (const e of namedStories(entries, named)) {
+      asked.add(e.id);
+      if (!byId.has(e.id)) byId.set(e.id, { ...e, why: 'named' });
+    }
+    // Named stories first, whatever else touched them: a reader asked for them.
+    const all = [...byId.values()].sort((a, b) => (asked.has(a.id) ? 0 : 1) - (asked.has(b.id) ? 0 : 1));
     selected = all.slice(0, max);
     result.more = all.length - selected.length;
     say(`${all.length} stories to record${result.more ? `, the first ${max}` : ''}:`);
@@ -147,6 +151,10 @@ async function record() {
         say(`${stories.length} of them are on the base`);
         const recorded = await recordStories({ chromium, base: url, stories, out: path.join(out, 'before'), warm: Boolean(values.serve), ...options, log: report('before') });
         for (const s of result.stories) s.before = there.has(s.id) ? side(recorded.find((r) => r.id === s.id)) : null;
+        // The stories whose play the change turned from failing to passing, or back, first: for
+        // a fix they are the fix.
+        const flipped = (s) => (s.before && s.after && s.before.ok !== s.after.ok ? 0 : 1);
+        result.stories.sort((a, b) => flipped(a) - flipped(b));
       });
     } catch (e) {
       result.errors.push(`The base could not be recorded: ${e.message.split('\n')[0]}`);

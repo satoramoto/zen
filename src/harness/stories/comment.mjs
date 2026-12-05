@@ -17,7 +17,7 @@ const short = (sha) => (sha ? sha.slice(0, 7) : '');
 function cell(side, url) {
   if (!side) return '_not on the base branch_';
   const parts = [];
-  if (side.gif && url(side.gif)) parts.push(`<img src="${url(side.gif)}" width="420" alt="">`);
+  if (side.gif && url(side.gif)) parts.push(`<img src="${url(side.gif)}" width="360" alt="">`);
   const links = [];
   if (side.mp4 && url(side.mp4)) links.push(`[video](${url(side.mp4)})`);
   if (!side.ok) links.push('⚠️ the play failed');

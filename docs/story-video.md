@@ -68,7 +68,7 @@ The comment lists them in that order, nearest first, and records `max-stories` (
 rest are counted. A change to something every story reaches (a theme, a shared stylesheet) can
 touch hundreds: name the ones worth watching with labels, `story:core-components-button` or
 `story:Core/Components/Button`, which match a story's id or an id or title prefix, and they come
-first. Imports through a package name or an alias are not followed.
+first, whatever else touched them. Imports through a package name or an alias are not followed.
 
 `detect: false` records only the named stories.
 
@@ -78,7 +78,8 @@ first. Imports through a package name or an alias are not followed.
 `bug-labels` (`bug`, `fix`, `bugfix`) is on it, its title starts with `fix`, or its branch with
 `fix/` or `bugfix/`. `always` and `never` decide it for every pull request. The base is checked
 out beside the head (`git worktree`), installed with `install` (`npm ci`), and built or served the
-same way; a story the base does not have yet says so in the comment.
+same way; a story the base does not have yet says so in the comment. The stories whose play
+passes on one side and fails on the other come first: for a fix, they are the fix.
 
 Both sides of a story are cropped alike, to where either drew, so they compare frame for frame.
 
