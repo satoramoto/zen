@@ -171,9 +171,7 @@ export function bindPopover(node: HTMLElement, initial: PopoverParams): PopoverB
     e.preventDefault();
     e.stopPropagation();
     // In a field with text in it, Esc clears the text first; the next one closes the panel.
-    const field = node.contains(e.target as Node | null) ? filledField(e.target) : null;
-    if (field) clearField(field);
-    else dismiss('escape');
+    dismiss('escape');
   };
   // Focus in the panel makes it the topmost trap (dialog.ts), so a dialog it opened from leaves Tab
   // to it until focus leaves.
