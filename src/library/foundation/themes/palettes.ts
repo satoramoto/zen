@@ -169,25 +169,26 @@ export const ableton: Palette = {
       black: '#1f1f1f', // added
     },
   },
-  // Added: Ableton is light only. Its black and white swap places; Studio Gray steps up from
-  // the ground; the Electric Violet action and the badge hues stay.
+  // The dark scheme is Live 12 itself (its default dark theme, from a screenshot): a near-black
+  // desktop, grey views standing on it, pale grey print, an orange lamp for whatever is on, and a
+  // slate-blue selection. The site (the light scheme) has no dark of its own.
   dark: {
-    surface: ['#000000', '#000000', '#1a1a1a', '#2a2a2a'], // added: Midnight Ink ground; the raised steps added
-    text: ['#ffffff', '#ffffff', '#aaaaaa', '#666666'], // added: Canvas White; muted and faint added
-    border: '#1a1a1a', // added
-    borderStrong: '#ffffff', // added: the black rules turned white
-    action: '#0000ff', // Electric Violet
-    actionText: '#ffffff',
-    selected: '#ffffff', // added: the black selection turned white
-    selectedText: '#000000', // added
-    accent: '#4d4dff', // added: Electric Violet lightened to show on black, kept off Left's lavender
+    surface: ['#1c1c1c', '#363636', '#404040', '#4c4c4c'], // the desktop; a view; a track; a header
+    text: ['#e6e6e6', '#c9c9c9', '#9a9a9a', '#757575'], // Live's pale grey print; muted and faint added
+    border: '#2a2a2a', // the seams between cells
+    borderStrong: '#8c8c8c', // the pale outline around the view in focus
+    action: '#ffad56', // Live's orange: a toggle that is on
+    actionText: '#000000',
+    selected: '#5b7684', // the browser's slate-blue selection
+    selectedText: '#ffffff',
+    accent: '#ffad56', // the same orange, for focus and carets
     success: '#36b958', // added: a green, off Right 2's teal
     warning: '#ffe630', // added: a yellow, off Left's apricot
     danger: '#ff3254', // added: the light red brightened
     successText: '#000000', // added
     warningText: '#000000', // added
     dangerText: '#000000', // added
-    hues: ['#ff8389', '#00d2be', '#8a8aff', '#ffb347', '#f529b5'], // Melody Red, Synth Teal; last three added
+    hues: ['#ff8389', '#00d2be', '#8a8aff', '#7ec1ff', '#f529b5'], // Melody Red, Synth Teal; last three added (the fourth a sky blue, clear of Live's orange lamp)
     onHue: '#000000',
     roles: [
       '#db77ff', // added: the light plum lightened, off Left's lavender
@@ -927,16 +928,18 @@ export const x32: Palette = {
 // grey ink, its gold call to action and its green and red); everything else is added around them.
 export const crateDigger: Palette = {
   id: 'crate-digger',
-  label: 'Crate-Digger (black & gold)',
+  label: 'Crate-Digger (grey & gold)',
   dark: {
-    surface: ['#0a0a0a', '#0f0f0f', '#151515', '#222222'], // --bg, --side, --panel, --raised
-    text: ['#ffffff', '#d4d4d4', '#a3a3a3', '#6e6e6e'], // --text; added; --muted; the faint #6E6E6E
-    border: '#222222', // --line
-    borderStrong: '#3a3a3a', // --line-strong
+    // 2.0: the window is Live's (a near-black desktop under grey views), since Crate-Digger also
+    // runs inside Live; the gold stays the one lamp.
+    surface: ['#161616', '#303030', '#3a3a3a', '#464646'], // the desktop; a view; a raised plate; a header
+    text: ['#f2f2f2', '#d0d0d0', '#a0a0a0', '#7a7a7a'], // --text; added; --muted; faint
+    border: '#242424', // the seams
+    borderStrong: '#6a6a6a', // a view's outline, a field's edge
     action: '#e2b13c', // --accent: the gold button
     actionText: '#000000', // .primary color
-    selected: '#3a2f14', // added: --accent-soft (gold at 16%) laid on the ground, made solid
-    selectedText: '#f0d58a', // --gold-light: small gold text
+    selected: '#5a4a1c', // added: the gold laid over a grey view, made solid
+    selectedText: '#fbe6a8', // --gold-light: small gold text, lifted for the grey
     accent: '#f0c455', // --accent-hover: the brighter gold, for focus and carets
     success: '#4ade80', // --ok
     warning: '#d98a0d', // added: an amber, darker than the gold and apart from it

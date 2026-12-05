@@ -196,29 +196,61 @@ export const elektronMaterials: Materials = {
   ...flat,
 };
 
+// ── Ableton (Live 12's own window) ───────────────────────────────────────────────────────────────
+// Live draws depth by tone, with no shadow and no gradient anywhere: a dark desktop, grey plates
+// standing on it a few pixels apart with softly rounded corners, and every control a darker field
+// cut into its plate, square, parted from its neighbours by a seam of the desktop's tone. What is
+// on is filled with the lamp colour and printed in black; what you grab is pale. Values are added
+// from a screenshot of Live 12 (the default dark theme), as tones of the palette's own surfaces.
+
+/** A field cut into a plate: the plate's tone, darkened. Menus, slots, number boxes, buttons. */
+const liveField = 'oklch(from var(--surface-1) calc(l * 0.74) c h)';
+/** The seam between cells and around fields: the desktop showing through. */
+const liveSeam = 'var(--surface-0)';
+/** A Live plate above the desktop: one tone step up, seamed, casting nothing (floats cast a little). */
+function livePlate(fill: string, cast: string = NO_SHADOW): Layer {
+  return { ...plain(fill), edge: `inset 0 0 0 var(--border-width) ${liveSeam}`, cast };
+}
+
 export const abletonMaterials: Materials = {
   id: 'ableton',
-  label: 'Ableton (square, rules)',
-  radiusControl: '0px', // chromes.ts ableton
-  radiusCard: '0px', // chromes.ts ableton
-  radiusInput: '0px', // chromes.ts ableton
-  radiusPill: '0px', // chromes.ts ableton
-  borderWidth: '1px', // chromes.ts ableton
-  input: 'filled', // chromes.ts ableton
-  layers: flatLayers(
-    {
-      ...plain('transparent', 'var(--surface-0)'), // chromes.ts ableton card.fill none; solid: the ground it shows
-      edge: 'inset 0 2px 0 var(--border)', // chromes.ts ableton card.borderTop 2px, sides 0
-    },
-    { ...plain('var(--surface-2)'), edge: hairline('var(--border)') }, // added: Studio Gray, ruled
-  ),
-  plate: {
-    inset: 'var(--space-2) 0 0', // added: a ruled region, the 2px rule then room
-    gap: 'var(--space-4)', // added
-    head: { inset: 'var(--space-2) 0 0', rule: NO_SHADOW }, // added: the 2px rule heads it
+  label: 'Ableton (Live: grey plates, dark fields)',
+  radiusControl: '0px', // Live: every button, menu and slot is square
+  radiusCard: '5px', // Live 12: the views' softly rounded corners
+  radiusInput: '0px',
+  radiusPill: '2px', // Live: tags and chips are barely eased
+  borderWidth: '1px',
+  input: 'filled',
+  light: '180deg',
+  layers: {
+    ground: plain('var(--surface-0)'), // the desktop between the views
+    base: plain('var(--surface-1)'), // a view: the browser, the session, the detail view
+    raised: livePlate('var(--surface-2)'), // a track, a device: a step up, seamed
+    float: livePlate('var(--surface-2)', `0 6px 18px -6px ${shade(0.7)}`), // a menu
+    overlay: livePlate('var(--surface-2)', `0 14px 40px -10px ${shade(0.75)}`), // a dialog
+    top: livePlate('var(--surface-3)', `0 18px 44px -10px ${shade(0.8)}`),
   },
-  tabs: underlineTabs,
-  ...flat,
+  plate: {
+    inset: 'var(--space-2)',
+    gap: '6px', // Live: views sit a few pixels apart on the desktop
+    head: { inset: 'var(--space-1) var(--space-2)', rule: `inset 0 calc(var(--border-width) * -1) 0 ${liveSeam}` },
+  },
+  tabs: {
+    // Live's switches (In | Auto | Off): fields side by side, the chosen one filled with the lamp
+    track: bare,
+    tab: { fill: liveField, shadow: NO_SHADOW, texture: 'none' },
+    chosen: { fill: 'var(--action)', shadow: NO_SHADOW, texture: 'none' },
+    ink: 'var(--text-2)',
+    chosenInk: 'var(--action-text)',
+    pad: '0px',
+    gap: 'var(--border-width)',
+    tabPad: '0 var(--space-2)',
+  },
+  well: { fill: liveField, shadow: NO_SHADOW, texture: 'none' }, // meter channels, slots
+  screen: { fill: liveField, shadow: `inset 0 0 0 var(--border-width) ${liveSeam}`, texture: 'none' }, // number boxes, the clip view
+  key: { fill: liveField, shadow: NO_SHADOW, texture: 'none', pressed: NO_SHADOW }, // a button is a field; on is its fill
+  handle: { fill: 'var(--text-2)', shadow: NO_SHADOW, texture: 'none' }, // Live's pale fader caps
+  lit: { radius: '0px', strength: '100%' }, // nothing glows
 };
 
 export const linearMaterials: Materials = {

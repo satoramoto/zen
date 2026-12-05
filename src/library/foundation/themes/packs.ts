@@ -189,7 +189,7 @@ export const packs: ThemePack[] = [
       'Inter throughout; times and lengths in a monospace.',
       'Green says a sound is clear to release, red that its license is unclear.',
     ],
-    facets: facets('crate-digger', 'linear', 'compact', 'linear'),
+    facets: facets('crate-digger', 'linear', 'compact', 'ableton'),
     principles: principles.studio,
   },
   {
