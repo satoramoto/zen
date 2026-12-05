@@ -330,7 +330,7 @@ function publish(branch, folder, files, { token = '', server = 'https://github.c
   const who = ['-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com'];
   // The `token` input signs the fetch and the push, whatever actions/checkout left behind: its
   // own header for the server is cleared first, so only this one is sent.
-  const auth = token ? ['-c', `http.${server}/.extraheader=`, '-c', `http.extraheader=AUTHORIZATION: basic ${Buffer.from(`x-access-token:${token}`).toString('base64')}`] : [];
+  const auth = token ? ['-c', `http.${server}/.extraheader=`, '-c', `http.${server}/.extraheader=AUTHORIZATION: basic ${Buffer.from(`x-access-token:${token}`).toString('base64')}`] : [];
   git(['worktree', 'add', '--detach', tree, 'HEAD'], top);
   try {
     for (let attempt = 1; ; attempt++) {
