@@ -16,7 +16,7 @@ function observe({ pace }) {
   const types = ['storyRenderPhaseChanged', 'storyFinished', 'storyRendered', 'storyThrewException', 'storyErrored', 'playFunctionThrewException', 'unhandledErrorsWhilePlaying', 'storyMissing'];
   const attached = new WeakSet();
   const clean = (v) => {
-    if (v instanceof Error) return { message: v.message };
+    if (v instanceof Error) return { name: v.name, message: v.message };
     if (Array.isArray(v)) return v.map(clean);
     if (v && typeof v === 'object') {
       const out = {};
@@ -174,7 +174,7 @@ export async function recordStories({ chromium, base, stories, out, viewport = {
       const seen = await page.evaluate(() => ({ events: window.__STORY_VIDEO__?.events ?? [], box: window.__STORY_VIDEO__?.box ?? null })).catch(() => ({ events: [], box: null }));
       events = seen.events;
       for (const e of events) {
-        if (FAILING.has(e.type)) problems.push(`${e.type}: ${JSON.stringify(e.args).slice(0, 500)}`);
+        if (FAILING.has(e.type)) problems.push(`${e.type}: ${describe(e.args)}`);
         if (e.type === 'storyFinished' && e.args[0]?.status !== 'success') problems.push(`storyFinished ${e.args[0]?.status}`);
       }
       problems.push(...errors.map((m) => `page error: ${m}`));
@@ -193,6 +193,13 @@ export async function recordStories({ chromium, base, stories, out, viewport = {
     await browser.close();
   }
   return results;
+}
+
+// What a failure event says, in a line: its error's first paragraph, or the event's arguments.
+function describe(args) {
+  const error = [args].flat(3).find((a) => a && typeof a === 'object' && typeof a.message === 'string');
+  const text = error ? `${error.name ? `${error.name}: ` : ''}${error.message.split('\n\n')[0]}` : JSON.stringify(args);
+  return text.replace(/\s+/g, ' ').slice(0, 400);
 }
 
 // In the page: has the story's play ended, one way or another?

@@ -104,7 +104,8 @@
   },
   "types": "./lib/index.d.ts",
   "bin": {
-    "zen-stories": "./src/harness/stories/cli.mjs"
+    "zen-stories": "./src/harness/stories/cli.mjs",
+    "zen-story-video": "./src/harness/stories/video.mjs"
   },
   "files": [
     "lib",

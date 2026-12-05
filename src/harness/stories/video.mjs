@@ -86,7 +86,8 @@ else await post();
 async function record() {
   const top = root();
   const head = git(['rev-parse', 'HEAD']);
-  const base = values.base || pr?.base?.sha;
+  let base = values.base || pr?.base?.sha;
+  if (base) base = git(['rev-parse', '--verify', `${base}^{commit}`]);
   const labels = (pr?.labels ?? []).map((l) => l.name);
   const named = [...values.stories.split(/[,\n]/), ...labels.filter((l) => l.startsWith('story:')).map((l) => l.slice(6))].map((s) => s.trim()).filter(Boolean);
   const bugLabels = values['bug-labels'].split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
