@@ -196,29 +196,62 @@ export const elektronMaterials: Materials = {
   ...flat,
 };
 
+// ── Ableton (Live 12's own window) ───────────────────────────────────────────────────────────────
+// Live draws depth by tone, with no shadow and no gradient anywhere: a dark desktop, grey plates
+// standing on it a few pixels apart with softly rounded corners, and every control a darker field
+// cut into its plate, square, parted from its neighbours by a seam of the desktop's tone. What is
+// on is filled with the lamp colour and printed in black; what you grab is pale. Values are added
+// from a screenshot of Live 12 (the default dark theme), as tones of the palette's own surfaces.
+
+/** A field cut into a plate: the plate's tone, darkened. Menus, slots, number boxes, buttons. */
+const liveField = 'oklch(from var(--surface-1) calc(l * 0.74) c h)';
+/** The seam between cells and around fields: the palette's border tone, near the desktop's in the
+ *  dark scheme and still a visible line in the light one, where desktop and views are both white. */
+const liveSeam = 'var(--border)';
+/** A Live plate above the desktop: one tone step up, seamed, casting nothing (floats cast a little). */
+function livePlate(fill: string, cast: string = NO_SHADOW): Layer {
+  return { ...plain(fill), edge: `inset 0 0 0 var(--border-width) ${liveSeam}`, cast };
+}
+
 export const abletonMaterials: Materials = {
   id: 'ableton',
-  label: 'Ableton (square, rules)',
-  radiusControl: '0px', // chromes.ts ableton
-  radiusCard: '0px', // chromes.ts ableton
-  radiusInput: '0px', // chromes.ts ableton
-  radiusPill: '0px', // chromes.ts ableton
-  borderWidth: '1px', // chromes.ts ableton
-  input: 'filled', // chromes.ts ableton
-  layers: flatLayers(
-    {
-      ...plain('transparent', 'var(--surface-0)'), // chromes.ts ableton card.fill none; solid: the ground it shows
-      edge: 'inset 0 2px 0 var(--border)', // chromes.ts ableton card.borderTop 2px, sides 0
-    },
-    { ...plain('var(--surface-2)'), edge: hairline('var(--border)') }, // added: Studio Gray, ruled
-  ),
-  plate: {
-    inset: 'var(--space-2) 0 0', // added: a ruled region, the 2px rule then room
-    gap: 'var(--space-4)', // added
-    head: { inset: 'var(--space-2) 0 0', rule: NO_SHADOW }, // added: the 2px rule heads it
+  label: 'Ableton (Live: grey plates, dark fields)',
+  radiusControl: '0px', // added: Live: every button, menu and slot is square
+  radiusCard: '5px', // added: Live 12: the views' softly rounded corners
+  radiusInput: '0px',
+  radiusPill: '2px', // added: Live: tags and chips are barely eased
+  borderWidth: '1px',
+  input: 'filled',
+  light: '180deg',
+  layers: {
+    ground: plain('var(--surface-0)'), // the desktop between the views
+    base: { ...plain('var(--surface-1)'), edge: hairline(liveSeam) }, // a view: the browser, the session, the detail view; ruled, so the light scheme shows its regions
+    raised: livePlate('var(--surface-2)'), // a track, a device: a step up, seamed
+    float: livePlate('var(--surface-2)', `0 6px 18px -6px ${shade(0.7)}`), // a menu
+    overlay: livePlate('var(--surface-2)', `0 14px 40px -10px ${shade(0.75)}`), // a dialog
+    top: livePlate('var(--surface-3)', `0 18px 44px -10px ${shade(0.8)}`),
   },
-  tabs: underlineTabs,
-  ...flat,
+  plate: {
+    inset: 'var(--space-2)',
+    gap: '6px', // Live: views sit a few pixels apart on the desktop
+    head: { inset: 'var(--space-1) var(--space-2)', rule: `inset 0 calc(var(--border-width) * -1) 0 ${liveSeam}` },
+  },
+  tabs: {
+    // Live's switches (In | Auto | Off): fields side by side, the chosen one filled with the lamp
+    track: bare,
+    tab: { fill: liveField, shadow: NO_SHADOW, texture: 'none' },
+    chosen: { fill: 'var(--action)', shadow: NO_SHADOW, texture: 'none' },
+    ink: 'var(--text-2)',
+    chosenInk: 'var(--action-text)',
+    pad: '0px',
+    gap: '1px', // a hairline apart (this material's border width; the solver reads px, not --border-width)
+    tabPad: '0 var(--space-2)',
+  },
+  well: { fill: liveField, shadow: NO_SHADOW, texture: 'none' }, // meter channels, slots
+  screen: { fill: liveField, shadow: `inset 0 0 0 var(--border-width) ${liveSeam}`, texture: 'none' }, // number boxes, the clip view
+  key: { fill: liveField, shadow: NO_SHADOW, texture: 'none', pressed: NO_SHADOW }, // a button is a field; on is its fill
+  handle: flatHandle, // a cap lifted a step and ringed, so the Fader's grip line (--text-1) shows on it in both schemes
+  lit: { radius: '0px', strength: '100%' }, // nothing glows
 };
 
 export const linearMaterials: Materials = {
@@ -833,6 +866,59 @@ export const graphiteMaterials: Materials = { ...linearMaterials, id: 'graphite'
 export const porcelainMaterials: Materials = { ...linearMaterials, id: 'porcelain', label: 'Porcelain (opaque, 6px)', radiusControl: '6px', radiusCard: '8px', radiusInput: '6px' };
 export const x32Materials: Materials = { ...linearMaterials, id: 'x32', label: 'X32 (console steel, 2px)', radiusControl: '2px', radiusCard: '3px', radiusInput: '2px' };
 
+// ── Crate (Crate-Digger 2.0) ─────────────────────────────────────────────────────────────────────
+// A dark room with soft charcoal plates in it, after the listening apps Crate-Digger sits beside
+// (ElevenMusic's shell, ElevenLabs' sound list): nothing is glass, everything is opaque. Depth is
+// read three ways at once, each growing with height: the tone lifts a step, a pale rim catches the
+// light along the top edge, and the cast shadow lengthens. What holds a signal (a waveform, a
+// reading, a progress groove) is sunk the other way: darker than its plate, shaded under its top
+// edge. Corners are generous; controls are rounded, chips are pills. All values are added.
+
+/** The rim of a Crate plate: a hairline all round, and the light caught along its top edge. */
+const crateRim = (ring: string, catchlight: number) => `inset 0 0 0 var(--border-width) ${ring}, inset 0 1px 0 0 ${light(catchlight)}`;
+/** Something sunk into a Crate plate: the room's tone showing through, a little deeper (a tenth of
+ *  the way to the shade, so paper stays paper in the light mode). */
+const crateSunk = `color-mix(in oklab, var(--surface-0), ${shade(1)} 10%)`;
+/** The shade under a sunk part's top edge, and the faint lip the light catches below it. */
+const crateHollow = `inset 0 1px 2px 0 ${shade(0.55)}, inset 0 0 0 var(--border-width) var(--border), 0 1px 0 0 ${light(0.04)}`;
+
+export const crateMaterials: Materials = {
+  id: 'crate',
+  label: 'Crate (dark room, soft charcoal plates)',
+  radiusControl: '8px',
+  radiusCard: '14px',
+  radiusInput: '10px',
+  radiusPill: '9999px',
+  borderWidth: '1px',
+  input: 'filled',
+  light: '180deg',
+  layers: {
+    ground: plain('var(--surface-0)'), // the room: the sidebar stands straight on it
+    base: { ...plain('var(--surface-1)'), edge: `inset 0 0 0 var(--border-width) var(--border)` }, // the one big panel: a tone up, hairlined, casting nothing
+    raised: { ...plain('var(--surface-2)'), edge: crateRim('var(--border)', 0.05), cast: `0 1px 2px 0 ${shade(0.5)}` }, // a card on the panel
+    float: { ...plain('var(--surface-2)'), edge: crateRim(light(0.1), 0.08), cast: `0 2px 6px 0 ${shade(0.5)}, 0 16px 36px -10px ${shade(0.85)}` }, // the player, a menu
+    overlay: { ...plain('var(--surface-2)'), edge: crateRim(light(0.1), 0.08), cast: `0 4px 10px 0 ${shade(0.5)}, 0 28px 64px -12px ${shade(0.9)}` }, // a dialog
+    top: { ...plain('var(--surface-3)'), edge: crateRim(light(0.14), 0.1), cast: `0 4px 10px 0 ${shade(0.5)}, 0 32px 72px -12px ${shade(0.9)}` }, // a toast
+  },
+  plate: {
+    inset: 'var(--space-4)',
+    gap: 'var(--space-2)',
+    head: { inset: 'var(--space-3) var(--space-4)', rule: 'inset 0 calc(var(--border-width) * -1) 0 var(--border)' },
+  },
+  tabs: underlineTabs, // text tabs, the chosen one underlined
+  well: { fill: crateSunk, shadow: `inset 0 1px 2px 0 ${shade(0.55)}`, texture: 'none' }, // a progress groove, a meter channel
+  screen: { fill: crateSunk, shadow: crateHollow, texture: 'none' }, // a waveform, a reading
+  key: {
+    fill: 'var(--surface-3)', // a button stands a step above whatever plate it is on
+    shadow: `inset 0 1px 0 0 ${light(0.07)}, 0 1px 2px 0 ${shade(0.45)}`,
+    texture: 'none',
+    pressed: `inset 0 1px 3px 0 ${shade(0.6)}`,
+  },
+  handle: { ...flatHandle, shadow: `inset 0 0 0 var(--border-width) var(--border-strong), 0 1px 3px 0 ${shade(0.7)}` }, // a ringed cap you grab; the grip line (--text-1) shows on it in both schemes
+  lit: { radius: '10px', strength: '40%' }, // a lamp throws a little of its colour, no more
+};
+
+
 export const materials: Materials[] = [
   pushMaterials,
   push3Materials,
@@ -842,4 +928,4 @@ export const materials: Materials[] = [
   hardwareMaterials,
   frostMaterials,
   panelMaterials,
-  mixflowMaterials, consoleMaterials, blueprintMaterials, graphiteMaterials, porcelainMaterials, x32Materials];
+  mixflowMaterials, consoleMaterials, blueprintMaterials, graphiteMaterials, porcelainMaterials, x32Materials, crateMaterials];
