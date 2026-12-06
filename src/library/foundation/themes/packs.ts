@@ -179,6 +179,20 @@ export const packs: ThemePack[] = [
     principles: principles.studio,
   },
   {
+    id: 'crate-digger',
+    label: 'Crate-Digger',
+    source: { name: 'Crate-Digger', url: 'https://github.com/openflowfm/crate-digger' },
+    northStar: 'A record-digging app in black, white and gold: a music library you sample from.',
+    keep: [
+      'Near-black ground, a slightly lifted sidebar and panels; hairline grey borders, no gradients.',
+      'Gold is the call to action and the selection; white is the text, grey the metadata.',
+      'Inter throughout; times and lengths in a monospace.',
+      'Green says a sound is clear to release, red that its license is unclear.',
+    ],
+    facets: facets('crate-digger', 'linear', 'compact', 'linear'),
+    principles: principles.studio,
+  },
+  {
     id: 'mixflow', label: 'mix[flow]',
     source: { name: 'openflowfm/widgets (Current favorite)', url: 'https://github.com/openflowfm/widgets' },
     northStar: 'The original dense four-deck instrument, not a restyled approximation.',

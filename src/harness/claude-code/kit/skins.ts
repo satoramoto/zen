@@ -465,6 +465,48 @@ export const SKINS = {
       "#badbfe"
     ]
   },
+  "crate-digger": {
+    label: "Crate-Digger",
+    ok: "#4ade80",
+    warn: "#d98a0d",
+    bad: "#f87171",
+    blue: "#8cbaf7",
+    purple: "#ae84f2",
+    cyan: "#36dede",
+    slate: "#c2cedd",
+    orchid: "#fe8acf",
+    ramp: {
+      blue: [
+        "#8cbaf7",
+        "#698cb9",
+        "#b4d2fa",
+        "#4d6688"
+      ],
+      slate: [
+        "#c2cedd",
+        "#929ba6",
+        "#d7dfe9",
+        "#6b717a"
+      ]
+    },
+    muted: "#a3a3a3",
+    gray: {
+      light: "#d4d4d4",
+      mid: "#a3a3a3",
+      dark: "#6e6e6e"
+    },
+    hues: [
+      "#8cbaf7",
+      "#ae84f2",
+      "#36dede",
+      "#fe8acf",
+      "#9ab580"
+    ],
+    roles: [
+      "#f6f4ce",
+      "#7089a4"
+    ]
+  },
   mixflow: {
     label: "mix[flow]",
     ok: "#51cd85",
