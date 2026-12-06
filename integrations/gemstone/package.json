@@ -1,0 +1,6 @@
+{
+  "name": "@satoramoto/zen-gemstone",
+  "private": true,
+  "type": "module",
+  "exports": { "./gui-experimental": "./dist/gui-experimental.cjs" }
+}
