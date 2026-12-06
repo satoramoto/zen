@@ -1,0 +1,188 @@
+[data-component="dialog-v2"]:has(.zen-workbench) > [data-slot="dialog-container"] {
+  --dialog-height: calc(100dvh - 24px);
+  width: calc(100dvw - 24px);
+  height: var(--dialog-height);
+  margin-top: 12px;
+  max-height: none;
+}
+
+[data-component="dialog-v2"]:has(.zen-workbench) [data-slot="dialog-header"] {
+  padding: 12px 16px 8px;
+}
+
+[data-component="dialog-v2"]:has(.zen-workbench) [data-slot="dialog-body"] > [data-scrollable] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+.zen-workbench {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  color: var(--v2-text-text-base);
+  font: inherit;
+  font-size: 13px;
+  line-height: var(--line-height-base, 20px);
+  --zen-border: var(--v2-border-border-base, var(--border-base));
+  --zen-muted: var(--v2-text-text-muted);
+}
+
+.zen-workbench button {
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.zen-workbench button:hover:not(:disabled),
+.zen-workbench button[aria-pressed="true"] {
+  background: var(--v2-background-bg-layer-02);
+}
+
+.zen-workbench button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.zen-workbench .zen-primary {
+  background: var(--v2-text-text-base);
+  color: var(--v2-background-bg-layer-01);
+  font-weight: var(--font-weight-medium, 500);
+}
+
+.zen-workbench .zen-primary:hover:not(:disabled) {
+  background: var(--v2-text-text-strong, var(--v2-text-text-base));
+}
+
+.zen-nav, .zen-preview-bar, .zen-composer-head, .zen-actions,
+.zen-destinations, .zen-setup footer, .zen-connection-title, .zen-folder {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.zen-nav, .zen-preview-bar {
+  justify-content: space-between;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--zen-border);
+}
+
+.zen-preview-bar strong, .zen-composer-head span, .zen-folder input {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.zen-preview {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.zen-preview-status {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  color: var(--zen-muted);
+}
+
+.zen-composer {
+  width: min(100%, 840px);
+  margin-inline: auto;
+  padding: 8px 16px 14px;
+}
+
+.zen-composer-head {
+  margin-bottom: 4px;
+  color: var(--zen-muted);
+}
+
+.zen-composer-head span, .zen-folder input {
+  flex: 1;
+}
+
+.zen-composer form, .zen-setup input, .zen-folder {
+  border: 1px solid var(--zen-border);
+  border-radius: 8px;
+  background: var(--v2-background-bg-deep);
+}
+
+.zen-composer form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px;
+}
+
+.zen-composer textarea {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 6px;
+  background: transparent;
+  color: inherit;
+  resize: vertical;
+  max-height: 150px;
+}
+
+.zen-transcript {
+  max-height: 22vh;
+  overflow-y: auto;
+  margin-bottom: 6px;
+  padding: 8px;
+  border: 1px solid var(--zen-border);
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.zen-transcript p + p { margin-top: 8px; }
+
+.zen-setup {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+  flex: 1;
+  width: min(100%, 740px);
+  margin-inline: auto;
+  padding: clamp(16px, 4vh, 44px) 18px 18px;
+  overflow: auto;
+}
+
+.zen-setup h1 {
+  font-size: clamp(22px, 4vw, 32px);
+  line-height: 1.25;
+  margin: 0 0 4px;
+}
+
+.zen-setup h2 { line-height: var(--line-height-base, 20px); }
+
+.zen-setup p, .zen-connection-title span { color: var(--zen-muted); }
+
+.zen-connection {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--zen-border);
+  border-radius: 10px;
+}
+
+.zen-connection-title { justify-content: space-between; }
+.zen-connection label { display: grid; gap: 4px; }
+.zen-setup input, .zen-folder { min-height: 34px; padding-inline: 10px; }
+.zen-folder input { min-width: 0; border: 0; background: transparent; padding-inline: 0; }
+.zen-setup footer { justify-content: space-between; }
+.zen-workbench [role="alert"] { color: var(--v2-text-text-danger, var(--danger-base)); overflow-wrap: anywhere; }
+
+@media (max-width: 520px) {
+  .zen-nav { flex-wrap: wrap; }
+  .zen-nav > * { flex-wrap: wrap; }
+  .zen-setup { padding: 12px; }
+}
